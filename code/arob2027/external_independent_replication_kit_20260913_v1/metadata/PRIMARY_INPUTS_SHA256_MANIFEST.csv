@@ -1,0 +1,7 @@
+"relative_path","size_bytes","sha256"
+"primary_inputs/aa10_candidate_result.json","15559","34750f80e12985d6c8c01e6e7a6476ac4ce851822fef59f044f04e8ef3d767bc"
+"primary_inputs/aa2_fixed_context_run_lock.json","13409","46594a586723a9991fbf96de734c286cb537cdd15c00b73b8fbe4886d545b099"
+"primary_inputs/aa5_global_attractor_result.json","6294","a3a5b8f1e0086f7d116cfc4dcbef1355db168b9b4152609706ab30e05d0d58c9"
+"primary_inputs/fixed_context_coupled_source.py","57933","0c321dd1462dbb91f86518215767db7668d911916e2d1dc20bdc5fac335d355a"
+"primary_inputs/semantic_lenia_autonomous.py","9892","4aa8871f4e837454a323bc0e1a5b1df116ad6089ef0fa91d66dfe639ff2d01bc"
+"primary_inputs/v3t_parameters_result.json","4286","342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"

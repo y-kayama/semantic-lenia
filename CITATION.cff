@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Semantic Lenia: Closed-Loop Homeostatic and Long-Horizon Dynamics in LLM Semantic Space"
+message: "If you use this software, repository, or trajectory dataset, please cite both this archive and the associated manuscripts below."
+type: software
+version: "3.0.0"
+date-released: "2026-12-09"
+license: "Apache-2.0"
+repository-code: "https://github.com/y-kayama/semantic-lenia"
+url: "https://y-kayama.github.io/semantic-lenia/"
+authors:
+  - family-names: "Kayama"
+    given-names: "Yoshihiko"
+    orcid: "https://orcid.org/0009-0007-1574-7421"
+    affiliation: "BAIKA Women's University"
+    email: "kayama@baika.ac.jp"
+  - family-names: "Hata"
+    given-names: "Kojiro"
+    affiliation: "Otemae University"
+references:
+  - type: article
+    title: "Semantic Lenia: Emergent Homeostatic Dynamics in Large Language Model Semantic Space"
+    authors:
+      - family-names: "Kayama"
+        given-names: "Yoshihiko"
+        orcid: "https://orcid.org/0009-0007-1574-7421"
+        affiliation: "BAIKA Women's University"
+    year: 2026
+    journal: "arXiv preprint arXiv:2608.11657 (submitted to Artificial Life)"
+    url: "https://arxiv.org/abs/2608.11657"
+  - type: conference-paper
+    title: "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems"
+    authors:
+      - family-names: "Kayama"
+        given-names: "Yoshihiko"
+        orcid: "https://orcid.org/0009-0007-1574-7421"
+        affiliation: "BAIKA Women's University"
+      - family-names: "Hata"
+        given-names: "Kojiro"
+        affiliation: "Otemae University"
+    year: 2027
+    collection-title: "Proceedings of the 32nd International Symposium on Artificial Life and Robotics (AROB 2027)"
+    url: "https://github.com/y-kayama/semantic-lenia/tree/v3.0"

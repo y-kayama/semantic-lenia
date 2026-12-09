@@ -1,0 +1,2593 @@
+{
+  "cross_backend_precision_replication_supported": false,
+  "cross_dtype_secondary": {
+    "fp32_full_median_lle": 0.13506665588730984,
+    "fp64_full_median_lle": 0.10980337392150835,
+    "full_median_lle_absolute_difference": 0.025263281965801493
+  },
+  "elapsed_seconds": 30.813187499996275,
+  "part_sha256": {
+    "fp32": "03a8fee111114f719b057e268c8bc519af15a8a049807ec92d3fd16ba3096a62",
+    "fp64": "7b072097f72733cba9a91616da45958f697a0fd7c3800b447562de5ef70f956b"
+  },
+  "peak_allocated_bytes": 84812288,
+  "perturbation_checks": {
+    "fp32": {
+      "all_realized_perturbations_in_range": false,
+      "maximum_realized_perturbation_rms": 7.58078186890998e-08,
+      "minimum_realized_perturbation_rms": 7.270273982840081e-08
+    },
+    "fp64": {
+      "all_realized_perturbations_in_range": false,
+      "maximum_realized_perturbation_rms": 7.468083630801279e-08,
+      "minimum_realized_perturbation_rms": 7.137511723173829e-08
+    }
+  },
+  "precision_results": {
+    "fp32": {
+      "contrasts": {
+        "attraction_only": {
+          "mean_paired_lle_difference": 0.11649329814103222,
+          "paired_lle_difference_bootstrap_95ci": [
+            0.1064457613734541,
+            0.12622073867524522
+          ]
+        },
+        "norm_matched_sham": {
+          "mean_paired_lle_difference": 667.7901468084165,
+          "paired_lle_difference_bootstrap_95ci": [
+            667.1508251450776,
+            668.305760381315
+          ]
+        }
+      },
+      "full_chaos_core_gates": {
+        "lle_ci_lower_gt_0_002": true,
+        "median_half_difference_le_0_04": true,
+        "median_lle_gt_0_01": true,
+        "median_recurrence_rate_in_0_005_0_20": true,
+        "median_spectral_entropy_ge_0_50": true,
+        "near_periodic_at_most_2": true,
+        "positive_lle_at_least_14": true,
+        "recurrence_event_at_least_14": true,
+        "technical_at_least_14": true
+      },
+      "full_chaos_core_supported": true,
+      "repulsion_necessity_gates": {
+        "attraction_lle_ci_upper_le_0_002": false,
+        "attraction_near_periodic_at_least_14": true,
+        "attraction_positive_lle_at_most_2": false,
+        "full_minus_attraction_ci_lower_gt_0_02": true,
+        "full_minus_attraction_mean_ge_0_05": true,
+        "full_minus_sham_ci_lower_gt_0_02": true,
+        "full_minus_sham_mean_ge_0_05": true,
+        "sham_lle_ci_upper_le_0_002": true,
+        "sham_near_periodic_at_least_14": true,
+        "sham_positive_lle_at_most_2": true
+      },
+      "repulsion_necessity_supported": false,
+      "summaries": {
+        "attraction_only": {
+          "median_half_difference": 0.001275555899615649,
+          "median_lle": 0.01353886369204282,
+          "median_lle_bootstrap_95ci": [
+            0.00048027393692653324,
+            0.024475526682400488
+          ],
+          "median_recurrence_rate": 0.997983870967742,
+          "median_spectral_entropy": 0.8579890298334734,
+          "n": 16,
+          "near_periodic_n": 16,
+          "positive_lle_n": 10,
+          "recurrence_event_n": 16,
+          "technical_n": 16
+        },
+        "full": {
+          "median_half_difference": 0.012373686501687367,
+          "median_lle": 0.13506665588730984,
+          "median_lle_bootstrap_95ci": [
+            0.12758190498293942,
+            0.13884390873746277
+          ],
+          "median_recurrence_rate": 0.05192652329749104,
+          "median_spectral_entropy": 0.6474288576302365,
+          "n": 16,
+          "near_periodic_n": 0,
+          "positive_lle_n": 16,
+          "recurrence_event_n": 16,
+          "technical_n": 16
+        },
+        "norm_matched_sham": {
+          "median_half_difference": 13.176455642415135,
+          "median_lle": -668.0692044260478,
+          "median_lle_bootstrap_95ci": [
+            -668.3992972717306,
+            -667.5760830746616
+          ],
+          "median_recurrence_rate": 0.9839198435972629,
+          "median_spectral_entropy": 0.7659758880102476,
+          "n": 16,
+          "near_periodic_n": 16,
+          "positive_lle_n": 0,
+          "recurrence_event_n": 16,
+          "technical_n": 0
+        }
+      }
+    },
+    "fp64": {
+      "contrasts": {
+        "attraction_only": {
+          "mean_paired_lle_difference": 0.10765508255123726,
+          "paired_lle_difference_bootstrap_95ci": [
+            0.10437211050162475,
+            0.11052378628212361
+          ]
+        },
+        "norm_matched_sham": {
+          "mean_paired_lle_difference": 667.1688179690514,
+          "paired_lle_difference_bootstrap_95ci": [
+            666.3882208529279,
+            667.8462555770741
+          ]
+        }
+      },
+      "full_chaos_core_gates": {
+        "lle_ci_lower_gt_0_002": true,
+        "median_half_difference_le_0_04": true,
+        "median_lle_gt_0_01": true,
+        "median_recurrence_rate_in_0_005_0_20": true,
+        "median_spectral_entropy_ge_0_50": true,
+        "near_periodic_at_most_2": true,
+        "positive_lle_at_least_14": true,
+        "recurrence_event_at_least_14": true,
+        "technical_at_least_14": true
+      },
+      "full_chaos_core_supported": true,
+      "repulsion_necessity_gates": {
+        "attraction_lle_ci_upper_le_0_002": true,
+        "attraction_near_periodic_at_least_14": true,
+        "attraction_positive_lle_at_most_2": true,
+        "full_minus_attraction_ci_lower_gt_0_02": true,
+        "full_minus_attraction_mean_ge_0_05": true,
+        "full_minus_sham_ci_lower_gt_0_02": true,
+        "full_minus_sham_mean_ge_0_05": true,
+        "sham_lle_ci_upper_le_0_002": true,
+        "sham_near_periodic_at_least_14": true,
+        "sham_positive_lle_at_most_2": true
+      },
+      "repulsion_necessity_supported": true,
+      "summaries": {
+        "attraction_only": {
+          "median_half_difference": 0.00040822230809847525,
+          "median_lle": 0.00020411115404923762,
+          "median_lle_bootstrap_95ci": [
+            6.817135788877234e-06,
+            0.00031954844661586783
+          ],
+          "median_recurrence_rate": 0.9959677419354839,
+          "median_spectral_entropy": 0.8651647209900009,
+          "n": 16,
+          "near_periodic_n": 16,
+          "positive_lle_n": 0,
+          "recurrence_event_n": 16,
+          "technical_n": 16
+        },
+        "full": {
+          "median_half_difference": 0.009635618282135237,
+          "median_lle": 0.10980337392150835,
+          "median_lle_bootstrap_95ci": [
+            0.10365576690049652,
+            0.11190951351760833
+          ],
+          "median_recurrence_rate": 0.04883512544802868,
+          "median_spectral_entropy": 0.6255056071926828,
+          "n": 16,
+          "near_periodic_n": 0,
+          "positive_lle_n": 16,
+          "recurrence_event_n": 16,
+          "technical_n": 16
+        },
+        "norm_matched_sham": {
+          "median_half_difference": 14.163058220101675,
+          "median_lle": -667.5759031372045,
+          "median_lle_bootstrap_95ci": [
+            -668.0707168894351,
+            -666.7516473336132
+          ],
+          "median_recurrence_rate": 0.9799201694362984,
+          "median_spectral_entropy": 0.7553227084536336,
+          "n": 16,
+          "near_periodic_n": 16,
+          "positive_lle_n": 0,
+          "recurrence_event_n": 16,
+          "technical_n": 0
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.260424633178746e-08,
+      "lyapunov_first_half": 0.11829581840345199,
+      "lyapunov_per_step": 0.11045088758480531,
+      "lyapunov_second_half": 0.10260595676615862,
+      "mean_activity": 0.24759399507824298,
+      "mean_boundary_fraction": 0.9220854441324869,
+      "mean_spatial_variance": 0.1747652424915549,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 18512,
+        "minimum": 0.04802393520080722,
+        "rate": 0.15079830563701532
+      },
+      "seed": 324000,
+      "spectral_entropy": 0.6274470419473541
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.260424633178746e-08,
+      "lyapunov_first_half": -4.592766792299206e-05,
+      "lyapunov_per_step": -2.296383396149603e-05,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.25725107604586706,
+      "mean_boundary_fraction": 0.948478698730469,
+      "mean_spatial_variance": 0.18401458589548547,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324000,
+      "spectral_entropy": 0.8618329395049386
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.260424633178746e-08,
+      "lyapunov_first_half": -660.1657289653754,
+      "lyapunov_per_step": -667.4115806063153,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010692992651290772,
+      "mean_boundary_fraction": 0.9976617495218912,
+      "mean_spatial_variance": 0.000603763679430344,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120295,
+        "minimum": 0.0,
+        "rate": 0.9799201694362984
+      },
+      "seed": 324000,
+      "spectral_entropy": 0.7531210291390771
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.225043989917518e-08,
+      "lyapunov_first_half": 0.1094039770368008,
+      "lyapunov_per_step": 0.10345832190718296,
+      "lyapunov_second_half": 0.09751266677756511,
+      "mean_activity": 0.2469435574164784,
+      "mean_boundary_fraction": 0.923723538716634,
+      "mean_spatial_variance": 0.17472858856443327,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 3702,
+        "minimum": 0.0791437263359197,
+        "rate": 0.030156402737047897
+      },
+      "seed": 324001,
+      "spectral_entropy": 0.49301231234451964
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.225043989917518e-08,
+      "lyapunov_first_half": 0.0010000163803357658,
+      "lyapunov_per_step": 0.0005000081901678421,
+      "lyapunov_second_half": -8.142358315366146e-17,
+      "mean_activity": 0.2539685258961294,
+      "mean_boundary_fraction": 0.9465012550354006,
+      "mean_spatial_variance": 0.18191672593419045,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324001,
+      "spectral_entropy": 0.780675130868061
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.225043989917518e-08,
+      "lyapunov_first_half": -651.5940650198736,
+      "lyapunov_per_step": -663.1257486335644,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0018763790011034139,
+      "mean_boundary_fraction": 0.9956517219543457,
+      "mean_spatial_variance": 0.0009428078308688544,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 118828,
+        "minimum": 0.0,
+        "rate": 0.9679700228087325
+      },
+      "seed": 324001,
+      "spectral_entropy": 0.6672902344689512
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.310214498000215e-08,
+      "lyapunov_first_half": 0.11112803916697832,
+      "lyapunov_per_step": 0.11358264811614906,
+      "lyapunov_second_half": 0.1160372570653198,
+      "mean_activity": 0.24777467690740068,
+      "mean_boundary_fraction": 0.9148238499959309,
+      "mean_spatial_variance": 0.17372145030986275,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 1945,
+        "minimum": 0.07072953779816571,
+        "rate": 0.01584392310198762
+      },
+      "seed": 324002,
+      "spectral_entropy": 0.7179736751360901
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.310214498000215e-08,
+      "lyapunov_first_half": 0.0006151368694131723,
+      "lyapunov_per_step": 0.00030756843470658614,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.259430037233776,
+      "mean_boundary_fraction": 0.9360855420430498,
+      "mean_spatial_variance": 0.18230011917624137,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324002,
+      "spectral_entropy": 0.8602468670184307
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.310214498000215e-08,
+      "lyapunov_first_half": -656.2082433769099,
+      "lyapunov_per_step": -665.4328378120827,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.001260543359523983,
+      "mean_boundary_fraction": 0.9970730145772297,
+      "mean_spatial_variance": 0.0006660422483925878,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 119805,
+        "minimum": 0.0,
+        "rate": 0.9759286412512219
+      },
+      "seed": 324002,
+      "spectral_entropy": 0.7295827507455582
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.359726390839368e-08,
+      "lyapunov_first_half": 0.10472854989744514,
+      "lyapunov_per_step": 0.10709622424208237,
+      "lyapunov_second_half": 0.10946389858671961,
+      "mean_activity": 0.2487524448752637,
+      "mean_boundary_fraction": 0.9184069633483887,
+      "mean_spatial_variance": 0.1748041498417505,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 2269,
+        "minimum": 0.05496084881310409,
+        "rate": 0.018483219289670904
+      },
+      "seed": 324003,
+      "spectral_entropy": 0.6281929505191901
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.359726390839368e-08,
+      "lyapunov_first_half": 0.0004457655773604902,
+      "lyapunov_per_step": 0.0002228827886802451,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.2588218801981619,
+      "mean_boundary_fraction": 0.9484674135843915,
+      "mean_spatial_variance": 0.18371048272530788,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324003,
+      "spectral_entropy": 0.8560296845575762
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.359726390839368e-08,
+      "lyapunov_first_half": -662.1412227661726,
+      "lyapunov_per_step": -668.3993275067139,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.000953464717335973,
+      "mean_boundary_fraction": 0.9980378150939941,
+      "mean_spatial_variance": 0.0005577739805385329,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324003,
+      "spectral_entropy": 0.7691253202228896
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.18779670841606e-08,
+      "lyapunov_first_half": 0.1123114074852329,
+      "lyapunov_per_step": 0.1091558602582114,
+      "lyapunov_second_half": 0.10600031303118991,
+      "mean_activity": 0.24907276202115364,
+      "mean_boundary_fraction": 0.9307541847229004,
+      "mean_spatial_variance": 0.17682851581854492,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 10261,
+        "minimum": 0.05537166827411232,
+        "rate": 0.08358585858585858
+      },
+      "seed": 324004,
+      "spectral_entropy": 0.6411122578814291
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.18779670841606e-08,
+      "lyapunov_first_half": 0.0007384952657617911,
+      "lyapunov_per_step": 0.00036924763288089554,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.26001298141723433,
+      "mean_boundary_fraction": 0.9435496330261232,
+      "mean_spatial_variance": 0.18401000309886836,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324004,
+      "spectral_entropy": 0.8620227845828587
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.18779670841606e-08,
+      "lyapunov_first_half": -661.4822760895076,
+      "lyapunov_per_step": -668.0698541683814,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010095695977478069,
+      "mean_boundary_fraction": 0.99786376953125,
+      "mean_spatial_variance": 0.0005808172591670652,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324004,
+      "spectral_entropy": 0.7613732383654441
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.312201963702722e-08,
+      "lyapunov_first_half": 0.11301327548587811,
+      "lyapunov_per_step": 0.11111706454243811,
+      "lyapunov_second_half": 0.10922085359899811,
+      "mean_activity": 0.2479536030627985,
+      "mean_boundary_fraction": 0.9180019696553547,
+      "mean_spatial_variance": 0.17431196705430962,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 3404,
+        "minimum": 0.07164852603870178,
+        "rate": 0.02772890192245031
+      },
+      "seed": 324005,
+      "spectral_entropy": 0.5763336148594959
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.312201963702722e-08,
+      "lyapunov_first_half": 0.0010250102995219108,
+      "lyapunov_per_step": 0.000512505149760779,
+      "lyapunov_second_half": -3.5279938692678457e-16,
+      "mean_activity": 0.25891725769860685,
+      "mean_boundary_fraction": 0.937114079793294,
+      "mean_spatial_variance": 0.18271624910246628,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324005,
+      "spectral_entropy": 0.8960220696393258
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.312201963702722e-08,
+      "lyapunov_first_half": -660.1624764448998,
+      "lyapunov_per_step": -667.4099543460775,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010517403707593692,
+      "mean_boundary_fraction": 0.9977003733317057,
+      "mean_spatial_variance": 0.0005937492485572004,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120295,
+        "minimum": 0.0,
+        "rate": 0.9799201694362984
+      },
+      "seed": 324005,
+      "spectral_entropy": 0.7549977102225001
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.351079495399511e-08,
+      "lyapunov_first_half": 0.09923649497501799,
+      "lyapunov_per_step": 0.10454535032459764,
+      "lyapunov_second_half": 0.10985420567417727,
+      "mean_activity": 0.24824415313763815,
+      "mean_boundary_fraction": 0.9282420476277669,
+      "mean_spatial_variance": 0.1760063948250727,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 14173,
+        "minimum": 0.053074048796070354,
+        "rate": 0.11545291625936788
+      },
+      "seed": 324006,
+      "spectral_entropy": 0.6673817627046923
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.351079495399511e-08,
+      "lyapunov_first_half": 0.0005967916715277684,
+      "lyapunov_per_step": 0.0002983958357638842,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.25728158959421993,
+      "mean_boundary_fraction": 0.9445858001708987,
+      "mean_spatial_variance": 0.18250587594983902,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324006,
+      "spectral_entropy": 0.8932662451013375
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.351079495399511e-08,
+      "lyapunov_first_half": -660.8230190889319,
+      "lyapunov_per_step": -667.7402256680937,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010441152727403119,
+      "mean_boundary_fraction": 0.9977359771728516,
+      "mean_spatial_variance": 0.0005914424725045079,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120295,
+        "minimum": 0.0,
+        "rate": 0.9799201694362984
+      },
+      "seed": 324006,
+      "spectral_entropy": 0.7556477066847672
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.375134504233858e-08,
+      "lyapunov_first_half": 0.12555436391686853,
+      "lyapunov_per_step": 0.11561393755038293,
+      "lyapunov_second_half": 0.10567351118389735,
+      "mean_activity": 0.249273416537637,
+      "mean_boundary_fraction": 0.9222307205200195,
+      "mean_spatial_variance": 0.17552829516834045,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 2574,
+        "minimum": 0.04349284120800555,
+        "rate": 0.020967741935483872
+      },
+      "seed": 324007,
+      "spectral_entropy": 0.6132467755250551
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.375134504233858e-08,
+      "lyapunov_first_half": 1.3314267748388063e-05,
+      "lyapunov_per_step": 6.6571338741940316e-06,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.2595465612935542,
+      "mean_boundary_fraction": 0.9442246754964192,
+      "mean_spatial_variance": 0.18371545939510253,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324007,
+      "spectral_entropy": 0.8648134648063013
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.375134504233858e-08,
+      "lyapunov_first_half": -661.48996590194,
+      "lyapunov_per_step": -668.0736990745977,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009779266235573755,
+      "mean_boundary_fraction": 0.998029867808024,
+      "mean_spatial_variance": 0.0005744808636257206,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324007,
+      "spectral_entropy": 0.7661496315433254
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.418580675363045e-08,
+      "lyapunov_first_half": 0.09884457107206923,
+      "lyapunov_per_step": 0.09172876989001638,
+      "lyapunov_second_half": 0.08461296870796353,
+      "mean_activity": 0.24978204030198456,
+      "mean_boundary_fraction": 0.9270329475402832,
+      "mean_spatial_variance": 0.1767152353941026,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 6677,
+        "minimum": 0.05853884699268349,
+        "rate": 0.054390681003584226
+      },
+      "seed": 324008,
+      "spectral_entropy": 0.5834312213600551
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.418580675363045e-08,
+      "lyapunov_first_half": 0.0003706790388364603,
+      "lyapunov_per_step": 0.00018533951941823016,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.2608122194999095,
+      "mean_boundary_fraction": 0.9367669423421225,
+      "mean_spatial_variance": 0.18323357704290763,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324008,
+      "spectral_entropy": 0.8812260106283839
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.418580675363045e-08,
+      "lyapunov_first_half": -662.1416953927408,
+      "lyapunov_per_step": -668.3995638199981,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009969444365332814,
+      "mean_boundary_fraction": 0.9980166753133137,
+      "mean_spatial_variance": 0.00058729313305345,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324008,
+      "spectral_entropy": 0.7641170041242079
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.286540840497549e-08,
+      "lyapunov_first_half": 0.10517080992530536,
+      "lyapunov_per_step": 0.10365576690049652,
+      "lyapunov_second_half": 0.10214072387568768,
+      "mean_activity": 0.24945544056715532,
+      "mean_boundary_fraction": 0.926557699839274,
+      "mean_spatial_variance": 0.1762897825224716,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 5699,
+        "minimum": 0.05441504579388113,
+        "rate": 0.046423916585206906
+      },
+      "seed": 324009,
+      "spectral_entropy": 0.6235641724380115
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.286540840497549e-08,
+      "lyapunov_first_half": 0.000555045658520267,
+      "lyapunov_per_step": 0.0002775228292601335,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.2618768821499149,
+      "mean_boundary_fraction": 0.9328433672587079,
+      "mean_spatial_variance": 0.18358603510458277,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324009,
+      "spectral_entropy": 0.8559955055877392
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.286540840497549e-08,
+      "lyapunov_first_half": -662.1420727985819,
+      "lyapunov_per_step": -668.3997525229186,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009132269852128393,
+      "mean_boundary_fraction": 0.9980648358662922,
+      "mean_spatial_variance": 0.0005260851099551585,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324009,
+      "spectral_entropy": 0.7739840978317672
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.413590830248291e-08,
+      "lyapunov_first_half": 0.11709006592024827,
+      "lyapunov_per_step": 0.11122757818994877,
+      "lyapunov_second_half": 0.10536509045964926,
+      "mean_activity": 0.2502114876935365,
+      "mean_boundary_fraction": 0.927078406016032,
+      "mean_spatial_variance": 0.1768142857804369,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 5536,
+        "minimum": 0.07071827146362694,
+        "rate": 0.04509612251547736
+      },
+      "seed": 324010,
+      "spectral_entropy": 0.6189393156870405
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.413590830248291e-08,
+      "lyapunov_first_half": -0.00016065294637246114,
+      "lyapunov_per_step": -8.032647318623057e-05,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.25876683703595427,
+      "mean_boundary_fraction": 0.9517633120218911,
+      "mean_spatial_variance": 0.18432039963780467,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324010,
+      "spectral_entropy": 0.8714364078740102
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.413590830248291e-08,
+      "lyapunov_first_half": -656.8687057510099,
+      "lyapunov_per_step": -665.7630689991327,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0012625438425957806,
+      "mean_boundary_fraction": 0.9971930185953776,
+      "mean_spatial_variance": 0.0006846803956880289,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 119805,
+        "minimum": 0.0,
+        "rate": 0.9759286412512219
+      },
+      "seed": 324010,
+      "spectral_entropy": 0.7344181851043722
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.422954216530038e-08,
+      "lyapunov_first_half": 0.09681523702379297,
+      "lyapunov_per_step": 0.0994694360356218,
+      "lyapunov_second_half": 0.10212363504745064,
+      "mean_activity": 0.2477249247611159,
+      "mean_boundary_fraction": 0.920097827911377,
+      "mean_spatial_variance": 0.17425284418588863,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 6291,
+        "minimum": 0.054504045431849946,
+        "rate": 0.05124633431085044
+      },
+      "seed": 324011,
+      "spectral_entropy": 0.5766756077723926
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.422954216530038e-08,
+      "lyapunov_first_half": -9.48148210521169e-05,
+      "lyapunov_per_step": -4.740741052605845e-05,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.2608410264183,
+      "mean_boundary_fraction": 0.9318671226501467,
+      "mean_spatial_variance": 0.18210058861545708,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324011,
+      "spectral_entropy": 0.8848349254960497
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.422954216530038e-08,
+      "lyapunov_first_half": -660.165246238857,
+      "lyapunov_per_step": -667.4113392430561,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010282358221921975,
+      "mean_boundary_fraction": 0.9977350234985352,
+      "mean_spatial_variance": 0.000577448777217882,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120295,
+        "minimum": 0.0,
+        "rate": 0.9799201694362984
+      },
+      "seed": 324011,
+      "spectral_entropy": 0.757642255711704
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.137511723173829e-08,
+      "lyapunov_first_half": 0.1079149198735222,
+      "lyapunov_per_step": 0.11540956594921957,
+      "lyapunov_second_half": 0.12290421202491694,
+      "mean_activity": 0.2475715276400218,
+      "mean_boundary_fraction": 0.9208273887634277,
+      "mean_spatial_variance": 0.17457484720463112,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 6525,
+        "minimum": 0.051473743751183694,
+        "rate": 0.0531524926686217
+      },
+      "seed": 324012,
+      "spectral_entropy": 0.7190924713738347
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.137511723173829e-08,
+      "lyapunov_first_half": 0.0001625229359024121,
+      "lyapunov_per_step": 8.126146795120604e-05,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.25799668577718865,
+      "mean_boundary_fraction": 0.9360874493916826,
+      "mean_spatial_variance": 0.18169300546301953,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324012,
+      "spectral_entropy": 0.8655159771737003
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.137511723173829e-08,
+      "lyapunov_first_half": -659.5077836612709,
+      "lyapunov_per_step": -667.082607954263,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.001074677965859699,
+      "mean_boundary_fraction": 0.9974419275919596,
+      "mean_spatial_variance": 0.0005756179673531072,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120295,
+        "minimum": 0.0,
+        "rate": 0.9799201694362984
+      },
+      "seed": 324012,
+      "spectral_entropy": 0.7493831503646861
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.320631381979248e-08,
+      "lyapunov_first_half": 0.1300048604979765,
+      "lyapunov_per_step": 0.11190951351760833,
+      "lyapunov_second_half": 0.09381416653724017,
+      "mean_activity": 0.24901216246300817,
+      "mean_boundary_fraction": 0.9277966817220052,
+      "mean_spatial_variance": 0.1764386236423176,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 8868,
+        "minimum": 0.05287549437400043,
+        "rate": 0.07223851417399804
+      },
+      "seed": 324013,
+      "spectral_entropy": 0.6544178862968091
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.320631381979248e-08,
+      "lyapunov_first_half": 0.0002520556311081407,
+      "lyapunov_per_step": 0.00012602781555407034,
+      "lyapunov_second_half": 0.0,
+      "mean_activity": 0.25772046916857,
+      "mean_boundary_fraction": 0.9530337651570638,
+      "mean_spatial_variance": 0.18409915310931618,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324013,
+      "spectral_entropy": 0.8716935180600552
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.320631381979248e-08,
+      "lyapunov_first_half": -660.8248408226082,
+      "lyapunov_per_step": -667.7411365349317,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010571542728008718,
+      "mean_boundary_fraction": 0.9977652231852213,
+      "mean_spatial_variance": 0.0006078217665555772,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120295,
+        "minimum": 0.0,
+        "rate": 0.9799201694362984
+      },
+      "seed": 324013,
+      "spectral_entropy": 0.7549755270713405
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.41227656735984e-08,
+      "lyapunov_first_half": 0.10680723010772444,
+      "lyapunov_per_step": 0.10316354744978952,
+      "lyapunov_second_half": 0.0995198647918546,
+      "mean_activity": 0.249599279241074,
+      "mean_boundary_fraction": 0.9224775632222493,
+      "mean_spatial_variance": 0.17570240691818034,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 3660,
+        "minimum": 0.029782698733591153,
+        "rate": 0.029814271749755622
+      },
+      "seed": 324014,
+      "spectral_entropy": 0.5383572115072535
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.41227656735984e-08,
+      "lyapunov_first_half": 1.3634271074645629e-05,
+      "lyapunov_per_step": 6.817135788877234e-06,
+      "lyapunov_second_half": 5.031088393085284e-13,
+      "mean_activity": 0.26147873870332905,
+      "mean_boundary_fraction": 0.937053044637044,
+      "mean_spatial_variance": 0.1837111891378233,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324014,
+      "spectral_entropy": 0.8588753719959481
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.41227656735984e-08,
+      "lyapunov_first_half": -661.4840015316147,
+      "lyapunov_per_step": -668.0707168894351,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009506728219457772,
+      "mean_boundary_fraction": 0.9980511665344238,
+      "mean_spatial_variance": 0.0005555910993312152,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324014,
+      "spectral_entropy": 0.7695928862425134
+    },
+    {
+      "condition": "full",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.468083630801279e-08,
+      "lyapunov_first_half": 0.10967519570879455,
+      "lyapunov_per_step": 0.11400195864135015,
+      "lyapunov_second_half": 0.11832872157390575,
+      "mean_activity": 0.2474030425518679,
+      "mean_boundary_fraction": 0.9201825459798176,
+      "mean_spatial_variance": 0.1743355736691701,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 7467,
+        "minimum": 0.05858553615843424,
+        "rate": 0.060826001955034216
+      },
+      "seed": 324015,
+      "spectral_entropy": 0.7035840310236992
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.468083630801279e-08,
+      "lyapunov_first_half": 0.0007231481279432241,
+      "lyapunov_per_step": 0.0003615740639716022,
+      "lyapunov_second_half": -1.9732479539236187e-17,
+      "mean_activity": 0.25831383648660977,
+      "mean_boundary_fraction": 0.9367574055989585,
+      "mean_spatial_variance": 0.18234863402563295,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324015,
+      "spectral_entropy": 0.8887604544435577
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp64",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.468083630801279e-08,
+      "lyapunov_first_half": -654.2307423410675,
+      "lyapunov_per_step": -664.4440872941614,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0014076050682975479,
+      "mean_boundary_fraction": 0.9967459042867024,
+      "mean_spatial_variance": 0.0007301616221241666,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 119316,
+        "minimum": 0.0,
+        "rate": 0.9719452590420332
+      },
+      "seed": 324015,
+      "spectral_entropy": 0.7155771119753043
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.279818703409546e-08,
+      "lyapunov_first_half": 0.12657682515627372,
+      "lyapunov_per_step": 0.10954502603809117,
+      "lyapunov_second_half": 0.09251322691990863,
+      "mean_activity": 0.24937440750363749,
+      "mean_boundary_fraction": 0.7222749392191569,
+      "mean_spatial_variance": 0.17745850083156256,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 19201,
+        "minimum": 0.03700438101724809,
+        "rate": 0.15641088302378625
+      },
+      "seed": 324000,
+      "spectral_entropy": 0.4524471031503285
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.279818703409546e-08,
+      "lyapunov_first_half": 0.014845270487317937,
+      "lyapunov_per_step": 0.01398841996750443,
+      "lyapunov_second_half": 0.01313156944769092,
+      "mean_activity": 0.25691087525046896,
+      "mean_boundary_fraction": 0.7177734375,
+      "mean_spatial_variance": 0.1832183537480887,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324000,
+      "spectral_entropy": 0.8590094462948193
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.279818703409546e-08,
+      "lyapunov_first_half": -662.1408883426461,
+      "lyapunov_per_step": -668.3991602949507,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009708239391557072,
+      "mean_boundary_fraction": 0.9977138837178547,
+      "mean_spatial_variance": 0.0005631325966723999,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324000,
+      "spectral_entropy": 0.7659265303851932
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.357526499163214e-08,
+      "lyapunov_first_half": 0.13398828998985846,
+      "lyapunov_per_step": 0.13396035298636877,
+      "lyapunov_second_half": 0.13393241598287908,
+      "mean_activity": 0.24630874837748706,
+      "mean_boundary_fraction": 0.7152469952901204,
+      "mean_spatial_variance": 0.1731915406853659,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 3350,
+        "minimum": 0.07158720448788197,
+        "rate": 0.027289019224503094
+      },
+      "seed": 324001,
+      "spectral_entropy": 0.6850662288168538
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.357526499163214e-08,
+      "lyapunov_first_half": 0.0006186133777664999,
+      "lyapunov_per_step": 0.00030931253193192733,
+      "lyapunov_second_half": 1.1686097354797916e-08,
+      "mean_activity": 0.25593971309717745,
+      "mean_boundary_fraction": 0.712890625,
+      "mean_spatial_variance": 0.18168783799774246,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324001,
+      "spectral_entropy": 0.854938650819016
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.357526499163214e-08,
+      "lyapunov_first_half": -653.5732928588648,
+      "lyapunov_per_step": -664.1153625530601,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0015838008262489822,
+      "mean_boundary_fraction": 0.9959767659505208,
+      "mean_spatial_variance": 0.0008136113775902842,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 119316,
+        "minimum": 0.0,
+        "rate": 0.9719452590420332
+      },
+      "seed": 324001,
+      "spectral_entropy": 0.6930312594778523
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.317591155242553e-08,
+      "lyapunov_first_half": 0.127180367101613,
+      "lyapunov_per_step": 0.12758190498293942,
+      "lyapunov_second_half": 0.12798344286426586,
+      "mean_activity": 0.2483361275299103,
+      "mean_boundary_fraction": 0.7188448905944823,
+      "mean_spatial_variance": 0.17603918287932174,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 11530,
+        "minimum": 0.03997229017132126,
+        "rate": 0.09392310198761812
+      },
+      "seed": 324002,
+      "spectral_entropy": 0.7323543147965875
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.317591155242553e-08,
+      "lyapunov_first_half": 0.044703698694028904,
+      "lyapunov_per_step": 0.046337481829842264,
+      "lyapunov_second_half": 0.047971264965655624,
+      "mean_activity": 0.2598104423377663,
+      "mean_boundary_fraction": 0.7122395833333334,
+      "mean_spatial_variance": 0.18452639452880248,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324002,
+      "spectral_entropy": 0.8697477419691144
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.317591155242553e-08,
+      "lyapunov_first_half": -659.5050741312182,
+      "lyapunov_per_step": -667.0812531892368,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010469582443288772,
+      "mean_boundary_fraction": 0.9973853429158528,
+      "mean_spatial_variance": 0.0005798806870095374,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324002,
+      "spectral_entropy": 0.7566248621986571
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.420955938641782e-08,
+      "lyapunov_first_half": 0.139674800295207,
+      "lyapunov_per_step": 0.12958559287984828,
+      "lyapunov_second_half": 0.11949638546448951,
+      "mean_activity": 0.2482623457108275,
+      "mean_boundary_fraction": 0.7195351918538411,
+      "mean_spatial_variance": 0.17615366788231768,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 11609,
+        "minimum": 0.045892638618202385,
+        "rate": 0.09456663408276311
+      },
+      "seed": 324003,
+      "spectral_entropy": 0.5510913743895206
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.420955938641782e-08,
+      "lyapunov_first_half": 0.000343114347351601,
+      "lyapunov_per_step": 0.00017156301672447788,
+      "lyapunov_second_half": 1.1686097354797916e-08,
+      "mean_activity": 0.2600180699300836,
+      "mean_boundary_fraction": 0.7138675053914387,
+      "mean_spatial_variance": 0.18446115854021627,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324003,
+      "spectral_entropy": 0.8529814790548019
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.420955938641782e-08,
+      "lyapunov_first_half": -660.8258332634127,
+      "lyapunov_per_step": -667.741632755334,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009728301912246273,
+      "mean_boundary_fraction": 0.9977138837178547,
+      "mean_spatial_variance": 0.0005633815759861355,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324003,
+      "spectral_entropy": 0.7660252456353022
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.270273982840081e-08,
+      "lyapunov_first_half": 0.11520116490128168,
+      "lyapunov_per_step": 0.10665868084990135,
+      "lyapunov_second_half": 0.09811619679852102,
+      "mean_activity": 0.24963834250957007,
+      "mean_boundary_fraction": 0.7231032053629558,
+      "mean_spatial_variance": 0.17779605495888973,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 17033,
+        "minimum": 0.049323852886793355,
+        "rate": 0.1387504072987944
+      },
+      "seed": 324004,
+      "spectral_entropy": 0.5308070525924965
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.270273982840081e-08,
+      "lyapunov_first_half": 0.024527620635317313,
+      "lyapunov_per_step": 0.024475526682400488,
+      "lyapunov_second_half": 0.02442343272948366,
+      "mean_activity": 0.2580240204697475,
+      "mean_boundary_fraction": 0.7180991172790527,
+      "mean_spatial_variance": 0.18352030956884846,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324004,
+      "spectral_entropy": 0.8391363515519307
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.270273982840081e-08,
+      "lyapunov_first_half": -660.1636345407233,
+      "lyapunov_per_step": -667.4105333939892,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010283321055339911,
+      "mean_boundary_fraction": 0.9974923133850098,
+      "mean_spatial_variance": 0.0005835063292365253,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324004,
+      "spectral_entropy": 0.7583007075594803
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.443941285600886e-08,
+      "lyapunov_first_half": 0.15370978912113062,
+      "lyapunov_per_step": 0.14379362836126924,
+      "lyapunov_second_half": 0.13387746760140787,
+      "mean_activity": 0.24913921403640416,
+      "mean_boundary_fraction": 0.7137765884399414,
+      "mean_spatial_variance": 0.17490995115804253,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 1849,
+        "minimum": 0.07569352633990735,
+        "rate": 0.015061909416748126
+      },
+      "seed": 324005,
+      "spectral_entropy": 0.546939180446754
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.443941285600886e-08,
+      "lyapunov_first_half": 0.00830108481186175,
+      "lyapunov_per_step": 0.007170206486381631,
+      "lyapunov_second_half": 0.006039328160901513,
+      "mean_activity": 0.26153401743795257,
+      "mean_boundary_fraction": 0.6966147422790527,
+      "mean_spatial_variance": 0.18154690748633584,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324005,
+      "spectral_entropy": 0.869924302967445
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.443941285600886e-08,
+      "lyapunov_first_half": -662.141162296206,
+      "lyapunov_per_step": -668.3992972717306,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009164552682134897,
+      "mean_boundary_fraction": 0.9979124069213867,
+      "mean_spatial_variance": 0.0005405597783607607,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324005,
+      "spectral_entropy": 0.7742850709753504
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.435868809579915e-08,
+      "lyapunov_first_half": 0.13283109508225555,
+      "lyapunov_per_step": 0.12516615935530226,
+      "lyapunov_second_half": 0.11750122362834897,
+      "mean_activity": 0.24733762891264632,
+      "mean_boundary_fraction": 0.7212950388590494,
+      "mean_spatial_variance": 0.17559153565525776,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 13187,
+        "minimum": 0.05454624120030572,
+        "rate": 0.10742098403388727
+      },
+      "seed": 324006,
+      "spectral_entropy": 0.6511475086223247
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.435868809579915e-08,
+      "lyapunov_first_half": 0.012862837885826168,
+      "lyapunov_per_step": 0.013089307416581212,
+      "lyapunov_second_half": 0.013315776947336256,
+      "mean_activity": 0.25689682266965974,
+      "mean_boundary_fraction": 0.7086588541666666,
+      "mean_spatial_variance": 0.18123533916514134,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324006,
+      "spectral_entropy": 0.8825063971467146
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.435868809579915e-08,
+      "lyapunov_first_half": -660.8234700422345,
+      "lyapunov_per_step": -667.7404511447448,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009580221547600409,
+      "mean_boundary_fraction": 0.9976995786031086,
+      "mean_spatial_variance": 0.0005505461286988145,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324006,
+      "spectral_entropy": 0.766123719142379
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.58078186890998e-08,
+      "lyapunov_first_half": 0.13915887425078421,
+      "lyapunov_per_step": 0.13843716989675883,
+      "lyapunov_second_half": 0.13771546554273345,
+      "mean_activity": 0.24870493378693936,
+      "mean_boundary_fraction": 0.7146212259928385,
+      "mean_spatial_variance": 0.1746079857548466,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 1709,
+        "minimum": 0.06002340386800455,
+        "rate": 0.013921472792440534
+      },
+      "seed": 324007,
+      "spectral_entropy": 0.5506729174250562
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.58078186890998e-08,
+      "lyapunov_first_half": 0.0009605361877557117,
+      "lyapunov_per_step": 0.00048027393692653324,
+      "lyapunov_second_half": 1.1686097354797916e-08,
+      "mean_activity": 0.26182123029138893,
+      "mean_boundary_fraction": 0.6966145833333334,
+      "mean_spatial_variance": 0.1822503701550886,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324007,
+      "spectral_entropy": 0.8667867927462971
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.58078186890998e-08,
+      "lyapunov_first_half": -661.4817831956323,
+      "lyapunov_per_step": -668.0696077214438,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009445742237002008,
+      "mean_boundary_fraction": 0.9977587064107258,
+      "mean_spatial_variance": 0.0005425627829540036,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324007,
+      "spectral_entropy": 0.7687236342996018
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.362908149843861e-08,
+      "lyapunov_first_half": 0.13933494416660347,
+      "lyapunov_per_step": 0.14085642423332018,
+      "lyapunov_second_half": 0.14237790430003686,
+      "mean_activity": 0.2475790174503345,
+      "mean_boundary_fraction": 0.7135645548502605,
+      "mean_spatial_variance": 0.17358573555975454,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 5509,
+        "minimum": 0.07428361529073459,
+        "rate": 0.04487618116650375
+      },
+      "seed": 324008,
+      "spectral_entropy": 0.7170915186297234
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.362908149843861e-08,
+      "lyapunov_first_half": 0.04029609703268551,
+      "lyapunov_per_step": 0.04317710620485984,
+      "lyapunov_second_half": 0.046058115377034164,
+      "mean_activity": 0.25955757619522046,
+      "mean_boundary_fraction": 0.706705888112386,
+      "mean_spatial_variance": 0.18212516451603733,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324008,
+      "spectral_entropy": 0.8569686133721274
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.362908149843861e-08,
+      "lyapunov_first_half": -662.1411861238385,
+      "lyapunov_per_step": -668.3993091855468,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009813961282354455,
+      "mean_boundary_fraction": 0.9977188110351562,
+      "mean_spatial_variance": 0.0005706361545281258,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324008,
+      "spectral_entropy": 0.7654437526419094
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.418253744617687e-08,
+      "lyapunov_first_half": 0.14323919554633002,
+      "lyapunov_per_step": 0.13687477704098452,
+      "lyapunov_second_half": 0.13051035853563903,
+      "mean_activity": 0.24605695089849178,
+      "mean_boundary_fraction": 0.7085731824239095,
+      "mean_spatial_variance": 0.17120997369056568,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 4624,
+        "minimum": 0.05990436270749764,
+        "rate": 0.037666992505702185
+      },
+      "seed": 324009,
+      "spectral_entropy": 0.5145789681415778
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.418253744617687e-08,
+      "lyapunov_first_half": 1.955784076640251e-05,
+      "lyapunov_per_step": 9.784763431878654e-06,
+      "lyapunov_second_half": 1.1686097354797916e-08,
+      "mean_activity": 0.2598345031728968,
+      "mean_boundary_fraction": 0.699869950612386,
+      "mean_spatial_variance": 0.1818355659925146,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324009,
+      "spectral_entropy": 0.8681406164550413
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.418253744617687e-08,
+      "lyapunov_first_half": -660.8229281082877,
+      "lyapunov_per_step": -667.7401801777714,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010152464183645904,
+      "mean_boundary_fraction": 0.9975002606709797,
+      "mean_spatial_variance": 0.0005685575826352707,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324009,
+      "spectral_entropy": 0.7590279642849684
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.520170441921437e-08,
+      "lyapunov_first_half": 0.1381504252776362,
+      "lyapunov_per_step": 0.12753959356947858,
+      "lyapunov_second_half": 0.11692876186132098,
+      "mean_activity": 0.24892198084125994,
+      "mean_boundary_fraction": 0.7160984675089518,
+      "mean_spatial_variance": 0.17579658908653073,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 14111,
+        "minimum": 0.055291486123732934,
+        "rate": 0.11494786575431737
+      },
+      "seed": 324010,
+      "spectral_entropy": 0.6719104125974973
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.520170441921437e-08,
+      "lyapunov_first_half": 0.020297781129987633,
+      "lyapunov_per_step": 0.017612305213732037,
+      "lyapunov_second_half": 0.014926829297476442,
+      "mean_activity": 0.26207227517443243,
+      "mean_boundary_fraction": 0.6959654490152993,
+      "mean_spatial_variance": 0.1823395599858486,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324010,
+      "spectral_entropy": 0.8358863207428462
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.520170441921437e-08,
+      "lyapunov_first_half": -662.7986214353004,
+      "lyapunov_per_step": -668.7280268412778,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.000902200728503999,
+      "mean_boundary_fraction": 0.9978731473286946,
+      "mean_spatial_variance": 0.000521382622810318,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324010,
+      "spectral_entropy": 0.7753245266494502
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.382596578509037e-08,
+      "lyapunov_first_half": 0.14180288439233674,
+      "lyapunov_per_step": 0.13617295878825092,
+      "lyapunov_second_half": 0.13054303318416507,
+      "mean_activity": 0.24807073718693573,
+      "mean_boundary_fraction": 0.7183942794799805,
+      "mean_spatial_variance": 0.175409789866535,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 8876,
+        "minimum": 0.06626947980812124,
+        "rate": 0.07230368198110133
+      },
+      "seed": 324011,
+      "spectral_entropy": 0.6479028089237621
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.382596578509037e-08,
+      "lyapunov_first_half": 0.0015906074491203505,
+      "lyapunov_per_step": 0.00079531380033388,
+      "lyapunov_second_half": 2.01515474094151e-08,
+      "mean_activity": 0.25844553142087534,
+      "mean_boundary_fraction": 0.7125651041666666,
+      "mean_spatial_variance": 0.1835448272540816,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324011,
+      "spectral_entropy": 0.8483774811520132
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.382596578509037e-08,
+      "lyapunov_first_half": -661.4814683418169,
+      "lyapunov_per_step": -668.0694502945362,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0010182517376726707,
+      "mean_boundary_fraction": 0.9975186983744303,
+      "mean_spatial_variance": 0.0005736051725167002,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324011,
+      "spectral_entropy": 0.7586973027918374
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.485775910254233e-08,
+      "lyapunov_first_half": 0.14479448459885902,
+      "lyapunov_per_step": 0.14432594636991386,
+      "lyapunov_second_half": 0.14385740814096873,
+      "mean_activity": 0.24768243602738949,
+      "mean_boundary_fraction": 0.7146116892496746,
+      "mean_spatial_variance": 0.17387262825650396,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 2687,
+        "minimum": 0.07028065949627502,
+        "rate": 0.021888237210817858
+      },
+      "seed": 324012,
+      "spectral_entropy": 0.648257590106477
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.485775910254233e-08,
+      "lyapunov_first_half": 0.03291280221076046,
+      "lyapunov_per_step": 0.03300522000124237,
+      "lyapunov_second_half": 0.03309763779172427,
+      "mean_activity": 0.26105437277874444,
+      "mean_boundary_fraction": 0.701171875,
+      "mean_spatial_variance": 0.1826820511778351,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324012,
+      "spectral_entropy": 0.8711703569933089
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.485775910254233e-08,
+      "lyapunov_first_half": -662.8005155676274,
+      "lyapunov_per_step": -668.7289739074413,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009000049783018937,
+      "mean_boundary_fraction": 0.9978013038635254,
+      "mean_spatial_variance": 0.0005095906722937249,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324012,
+      "spectral_entropy": 0.7753015909265197
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.511052757536163e-08,
+      "lyapunov_first_half": 0.14485317673380466,
+      "lyapunov_per_step": 0.13884390873746277,
+      "lyapunov_second_half": 0.13283464074112092,
+      "mean_activity": 0.24715823734732112,
+      "mean_boundary_fraction": 0.7133167584737141,
+      "mean_spatial_variance": 0.17303259396430803,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 5152,
+        "minimum": 0.05193330022147315,
+        "rate": 0.04196806777451939
+      },
+      "seed": 324013,
+      "spectral_entropy": 0.6469549063367108
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.511052757536163e-08,
+      "lyapunov_first_half": 0.03309764203653349,
+      "lyapunov_per_step": 0.03674418617512368,
+      "lyapunov_second_half": 0.04039073031371387,
+      "mean_activity": 0.26186427209177054,
+      "mean_boundary_fraction": 0.702799638112386,
+      "mean_spatial_variance": 0.18210314411408035,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 121771,
+        "minimum": 0.0,
+        "rate": 0.9919436298468557
+      },
+      "seed": 324013,
+      "spectral_entropy": 0.8471503056422786
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.511052757536163e-08,
+      "lyapunov_first_half": -661.4804848678634,
+      "lyapunov_per_step": -668.0689585575594,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009539380733301073,
+      "mean_boundary_fraction": 0.9977138837178547,
+      "mean_spatial_variance": 0.0005376974797837164,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324013,
+      "spectral_entropy": 0.7680483819317626
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.367265197899542e-08,
+      "lyapunov_first_half": 0.13889658280706024,
+      "lyapunov_per_step": 0.13233360245714484,
+      "lyapunov_second_half": 0.12577062210722945,
+      "mean_activity": 0.2480207570042694,
+      "mean_boundary_fraction": 0.7143266995747883,
+      "mean_spatial_variance": 0.17454557404562365,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 7240,
+        "minimum": 0.05863916658482423,
+        "rate": 0.05897686542847833
+      },
+      "seed": 324014,
+      "spectral_entropy": 0.7089045313044801
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.367265197899542e-08,
+      "lyapunov_first_half": 0.0194094619072285,
+      "lyapunov_per_step": 0.01587287595819724,
+      "lyapunov_second_half": 0.012336290009165975,
+      "mean_activity": 0.2582472388166934,
+      "mean_boundary_fraction": 0.705078125,
+      "mean_spatial_variance": 0.1819827162544243,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122760,
+        "minimum": 0.0,
+        "rate": 1.0
+      },
+      "seed": 324014,
+      "spectral_entropy": 0.8077661850459438
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.367265197899542e-08,
+      "lyapunov_first_half": -662.1414810111626,
+      "lyapunov_per_step": -668.399456629209,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0009225266307595348,
+      "mean_boundary_fraction": 0.9978283246358235,
+      "mean_spatial_variance": 0.0005384725642390009,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 120786,
+        "minimum": 0.0,
+        "rate": 0.9839198435972629
+      },
+      "seed": 324014,
+      "spectral_entropy": 0.7724382951279816
+    },
+    {
+      "condition": "full",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.402811519341412e-08,
+      "lyapunov_first_half": 0.14907983641073302,
+      "lyapunov_per_step": 0.14591272003660888,
+      "lyapunov_second_half": 0.14274560366248476,
+      "mean_activity": 0.2464723425800912,
+      "mean_boundary_fraction": 0.7138509750366211,
+      "mean_spatial_variance": 0.1731074510680628,
+      "near_periodic": false,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 1911,
+        "minimum": 0.04787191192284326,
+        "rate": 0.015566959921798632
+      },
+      "seed": 324015,
+      "spectral_entropy": 0.6211696940699923
+    },
+    {
+      "condition": "attraction_only",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.402811519341412e-08,
+      "lyapunov_first_half": 0.0009135729977314333,
+      "lyapunov_per_step": 0.000456792341914394,
+      "lyapunov_second_half": 1.1686097354797916e-08,
+      "mean_activity": 0.2580632667595637,
+      "mean_boundary_fraction": 0.7047526041666666,
+      "mean_spatial_variance": 0.18059825744421687,
+      "near_periodic": true,
+      "range_max": 1.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 122265,
+        "minimum": 0.0,
+        "rate": 0.9959677419354839
+      },
+      "seed": 324015,
+      "spectral_entropy": 0.8606511993356953
+    },
+    {
+      "condition": "norm_matched_sham",
+      "dtype": "fp32",
+      "finite": true,
+      "initial_perturbation_realized_rms": 7.402811519341412e-08,
+      "lyapunov_first_half": -656.208780893239,
+      "lyapunov_per_step": -665.4331065702472,
+      "lyapunov_second_half": -674.6574322472553,
+      "mean_activity": 0.0012179959706912769,
+      "mean_boundary_fraction": 0.9968452453613281,
+      "mean_spatial_variance": 0.0006351934939228254,
+      "near_periodic": true,
+      "range_max": 0.0,
+      "range_min": 0.0,
+      "recurrence": {
+        "comparisons": 122760,
+        "events": 119805,
+        "minimum": 0.0,
+        "rate": 0.9759286412512219
+      },
+      "seed": 324015,
+      "spectral_entropy": 0.7332189428659365
+    }
+  ],
+  "run_id": "SL8B-AV3N1-TORCH-DIRECT-PRECISION-REPLICATION-20260905-001",
+  "technical_complete": false,
+  "technical_gates": {
+    "all_finite": true,
+    "all_ranges_valid": true,
+    "fp32_perturbations_in_range": false,
+    "fp64_perturbations_in_range": false,
+    "model_forward_zero": true,
+    "oracle_passed": true,
+    "paid_cost_zero": true,
+    "peak_memory_at_most_8_gib": true,
+    "trajectory_count_exact_96": true
+  },
+  "technical_oracle": {
+    "comparisons": [
+      {
+        "condition": "full",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324900
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324900
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp64",
+        "maximum_abs_difference": 2.7755575615628914e-17,
+        "oracle_seed": 324900
+      },
+      {
+        "condition": "full",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324901
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324901
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp64",
+        "maximum_abs_difference": 1.1102230246251565e-16,
+        "oracle_seed": 324901
+      },
+      {
+        "condition": "full",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324902
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324902
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp64",
+        "maximum_abs_difference": 1.1102230246251565e-16,
+        "oracle_seed": 324902
+      },
+      {
+        "condition": "full",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324903
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp64",
+        "maximum_abs_difference": 0.0,
+        "oracle_seed": 324903
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp64",
+        "maximum_abs_difference": 1.1102230246251565e-16,
+        "oracle_seed": 324903
+      },
+      {
+        "condition": "full",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.304282074154344e-08,
+        "oracle_seed": 324900
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp32",
+        "maximum_abs_difference": 2.9796281220129117e-08,
+        "oracle_seed": 324900
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.379145967017052e-08,
+        "oracle_seed": 324900
+      },
+      {
+        "condition": "full",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.299365629125475e-08,
+        "oracle_seed": 324901
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp32",
+        "maximum_abs_difference": 2.980083046999482e-08,
+        "oracle_seed": 324901
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.450222800324923e-08,
+        "oracle_seed": 324901
+      },
+      {
+        "condition": "full",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.29195747725575e-08,
+        "oracle_seed": 324902
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp32",
+        "maximum_abs_difference": 2.9786643263030044e-08,
+        "oracle_seed": 324902
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.327334944877805e-08,
+        "oracle_seed": 324902
+      },
+      {
+        "condition": "full",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.29774549176787e-08,
+        "oracle_seed": 324903
+      },
+      {
+        "condition": "attraction_only",
+        "dtype": "fp32",
+        "maximum_abs_difference": 2.9791800248979428e-08,
+        "oracle_seed": 324903
+      },
+      {
+        "condition": "norm_matched_sham",
+        "dtype": "fp32",
+        "maximum_abs_difference": 6.429563359500179e-08,
+        "oracle_seed": 324903
+      }
+    ],
+    "fp32_kernel_sum_abs_error": 0.0,
+    "fp32_maximum_abs_difference": 6.450222800324923e-08,
+    "fp64_kernel_sum_abs_error": 2.220446049250313e-16,
+    "fp64_maximum_abs_difference": 1.1102230246251565e-16,
+    "gates": {
+      "fp32_kernel_error_le_2e_6": true,
+      "fp32_max_le_2e_6": true,
+      "fp64_kernel_error_le_1e_12": true,
+      "fp64_max_le_1e_12": true,
+      "twelve_fp32_comparisons": true,
+      "twelve_fp64_comparisons": true
+    },
+    "passed": true
+  },
+  "trajectory_count": 96
+}

@@ -1,0 +1,559 @@
+{
+  "claim_boundary": {
+    "not_proved": "infinite-time continuous chaos of the repeatedly rounded finite-state binary implementation",
+    "proved_if_pass": "AA14 certificate remains valid when all implementation floating inputs are interpreted as their exact binary64 values"
+  },
+  "classification": "BINARY64_EXACT_COUPLED_ATTRACTOR_CERTIFICATE_ROBUST",
+  "completed_utc": "2026-09-13T09:21:53.319387+00:00",
+  "coupling_checks": {
+    "brain-symphony": {
+      "nonnegative": true,
+      "row_stochastic": true,
+      "row_sum_max_abs_error": "9.714451465470119728706777095794677734375E-17"
+    },
+    "happy-computer": {
+      "nonnegative": true,
+      "row_stochastic": true,
+      "row_sum_max_abs_error": "1.11022302462515654042363166809082031250E-16"
+    }
+  },
+  "coupling_literal_match": {
+    "brain-symphony": true,
+    "happy-computer": true
+  },
+  "elapsed_seconds": 4.424083471298218,
+  "environment": {
+    "python": "3.12.14"
+  },
+  "gates": {
+    "aa10_aa2_binary64_couplings_match": true,
+    "aa10_candidate_classification": true,
+    "aa2_eta_is_expected_binary64_value": true,
+    "aa5_exact_real_global_attractor_gates": true,
+    "actual_source_structure_matches_reduction": true,
+    "all_binary64_exact_decimal_interval_certificates_pass": true,
+    "all_inputs_unchanged": true,
+    "couplings_nonnegative_row_stochastic": true,
+    "expected_task_sets_match": true
+  },
+  "inputs": {
+    "aa10_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA10-ROTATED-BOX-BOUNDARY-SCREEN-20260913-001/result.json",
+      "sha256": "f4fa5fd4d077197ba458696684039928f9527219b7f3cd5cfc659bf193970fbc"
+    },
+    "aa14_interval_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/src/run_v3aa14_decimal_cleanroom_independent_replication.py",
+      "sha256": "c0b3a09d372690e4ae2ef246fcf1ec910091fad6db67eaddecbf54112cc003d1"
+    },
+    "aa2_run_lock": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA2-FIXED-CONTEXT-LATENT-LOOP-CONFIRM-20260913-001/run_lock.json",
+      "sha256": "857626f003c5c36269b68f74aad5b98dc643b44388dc38c58dc9f8610c2f4739"
+    },
+    "aa5_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA5-FIXED-CONTEXT-ATTRACTOR-THEOREM-AUDIT-20260913-001/result.json",
+      "sha256": "a3a5b8f1e0086f7d116cfc4dcbef1355db168b9b4152609706ab30e05d0d58c9"
+    },
+    "config": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/v3aa15_binary64_exact_input_robustness_config.json",
+      "sha256": "897efe06ec71f235f5e7afa9b98f682e1286ae2e5b8dae8e76ddadd427371902"
+    },
+    "coupled_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/src/run_v3aa_fixed_context_latent_loop_confirmation.py",
+      "sha256": "66cd1b32cc979dcd7eaada8f7362bc415de3c365a71b6884a6d7d820e4d87074"
+    },
+    "field_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/semantic_lenia_autonomous.py",
+      "sha256": "4aa8871f4e837454a323bc0e1a5b1df116ad6089ef0fa91d66dfe639ff2d01bc"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/V3AA15_BINARY64_EXACT_INPUT_ROBUSTNESS_PREREG_20260913_JA.md",
+      "sha256": "059cd9ee3557f31a06cf1e77b6890d19b096208783b2478c548d309de581a5be"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/src/run_v3aa15_binary64_exact_input_robustness.py",
+      "sha256": "04a7c615a0d259e6e3b98eaf176f6867a1d27c6fedc556e8dd8c1b6cf53508bb"
+    },
+    "v3t_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/runs/SL8B-AV3T-HOMOGENEOUS-HORSESHOE-20260906-001/result.json",
+      "sha256": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"
+    }
+  },
+  "numeric_interpretation": {
+    "decimal_precision_digits": 80,
+    "feedback_eta_binary64_exact": "0.01000000000000000020816681711721685132943093776702880859375",
+    "feedback_multiplier_interval": [
+      "0.99004983374916805336781045450104254351166067593828034948215270078268311589086982",
+      "1.0100501670841680577524243853134843697312438993181308317891416505003796170215283"
+    ],
+    "json_float": "parse as binary64, then Decimal.from_float exact expansion",
+    "maximum_subdivision_depth": 14,
+    "parameter_strings": "round to binary64, then Decimal.from_float exact expansion"
+  },
+  "package_fingerprint_after": "afd62f78a4091b959452ba9eb919dbafd97ab25a58714458ab2d989e4f29f209",
+  "package_fingerprint_before": "afd62f78a4091b959452ba9eb919dbafd97ab25a58714458ab2d989e4f29f209",
+  "package_fingerprint_unchanged": true,
+  "run_id": "SL8B-AV3AA15-BINARY64-EXACT-ROBUSTNESS-20260913-001",
+  "safety": {
+    "gpu_forward": 0,
+    "model_download": 0,
+    "model_forward": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "source_structure_checks": {
+    "coupled_field_update_clips_to_unit_cube_ast": true,
+    "expected_embedding_uses_probability_weighted_matrix_product_ast": true,
+    "feedback_multiplier_has_channel_broadcast_ast": true,
+    "feedback_uses_tanh_then_exp_ast": true,
+    "field_step_clips_to_unit_cube_ast": true,
+    "fixed_forward_explicit_no_cache_ast": true,
+    "fixed_forward_softmax_then_expected_embedding_ast": true,
+    "normalized_spatial_kernel_ast": true,
+    "spatially_constant_linear_channel_coupling_ast": true
+  },
+  "status": "PASS",
+  "task_results": {
+    "brain-symphony": {
+      "basis_determinant_interval": [
+        "1.0000000000000002912021349721817133951129870310537832926448186451795321917044177",
+        "1.0000000000000002912021349721817133951129870310537832926448186451795321917044181"
+      ],
+      "branch_axis0_target_coordinate_intervals": {
+        "I0": [
+          "-0.088876688922966452168297049906938268082767791897377224569272538744262196388659169",
+          "-0.060876688922966440242267189943128732652040898505277024027671878093843754839840013"
+        ],
+        "I1": [
+          "0.0080912947164775021212520654781217462290557421536204711513159290642946196503618072",
+          "0.056980183605366400620443448649126378164077007800804974974190335411873574826806270"
+        ]
+      },
+      "branch_separation_gap": "0.068967983639443942363519255421250478881096640658897495178987807158138374490201820",
+      "branches": {
+        "I0": {
+          "center_scalar": "0.146769923494297460653257303420105017721652984619140625",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 16,
+                "failed_leaf": null,
+                "maximum_depth_reached": 4,
+                "minimum_certified_leaf_margin": "0.003150514060285662093807459520722866718886354486244944245158280875732868985946841",
+                "pass": true,
+                "visited_cells": 31
+              },
+              "upper": {
+                "certified_leaf_cells": 32,
+                "failed_leaf": null,
+                "maximum_depth_reached": 5,
+                "minimum_certified_leaf_margin": "0.001027911293926004195095240704059477033864820105407205437099016602937077680012074",
+                "pass": true,
+                "visited_cells": 63
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000923270121984453322166779305062329719439403558323148963401144345917582458734596",
+                "pass": true,
+                "visited_cells": 255
+              },
+              "upper": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000894015520842634157657524070200244590053856262998946559180372264278508321924508",
+                "pass": true,
+                "visited_cells": 255
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 134,
+                "failed_leaf": null,
+                "maximum_depth_reached": 8,
+                "minimum_certified_leaf_margin": "0.000070635824939979820502937146842242996369906511349357775936965722761255021971238",
+                "pass": true,
+                "visited_cells": 267
+              },
+              "upper": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000021447006335550587605697593371400348205252298217310663646257004166968092528385",
+                "pass": true,
+                "visited_cells": 255
+              }
+            }
+          },
+          "halfwidth": [
+            "0.0140000000000000020261570199409106862731277942657470703125",
+            "0.0036363636363636359268014519585676680435426533222198486328125",
+            "0.0036363636363636359268014519585676680435426533222198486328125"
+          ],
+          "minimum_certified_leaf_margin": "0.000021447006335550587605697593371400348205252298217310663646257004166968092528385",
+          "orientation": [
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "-0.088876688922966452168297049906938268082767791897377224569272538744262196388659169",
+              "-0.060876688922966440242267189943128732652040898505277024027671878093843754839840013"
+            ],
+            [
+              "-0.0036363636363636378258914008190360948382425031467865760385030558012093911316825096",
+              "0.0036363636363636354261400861721363941500470455700151502262714605419375919951690726"
+            ],
+            [
+              "-0.0036363636363636349126035490851312713680032941235166152789540268661368641586480573",
+              "0.0036363636363636397121061783789306727443942092770594669034172173846804624316749293"
+            ]
+          ]
+        },
+        "I1": {
+          "center_scalar": "0.208784517762841737020806931468541733920574188232421875",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 8,
+                "failed_leaf": null,
+                "maximum_depth_reached": 3,
+                "minimum_certified_leaf_margin": "0.001751238920470264418629898729874780104357572529518231831726054474058763852224694",
+                "pass": true,
+                "visited_cells": 15
+              },
+              "upper": {
+                "certified_leaf_cells": 202,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000004488664175108366063766575692238268689742869399864571237755883121186326668682",
+                "pass": true,
+                "visited_cells": 403
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 113,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000043728715142155867260456056148442966203359132968645173325995247475945017547661",
+                "pass": true,
+                "visited_cells": 225
+              },
+              "upper": {
+                "certified_leaf_cells": 123,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000012939674967089640090856232757784386357685741480938884043758706872158246947523",
+                "pass": true,
+                "visited_cells": 245
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000005923480616052639400794889725225134633239083507582758860156124778823118366921",
+                "pass": true,
+                "visited_cells": 351
+              },
+              "upper": {
+                "certified_leaf_cells": 154,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000005749919496603481334391573572796047665596807374063777286693546998318517785777",
+                "pass": true,
+                "visited_cells": 307
+              }
+            }
+          },
+          "halfwidth": [
+            "0.024444444444444442254837923655941267497837543487548828125",
+            "0.00886363636363636346604533144954984891228377819061279296875",
+            "0.00886363636363636346604533144954984891228377819061279296875"
+          ],
+          "minimum_certified_leaf_margin": "0.000004488664175108366063766575692238268689742869399864571237755883121186326668682",
+          "orientation": [
+            -1,
+            -1,
+            -1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "0.0080912947164775021212520654781217462290557421536204711513159290642946196503618072",
+              "0.056980183605366400620443448649126378164077007800804974974190335411873574826806270"
+            ],
+            [
+              "-0.0088636363636363644938771712613839891591432791868033673843415124103311151230156990",
+              "0.0088636363636363655366273776007404782394978310455599335976931283441803297576923270"
+            ],
+            [
+              "-0.0088636363636363675758261937067823477338621609209892187049132922542571508377915700",
+              "0.0088636363636363654903257810280693695731530572034760862782100603865587215684383146"
+            ]
+          ]
+        }
+      },
+      "minimum_certified_leaf_margin": "0.000004488664175108366063766575692238268689742869399864571237755883121186326668682",
+      "pass": true,
+      "structural_gates": {
+        "all_faces_decimal_interval_certified": true,
+        "basis_determinant_interval_excludes_abs_le_threshold": true,
+        "both_domains_contained_in_target": true,
+        "both_domains_inside_open_field_cube": true,
+        "branch_boxes_strictly_separated": true,
+        "target_inside_open_field_cube": true
+      },
+      "target_physical_intervals": [
+        [
+          "0.12642421494325616115896798584430091542915768205436168762483200597065134164476151",
+          "0.25357578505674384328192411265632524626536899030891956237516799402934865835523849"
+        ],
+        [
+          "0.12469088178513582452787076299759037659006740033752718647772622984396494183467750",
+          "0.25530911821486417991302133550303578510445927202575406352227377015603505816532250"
+        ],
+        [
+          "0.12387491467077530519385393200497322280773449975564233773256159567600909188200829",
+          "0.25612508532922469924703816649565293888679217260763891226743840432399090811799171"
+        ]
+      ],
+      "total_visited_cells": 2672
+    },
+    "happy-computer": {
+      "basis_determinant_interval": [
+        "1.0000000000000001757760162772199568268001726939055178062939358274625746332488879",
+        "1.0000000000000001757760162772199568268001726939055178062939358274625746332488883"
+      ],
+      "branch_axis0_target_coordinate_intervals": {
+        "I0": [
+          "-0.088876688922966452051753856792782876860665496700108083427964076018734316931063980",
+          "-0.060876688922966440358810383057284123874143193702546165168980340819371634297435202"
+        ],
+        "I1": [
+          "0.0080912947164775024053260986938755410000345167492668659088794050055405696007269317",
+          "0.056980183605366400336369415433372583393098233205158580216626859470627624876441145"
+        ]
+      },
+      "branch_separation_gap": "0.068967983639443942764136481751159664874177710451813031077859745824912203898162134",
+      "branches": {
+        "I0": {
+          "center_scalar": "0.146769923494297460653257303420105017721652984619140625",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 16,
+                "failed_leaf": null,
+                "maximum_depth_reached": 4,
+                "minimum_certified_leaf_margin": "0.003158524116599839227172437272940738939942133902466196027176941949861600497290105",
+                "pass": true,
+                "visited_cells": 31
+              },
+              "upper": {
+                "certified_leaf_cells": 32,
+                "failed_leaf": null,
+                "maximum_depth_reached": 5,
+                "minimum_certified_leaf_margin": "0.001055381187643619476494140803282618391368692624061141813164285733600565646366693",
+                "pass": true,
+                "visited_cells": 63
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000853848064972716651166331698932366018274326816286222024637636329810693508255984",
+                "pass": true,
+                "visited_cells": 255
+              },
+              "upper": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000893941994653113588058254241423252335310589215841381145393840411565134701288879",
+                "pass": true,
+                "visited_cells": 255
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000060480685947113305948431797447038528138127045262132301302640104094807379842343",
+                "pass": true,
+                "visited_cells": 255
+              },
+              "upper": {
+                "certified_leaf_cells": 133,
+                "failed_leaf": null,
+                "maximum_depth_reached": 8,
+                "minimum_certified_leaf_margin": "0.000059048789731913916753268450887678991152552056568501579115092130448560905310155",
+                "pass": true,
+                "visited_cells": 265
+              }
+            }
+          },
+          "halfwidth": [
+            "0.0140000000000000020261570199409106862731277942657470703125",
+            "0.0036363636363636359268014519585676680435426533222198486328125",
+            "0.0036363636363636359268014519585676680435426533222198486328125"
+          ],
+          "minimum_certified_leaf_margin": "0.000059048789731913916753268450887678991152552056568501579115092130448560905310155",
+          "orientation": [
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "-0.088876688922966452051753856792782876860665496700108083427964076018734316931063980",
+              "-0.060876688922966440358810383057284123874143193702546165168980340819371634297435202"
+            ],
+            [
+              "-0.0036363636363636348582053918244474301601304031546742650181290785515073122599822475",
+              "0.0036363636363636372579567064713471308483258607314456908303606738107791113964956841"
+            ],
+            [
+              "-0.0036363636363636366895723307647510907568536675949580946606293735989444637561188623",
+              "0.0036363636363636366895723307647510907568536675949580946606293735989444637561188623"
+            ]
+          ]
+        },
+        "I1": {
+          "center_scalar": "0.208784517762841737020806931468541733920574188232421875",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 8,
+                "failed_leaf": null,
+                "maximum_depth_reached": 3,
+                "minimum_certified_leaf_margin": "0.001679014647293138659327809078201280937192945859631180512250612347961574953371194",
+                "pass": true,
+                "visited_cells": 15
+              },
+              "upper": {
+                "certified_leaf_cells": 201,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000019486485926580923414736690730739250864812299972842403162893694129804369697998",
+                "pass": true,
+                "visited_cells": 401
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 122,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000088607230457567055052961708997449343564524967694200484351309137758143184901243",
+                "pass": true,
+                "visited_cells": 243
+              },
+              "upper": {
+                "certified_leaf_cells": 109,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000064600335139545882534887415721165335051969154293449396627926393778500420006256",
+                "pass": true,
+                "visited_cells": 217
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 139,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000034258290243232548696490610596868353929448318152997646937042068627956667258285",
+                "pass": true,
+                "visited_cells": 277
+              },
+              "upper": {
+                "certified_leaf_cells": 171,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000084262601592140384290061269019352785820995686645798415540377819380392733052401",
+                "pass": true,
+                "visited_cells": 341
+              }
+            }
+          },
+          "halfwidth": [
+            "0.024444444444444442254837923655941267497837543487548828125",
+            "0.00886363636363636346604533144954984891228377819061279296875",
+            "0.00886363636363636346604533144954984891228377819061279296875"
+          ],
+          "minimum_certified_leaf_margin": "0.000019486485926580923414736690730739250864812299972842403162893694129804369697998",
+          "orientation": [
+            -1,
+            -1,
+            -1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "0.0080912947164775024053260986938755410000345167492668659088794050055405696007269317",
+              "0.056980183605366400336369415433372583393098233205158580216626859470627624876441145"
+            ],
+            [
+              "-0.0088636363636363641522865601282484888144268355826012261593160777221871011955362495",
+              "0.0088636363636363631095363537888919997340722837238446599459644617883378865608596225"
+            ],
+            [
+              "-0.0088636363636363653252993485396221294011152126391575666089361597653842467597932747",
+              "0.0088636363636363653252993485396221294011152126391575666089361597653842467597932757"
+            ]
+          ]
+        }
+      },
+      "minimum_certified_leaf_margin": "0.000019486485926580923414736690730739250864812299972842403162893694129804369697998",
+      "pass": true,
+      "structural_gates": {
+        "all_faces_decimal_interval_certified": true,
+        "basis_determinant_interval_excludes_abs_le_threshold": true,
+        "both_domains_contained_in_target": true,
+        "both_domains_inside_open_field_cube": true,
+        "branch_boxes_strictly_separated": true,
+        "target_inside_open_field_cube": true
+      },
+      "target_physical_intervals": [
+        [
+          "0.12469651537784369793074792853478606773048612411529273720550125415093209446659726",
+          "0.25530348462215630651014416996584009396404054824798851279449874584906790553340274"
+        ],
+        [
+          "0.12371944052878752912403987089091258600570545762579640046301277650758060344671206",
+          "0.25628055947121247531685222760971357568882121473748484953698722349241939655328794"
+        ],
+        [
+          "0.12623732445218198858920349946690103419000205841307475350074661599536159951873147",
+          "0.25376267554781801585168859903372512750452461395020649649925338400463840048126853"
+        ]
+      ],
+      "total_visited_cells": 2618
+    }
+  },
+  "theorem_result_if_pass": {
+    "exact_real_fixed_context_coupled_global_attractor": true,
+    "one_sided_full_two_shift_is_continuous_factor_of_compact_forward_invariant_subset": true,
+    "topological_entropy_lower_bound_nats_per_step": "0.69314718055994530941723212145817656807550013436025525412068000949339362196969472"
+  }
+}

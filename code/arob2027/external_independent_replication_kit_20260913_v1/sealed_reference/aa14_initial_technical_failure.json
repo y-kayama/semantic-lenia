@@ -1,0 +1,16 @@
+{
+  "run_id": "SL8B-AV3AA14-DECIMAL-CLEANROOM-REPLICATION-20260913-001",
+  "status": "TECHNICAL_FAILURE",
+  "failed_at_jst": "2026-09-13T18:17:27+09:00",
+  "stage": "configuration type conversion before interval computation",
+  "exception_type": "TypeError",
+  "exception_message": "bad operand type for unary -: 'str'",
+  "source_location": "run_v3aa14_decimal_cleanroom_independent_replication.py:559",
+  "cause": "feedback_eta was intentionally stored as a JSON string for exact decimal representation, but it was not explicitly converted to Decimal before constructing [-eta, eta].",
+  "scientific_interpretation_allowed": false,
+  "candidate_or_threshold_changed": false,
+  "evidence_files_written_before_failure": [
+    "run_lock.json"
+  ],
+  "planned_action": "Preserve this run, document a technical amendment limited to Decimal conversion and run ID/config path, then rerun under a new immutable run ID."
+}

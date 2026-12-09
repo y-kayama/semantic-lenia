@@ -1,0 +1,383 @@
+{
+  "attractor_evidence_gates": {
+    "basin_robustness": true,
+    "lle_positive_16_of_16_at_8192_16384_32768": true,
+    "nonperiodic_48_of_48": true,
+    "stationarity_all_three": true,
+    "survival_48_of_48": true,
+    "technical_all": true
+  },
+  "basin_robustness": {
+    "maximum_absolute_standardized_difference": 0.34611218234600244,
+    "rows": [
+      {
+        "base_between_seed_sd": 0.0011922239791601896,
+        "group": "neighbor_1e-7",
+        "mean_difference": 2.1785497665405273e-05,
+        "metric": "mass",
+        "passes_abs_le_1": true,
+        "standardized_difference": 0.01827299068481337
+      },
+      {
+        "base_between_seed_sd": 0.0013118170900270343,
+        "group": "neighbor_1e-7",
+        "mean_difference": -1.8551945686340332e-05,
+        "metric": "spatial_variance",
+        "passes_abs_le_1": true,
+        "standardized_difference": -0.014142174109012414
+      },
+      {
+        "base_between_seed_sd": 0.005559517536312342,
+        "group": "neighbor_1e-7",
+        "mean_difference": 0.0003941655158996582,
+        "metric": "boundary_fraction",
+        "passes_abs_le_1": true,
+        "standardized_difference": 0.0708992306122143
+      },
+      {
+        "base_between_seed_sd": 0.0011922239791601896,
+        "group": "neighbor_1e-3",
+        "mean_difference": -9.79304313659668e-05,
+        "metric": "mass",
+        "passes_abs_le_1": true,
+        "standardized_difference": -0.0821409677021843
+      },
+      {
+        "base_between_seed_sd": 0.0013118170900270343,
+        "group": "neighbor_1e-3",
+        "mean_difference": -0.00041282176971435547,
+        "metric": "spatial_variance",
+        "passes_abs_le_1": true,
+        "standardized_difference": -0.31469461165950197
+      },
+      {
+        "base_between_seed_sd": 0.005559517536312342,
+        "group": "neighbor_1e-3",
+        "mean_difference": -0.0019242167472839355,
+        "metric": "boundary_fraction",
+        "passes_abs_le_1": true,
+        "standardized_difference": -0.34611218234600244
+      }
+    ]
+  },
+  "classification": "finite-horizon attractor evidence supported",
+  "created_utc": "2026-09-06T00:28:58.166985+00:00",
+  "elapsed_seconds": 376.15126514434814,
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+    "numpy": "2.5.2",
+    "peak_memory_bytes": 64859136,
+    "python": "3.12.14",
+    "torch": "2.11.0+cu128"
+  },
+  "gpu_field_state_step_updates": 1597440,
+  "gpu_tangent_jvp_updates": 524288,
+  "inputs": {
+    "burn_in": 512,
+    "checkpoints": [
+      4096,
+      8192,
+      16384,
+      24576,
+      32768
+    ],
+    "created_utc": "2026-09-06T00:22:42.047928+00:00",
+    "device": "NVIDIA RTX PRO 4500 Blackwell",
+    "download": 0,
+    "dtype": "fp64",
+    "jvp_source_sha256": "c64556e7db33a50c34b587bff8a60f001cf795fb142738fb3d32195d0e85c828",
+    "model_forward": 0,
+    "model_source_sha256": "8d96c09296ff843fe6565880de0ce1a16714e092d0db443fa0349e728e2e7eb6",
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0,
+    "params": {
+      "beta": 0.27782248418263406,
+      "channels": 3,
+      "dt": 0.15238478440152015,
+      "mu": 0.17300517615672792,
+      "radius": 4,
+      "ring_center": 0.3331881482226106,
+      "ring_width": 0.147370416496886,
+      "sigma": 0.027859182573977948,
+      "size": 32
+    },
+    "perturbation_rms_targets": [
+      1e-07,
+      0.001
+    ],
+    "protocol_sha256": "f19499805f6d1ee93853270d6a3b888e0eb425a94b51028b0521e2a101a9b4a0",
+    "run_id": "SL8B-AV3U-LONG-HORIZON-BASIN-PERSISTENCE-20260906-001",
+    "sample_every": 64,
+    "seeds": [
+      330000,
+      330001,
+      330002,
+      330003,
+      330004,
+      330005,
+      330006,
+      330007,
+      330008,
+      330009,
+      330010,
+      330011,
+      330012,
+      330013,
+      330014,
+      330015
+    ],
+    "source_sha256_at_start": "9f70395cb32adbc3048c7b98f2ec4acaa0af3b295418acc90bc0b200ab5c1b1c",
+    "steps": 32768,
+    "v3t_result_sha256": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"
+  },
+  "leading_tangent": {
+    "checkpoints": {
+      "16384": {
+        "median": 0.08794769122259616,
+        "minimum": 0.07628181486651409,
+        "positive_count": 16,
+        "values": [
+          0.09966667476028368,
+          0.07848626677209192,
+          0.10341451413072744,
+          0.09252957082430213,
+          0.08840791640875612,
+          0.0840042149068625,
+          0.09889465171244505,
+          0.0786866859721429,
+          0.07628181486651409,
+          0.0874874660364362,
+          0.08616589384131268,
+          0.10540467433995038,
+          0.08299580469268758,
+          0.11046130119851721,
+          0.08343103758950313,
+          0.09470406945165755
+        ]
+      },
+      "24576": {
+        "median": 0.08483754355534259,
+        "minimum": 0.07184926049004765,
+        "positive_count": 16,
+        "values": [
+          0.09652671158645927,
+          0.07284455153265716,
+          0.09425454170976073,
+          0.08988734434616612,
+          0.08310924222599965,
+          0.0821068986594818,
+          0.09606917479069292,
+          0.07544957614264636,
+          0.07184926049004765,
+          0.08306067395652339,
+          0.08060917332113211,
+          0.10271273571801694,
+          0.07650608281673339,
+          0.10832596218944494,
+          0.08720624026808016,
+          0.08656584488468555
+        ]
+      },
+      "32768": {
+        "median": 0.08264108252000518,
+        "minimum": 0.0696224834873109,
+        "positive_count": 16,
+        "values": [
+          0.09490429167357739,
+          0.07318002855870992,
+          0.08987805842984942,
+          0.08515410486721389,
+          0.08080113309466624,
+          0.0826792207574758,
+          0.09526178003859204,
+          0.07438166679392633,
+          0.0696224834873109,
+          0.0809092951224894,
+          0.08157356667332777,
+          0.09774263580937681,
+          0.07200889360723697,
+          0.10405392111008438,
+          0.08977417607527223,
+          0.08260294428253456
+        ]
+      },
+      "4096": {
+        "median": 0.10340966308160127,
+        "minimum": 0.08472716996766572,
+        "positive_count": 16,
+        "values": [
+          0.10947731451495812,
+          0.11094874770804886,
+          0.11819342249664722,
+          0.10514098955574269,
+          0.10167833660745984,
+          0.09372136970349487,
+          0.11323783885654426,
+          0.08992225747890359,
+          0.08472716996766572,
+          0.09503221824162722,
+          0.09847820236397586,
+          0.12637988883699336,
+          0.08473438993694216,
+          0.10886195224910655,
+          0.09492285668663492,
+          0.11380612070534468
+        ]
+      },
+      "8192": {
+        "median": 0.09249382100683823,
+        "minimum": 0.08108610524431281,
+        "positive_count": 16,
+        "values": [
+          0.103323967592865,
+          0.09136229339471313,
+          0.10771434739699126,
+          0.09713580731276839,
+          0.09362534861896332,
+          0.08847671964692672,
+          0.1041729286846077,
+          0.08108610524431281,
+          0.0860465186970627,
+          0.08769602300015222,
+          0.08944313781129032,
+          0.1234643141246039,
+          0.08211929021198638,
+          0.10484952553331583,
+          0.0832081654696184,
+          0.09631638143432664
+        ]
+      }
+    },
+    "lost_positive_16384_to_32768_count": 0
+  },
+  "model_forward": 0,
+  "network": 0,
+  "nonperiodicity": {
+    "minimum_last_window_feature_rms": 0.007192846099996813,
+    "near_periodic_count": 0,
+    "nonperiodic_count": 48
+  },
+  "paid_cost_jpy": 0,
+  "perturbation_actual_rms": {
+    "target_1e-3_max": 0.0010000000000000002,
+    "target_1e-3_min": 0.0009999999999999998,
+    "target_1e-7_max": 1.0000000000045099e-07,
+    "target_1e-7_min": 9.999999999956634e-08
+  },
+  "raw": {
+    "path": "runs/SL8B-AV3U-LONG-HORIZON-BASIN-PERSISTENCE-20260906-001/parts/long_horizon_raw.npz",
+    "sha256": "c925b12d6214b26215e129330ab5e59ca5c1cb42aa71c5988bd3fb420a719e87"
+  },
+  "recurrence": {
+    "median_rate": 1.0,
+    "minimum_rms": 0.007192846099996813,
+    "trajectory_positive_event_count": 48
+  },
+  "run_id": "SL8B-AV3U-LONG-HORIZON-BASIN-PERSISTENCE-20260906-001",
+  "saddle_evidence_gates": {
+    "four_base_lle_lose_positivity": false,
+    "four_families_escape_and_late_escape_present": false
+  },
+  "scope": {
+    "correlated_trajectories_per_family": 3,
+    "finite_horizon_steps_after_burn_in": 32768,
+    "independent_families": 16,
+    "not_proved": [
+      "infinite-time attractor",
+      "positive-measure basin",
+      "SRB measure",
+      "escape rate exactly zero"
+    ]
+  },
+  "stationarity": {
+    "boundary_fraction": {
+      "passes_10_percent": true,
+      "relative_change": 0.0013792892691926256,
+      "window_a_median": 0.9440104365348816,
+      "window_b_median": 0.9453125
+    },
+    "mass": {
+      "passes_10_percent": true,
+      "relative_change": 0.000639175372543277,
+      "window_a_median": 0.2515483796596527,
+      "window_b_median": 0.2517091631889343
+    },
+    "spatial_variance": {
+      "passes_10_percent": true,
+      "relative_change": 0.0014338486633997214,
+      "window_a_median": 0.17999675869941711,
+      "window_b_median": 0.18025484681129456
+    }
+  },
+  "survival": {
+    "escape_steps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "escaped_count": 0,
+    "family_escape_count": 0,
+    "later_escape_family_count": 0,
+    "survived_count": 48
+  },
+  "technical_gates": {
+    "all_features_finite": true,
+    "all_metrics_finite": true,
+    "all_tangent_logs_finite": true,
+    "checkpoint_count_5": true,
+    "independent_family_count_16": true,
+    "model_forward_zero": true,
+    "network_zero": true,
+    "paid_cost_zero": true,
+    "state_range_valid": true,
+    "trajectory_count_48": true,
+    "zero_tangent_norm_count_zero": true
+  }
+}

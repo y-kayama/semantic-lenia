@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "4bit_nf4",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 46,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.5129408981726571,
+  "r1_U_W1": 0.32258547121561626,
+  "natural_center_mu0_mean": 0.49516916167194724,
+  "natural_center_mu0_std": 0.017123780931763758,
+  "natural_center_mu0_early": 0.4886531466571614,
+  "natural_center_mu0_late": 0.5137305388785899,
+  "K_k_sensitivity_mean": 0.00016036449191147073,
+  "K_k_sensitivity_early": 0.0002255572120516935,
+  "K_k_sensitivity_late": 1.8365337759706046e-05,
+  "K_k_collapse_steps_lt_1e5": 256,
+  "K_k_sensitivity_min": 2.9258824624732965e-09,
+  "K_max_terminal_mean": 0.15274762022468452,
+  "K_max_terminal_early": 0.20450434111779334,
+  "K_max_terminal_late": 0.020864991310181723,
+  "S_attn_terminal_norm_mean": 0.3012429897872929,
+  "S_attn_terminal_norm_early": 0.2732482214379797,
+  "S_attn_terminal_norm_late": 0.36284769812855794,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.4886531466571614,
+      "U_std": 0.012422820382697998,
+      "K_k_mean": 0.0002255572120516935,
+      "V_q_median": 17429.58715969429,
+      "S_attn_terminal_norm_mean": 0.2732482214379797,
+      "r1_U": 0.32258547121561626
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.4878420962262899,
+      "U_std": 0.013068577527514655,
+      "K_k_mean": 0.00021864595337895738,
+      "V_q_median": 3239.2559991193675,
+      "S_attn_terminal_norm_mean": 0.27161839023799444,
+      "r1_U": 0.10333110754724764
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.49065362753346564,
+      "U_std": 0.013748944393810086,
+      "K_k_mean": 0.0001806172791237099,
+      "V_q_median": 14131.460177388275,
+      "S_attn_terminal_norm_mean": 0.29766510714463584,
+      "r1_U": 0.19333335920497444
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.5137305388785899,
+      "U_std": 0.013811826546178433,
+      "K_k_mean": 1.8365337759706046e-05,
+      "V_q_median": 0.0017101995174163692,
+      "S_attn_terminal_norm_mean": 0.36284769812855794,
+      "r1_U": 0.2027081509520412
+    }
+  },
+  "generated_text": " the secret to being a great ballerina—it’s all in the attitude. You can practice all day, night, or year, but you won’t succeed if you’re not fully invested in your craft.\nThe same goes for life’s disappointments. Overcoming obstacles, setbacks, and hardships is all a part of life. But if you’re not going to give 100 percent and approach it the right way, you’ll never make it. The right way is not a matter of attitude, but the right attitude is crucial. Read on for inspiration from the life of Nina Simone on how to keep your chin up when life gets hard.\nWhen she was 15 years old, Nina Simone received a scholarship to study music at the Juilliard School, one of the most prestigious music conservatories in the country. After two seasons, Simone realized that she was only good enough to play second fiddle in the orchestra; she couldn’t be the soloist.\nFor Simone, the realization was devastating. After she finishes her story, you’ll understand why.\nIn the story, Simone reflects on how she never would have made it as a ballerina, even though she had spent most of her life preparing for it. She decided she would try anything else—just not music. The thought of spending another 10 years at Juilliard with the same results was unbearable.\nThe problem was, Simone didn’t understand the difference between a life that feels right and a life that’s right. She thought she was living her dream, but it wasn’t a dream she had created. Instead, she had become the dream of her parents, who wanted her to be a dancer. It was an easy mistake to make—her parents knew what they wanted for her, and it was easy for her to believe it was what she wanted, too.\nThe important thing about Simone’s story is that she didn’t give up. She didn’t allow her parents’ disappointment to define who she was. She could have given up on her dream, but she didn’t. Instead, she turned to her own passion.\nIn just a few years, she had become a top vocal and piano performer. She practiced her craft every day, devoted her life to it, and believed that one day her talent would be recognized. She didn’t allow her parents’ disappointment to define her, and she didn’t allow their rejection to define her. The disappointment that others felt about her dream was the least of her concerns.\nDo you ever think about the kind of life you’ll have? Do you ever imagine how you might be different when you’re older? Do you ever imagine how you might be different when you’re in a different place?\nIf so, you’ve probably thought about the kind of life you’ll have in 10 years or 20 years or never. You’ve probably thought about the kind of life you’ll have when you’re older or when you’re in a different place. You’ve probably thought about how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when you’re in a different place.\nAbout how you can be different when you’re older or when"
+}

@@ -1,0 +1,139 @@
+{
+  "calibration_summary": {
+    "field_numeric_count": 759,
+    "hidden_numeric_count": 1990,
+    "minimum_positive_std": 0.013075848538997181
+  },
+  "certificate_gates": {
+    "all_calibration_stds_positive": true,
+    "all_field_calibration_numbers_finite": true,
+    "all_hidden_calibration_numbers_finite": true,
+    "all_indexed_tensor_names_present": true,
+    "all_locked_input_hashes_match": true,
+    "all_model_weights_finite": true,
+    "autonomous_field_clip_present": true,
+    "autonomous_v3v_theorem_pass": true,
+    "bounded_hidden_multiplier_present": true,
+    "embedding_shape_matches": true,
+    "eta_finite": true,
+    "expected_embedding_formula_present": true,
+    "field_clip_present": true,
+    "field_dimension_matches": true,
+    "field_parameters_finite": true,
+    "fixed_context_no_cache_present": true,
+    "model_index_total_bytes_exact": true,
+    "model_revision_matches": true,
+    "model_shard_count_exact": true,
+    "observer_not_committed_in_update": true,
+    "rms_norm_epsilon_positive": true,
+    "softmax_update_present": true,
+    "temperature_positive": true,
+    "v3aa2_technical_and_sensitivity_pass": true,
+    "v3aa4_technical_and_repulsion_burst_pass": true
+  },
+  "claim_boundary": {
+    "not_proved": [
+      "coupled attractor contains a chaotic invariant subsystem",
+      "coupled attractor is transitive, Devaney chaotic, mixing, ergodic, or SRB",
+      "autonomous homogeneous horseshoe persists under eta=0.01 feedback",
+      "finite-precision implementation has infinite-time continuous-map chaos"
+    ],
+    "proved": "exact-real fixed-context coupled map has a compact global attractor relative to X"
+  },
+  "classification": "exact-real fixed-context global attractor existence certified; coupled chaotic subsystem remains unproved",
+  "completed_utc": "2026-09-13T06:33:31.375479+00:00",
+  "environment": {
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "evidence_bridge": {
+    "autonomous_v3v": {
+      "not_proved": [
+        "the entire global attractor is transitive or Devaney chaotic",
+        "the horseshoe itself is attracting",
+        "a spatially nonuniform strange/SRB attractor",
+        "ergodicity or mixing on the global attractor",
+        "the original public natural-language LLM loop has this attractor"
+      ],
+      "proved": "a compact global attractor exists and contains a full-two-shift chaotic invariant subsystem"
+    },
+    "fixed_context_v3aa2_classification": "latent exploration and sensitivity supported; repulsion specificity not supported",
+    "fixed_context_v3aa4_classification": "repulsion-associated field expansion and majority-trajectory upper-tail LLM sensitivity supported"
+  },
+  "hash_checks": {
+    "autonomous_v3_source": true,
+    "autonomous_v3v_result": true,
+    "fixed_context_core": true,
+    "v3aa2_result": true,
+    "v3aa4_result": true
+  },
+  "model_config_summary": {
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "hidden_size": 4096,
+    "num_hidden_layers": 32,
+    "rms_norm_eps": 1e-05,
+    "torch_dtype": "bfloat16",
+    "vocab_size": 128256
+  },
+  "package_fingerprint_after": "ff79b13886f376c8c53e2a816ff9887b6f1a9a919bd2e793a44abcbfb4e4f621",
+  "package_fingerprint_unchanged": true,
+  "proof_outline": [
+    "The finite vocabulary embedding set has a nonempty compact convex hull C; [0,1]^3072 is compact, hence X is compact.",
+    "Field clipping maps the field component into [0,1]^3072 and softmax probabilities form a simplex, so the expected embedding is in C; therefore T(X) is a subset of X.",
+    "After removing finite-precision casts, every operation in the fixed-length transformer/field/readout/feedback composition is continuous on X, with positive normalization and calibration denominators.",
+    "K_n=T^n(X) is a nested sequence of nonempty compact sets. Cantor intersection gives nonempty compact A*=intersection K_n.",
+    "Continuity and compact preimage subsequences give T(A*)=A*.",
+    "If one-sided Hausdorff semidistance from K_n to A* did not tend to zero, compactness plus nesting would produce a limit point in every K_n and hence A*, a contradiction.",
+    "Thus A* attracts X and is the compact global attractor relative to phase space X.",
+    "This argument supplies no invariant full shift for the coupled eta=0.01 map; v3-T/V applies only to the autonomous field map."
+  ],
+  "run_id": "SL8B-AV3AA5-FIXED-CONTEXT-ATTRACTOR-THEOREM-AUDIT-20260913-001",
+  "safety": {
+    "gpu_forward": 0,
+    "model_download": 0,
+    "model_forward": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "status": "PASS",
+  "theorem": {
+    "autonomous_horseshoe_transfer_to_eta_0_01_proved": false,
+    "coupled_chaotic_subsystem_proved": false,
+    "exact_real_lift": {
+      "A_nonempty_compact": true,
+      "T_continuous_on_X": true,
+      "T_maps_X_into_X": true,
+      "X_nonempty_compact": true,
+      "attracts_X_in_one_sided_Hausdorff_semidistance": true,
+      "classification": "exact-real fixed-context global attractor existence certified",
+      "global_attractor_definition": "A*=intersection_{n>=0} T^n(X)",
+      "strict_invariance_TA_equals_A": true
+    },
+    "finite_precision_implementation": {
+      "conditional_theorem": "For fixed deterministic hardware/software, the bounded representable state transition is a finite-state map; every orbit is eventually periodic.",
+      "finite_horizon_sensitivity_can_coexist_with_eventual_periodicity": true,
+      "map_is_continuous_real_map": false
+    },
+    "phase_space": "X=[0,1]^3072 x conv{E_v} subset R^(3072+4096)"
+  },
+  "weight_scan": {
+    "all_finite": true,
+    "all_indexed_tensor_names_present": true,
+    "element_count": 8030261248,
+    "indexed_tensor_count": 291,
+    "maximum_absolute_value": 2.953125,
+    "nonfinite_count": 0,
+    "shard_count": 4,
+    "shards": [
+      "model-00001-of-00004.safetensors",
+      "model-00002-of-00004.safetensors",
+      "model-00003-of-00004.safetensors",
+      "model-00004-of-00004.safetensors"
+    ],
+    "tensor_count": 291
+  }
+}

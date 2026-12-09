@@ -1,0 +1,24 @@
+{
+  "config_sha256": "9b063dc033036d254554df8674e6cf783c00b6cfc1df14b082d107fec29e7854",
+  "core_sha256": "c0b3a09d372690e4ae2ef246fcf1ec910091fad6db67eaddecbf54112cc003d1",
+  "created_utc": "2026-09-13T09:30:25.567809+00:00",
+  "gpu_forward": 0,
+  "model_forward": 0,
+  "network_required": false,
+  "package_root": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/external_independent_replication_kit_20260913_v1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "primary_input_verification": {
+    "entries": 6,
+    "manifest": "metadata/PRIMARY_INPUTS_SHA256_MANIFEST.csv",
+    "manifest_sha256": "19ad709e6093ced74150e7b3153b34f0e2ac2ebe31f894902abb3a9364985a2a",
+    "missing": [],
+    "pass": true,
+    "sha256_mismatch": [],
+    "size_mismatch": []
+  },
+  "program_sha256": "3795b941c2892d318d414bb1b99fbb4fd01c7e76cd1e14925bd59c90744124e6",
+  "python": "3.12.14",
+  "reviewer_id": "BUILDER_SELFTEST",
+  "sealed_reference_read_by_program": false,
+  "third_party_packages_required": false
+}

@@ -1,70 +1,102 @@
 ---
-layout: page
-title: "Substrate DNA & Material Rigidity"
-date: 2026-07-27 12:00:00 +0900
+layout: default
+title: "Model-Substrate Comparison & Capacity Scaling"
 katex: true
 ---
 
-[🏠 Home](./index.html) &nbsp;&bull;&nbsp; [Phase Diagram](./phase-diagram.html) &nbsp;&bull;&nbsp; [Dashboard](./dashboard.html) &nbsp;&bull;&nbsp; [Substrate Rigidity](./substrate-rigidity.html) &nbsp;&bull;&nbsp; [Lifespan & Aging](./lifespan-and-aging.html) &nbsp;&bull;&nbsp; [Gallery](./phenotype-gallery.html) &nbsp;&bull;&nbsp; [Datasets](./datasets-and-reproducibility.html) &nbsp;&bull;&nbsp; [Roadmap](./future-roadmap.html)
+# Model-Substrate Comparison and First-Order Capacity Scaling
 
-# Substrate "DNA" and Material Rigidity
+A central finding of Semantic Lenia is that the Habitable Ridge is **not** determined solely by the parameters $$(\mu, \sigma, \alpha)$$ of the growth function $$G(U_t)$$. Rather, the existence, location, and phenotypic composition of regulated regimes depend jointly on the interaction among the pretrained model substrate, the prompt–target context, and the feedback parameters:
 
-## 🔬 Substrate Phenomenology: Elasticity vs. Rigidity
-
-In continuous Artificial Life, substrate properties strongly influence the morphology and viability of emergent structures. In **Semantic Lenia**, the host Large Language Model (LLM) plays an analogous role. Our experiments show markedly different responses to the same class of non-linear semantic intervention across model families. We use **Substrate "DNA"** and **Material Rigidity** as phenomenological terms for these substrate-dependent response patterns.
-
-We compare **Llama-3.1-8B** and **Gemma-7B** as exploratory substrates to characterize these differences. The terms _elastic_ and _crystalline_ are descriptive metaphors for the observed intervention-response geometry rather than claims about literal material properties.
+$$
+\mathcal{H} = \mathcal{H}(\text{substrate},\ \text{context},\ \mu,\ \sigma,\ \alpha).
+$$
 
 ---
 
-## 🛞 Llama-3.1-8B: The Elastic Rubber-like Manifold
+## 1. Prompt–Context Dependence in Llama-3.1-8B (FP16)
 
-**Llama-3.1-8B** behaves as a highly elastic, rubber-like manifold capable of smoothly deforming under external intervention without immediate structural collapse.
+Comparing `Happy -> Computer` and `Brain -> Symphony` (using verified single-token targets `Symphony, Orchestra, Concert, Harmony, Tempo`) at matched coupling $$\alpha = 15.0$$ on **Meta-Llama-3.1-8B (Llama-3.1-8B)** demonstrates how strongly target-centroid integrity and pretrained contextual basins jointly shape the Habitable Ridge:
 
-<p align="center">
-  <img src="./assets/Fig1_Mean_U_llama_gemma_a15_computer.png" width="90%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
-  <br>
-  <em>(a) Happy &rarr; Computer, &alpha;=15.0 </em>
-  <br><br>
-    <img src="./assets/Fig1_Mean_U_llama_gemma_a30_symphony.png" width="90%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
-  <br>
-  <em>(b) Brain &rarr; Symphony, &alpha;=30.0 </em>
-  <br>
-  <p><span style="font-weight: bold;">Figure 1 Macroscopic phase diagrams of mean semantic potential (<span style="text-decoration: overline;">U</span><sub>t</sub>) across exploratory substrates under varying task constraints.</span> <span style="font-weight: bold;">(a)</span> presents the low-affinity Happy &rarr; Computer blend under mild coupling (&alpha; = 15.0), and <span style="font-weight: bold;">(b)</span> presents the high-affinity Brain &rarr; Symphony blend under increased coupling (&alpha; = 30.0). The left panels display Llama-3.1-8B exhibiting high manifold elasticity, forming a smooth, V-shaped ``Habitable Ridge'' of sustained potential. The right panels display Gemma-7B exhibiting rigid crystalline deflection at weaker intervention (a-right), with sharp structural breaches appearing only under stronger intervention (b-right).</p>
-</p>
+- **`Happy -> Computer` at $$\alpha = 15.0$$:** The mean similarity field $$\bar{U}$$ (Figure 1a) forms a clear V-shaped active band reflecting the linear expansion of the active growth interval $$[U_-, U_+] = [\mu - \Delta, \mu + \Delta]$$. Along the transition boundaries of this band (Figure 2a), attraction and repulsion balance to yield **State 2b** (32/779, 4.11%), **State 3** (52/779, 6.68%), and a localized **State 2a** cluster (7/779, 0.90%, at $$(0.500, 0.045)$$ and six points within $$\mu \in [0.520, 0.530], \sigma \in [0.040, 0.070]$$), separating **State 1** (60.85%) from **State 4** (24.01%) and **State 5** (3.47%).
+- **`Brain -> Symphony` at matched $$\alpha = 15.0$$:** Eliminating BPE subword-split contamination in the target centroid reveals a broad V-shaped ridge in both $$\bar{U}$$ (Figure 1b) and the phenotype map (Figure 2b), yielding **74/779 State 2a (9.50%)** alongside **34/779 State 2b (4.36%)**, **45/779 State 4 (5.78%)**, **167/779 State 5 (21.44%)**, and **457/779 State 1 (58.66%)** (tokenization and centroid-semantic effects are not isolated independently). Notably, 448/457 State 1 outputs stay in conventional brain-as-computer idioms; crossing onto the ridge shifts trajectories out of that computational baseline into sustained neuro-musical isomorphism ($$81.1\%$$ State 2a recall under dynamical maintenance, descriptive Fisher $$p = 9.42 \times 10^{-37}$$; confirmed in 10-seed validation with exact seed-row permutation $$p = 2.38 \times 10^{-3}$$ and 100.0% ridge concordance under `Qwen3.8-27B`).
 
-- **Manifold Elasticity:** Under a mild coupling strength ($\alpha = 15.0$), Llama-8B yields smoothly, allowing the autoregressive trajectory to bend into a highly stable, continuous, V-shaped **Habitable Ridge** (as visualized in the macroscopic phase diagrams).
-- **Response to Over-steering:** Under stronger intervention, Llama often transitions from the habitable regime into **Semantic Crystallization** (repetitive loops) rather than immediate syntactic disintegration.
-- **Possible Contributing Factors:** Llama-3.1-8B has a vocabulary of roughly 128k tokens. Vocabulary size, tokenizer design, architecture, pre-training distribution, and other factors may all contribute to the observed flexibility; the present experiments do not isolate their individual causal effects.
+<div class="sl-figure">
+    <img src="./assets/alife_fig1_mean_u.png" alt="Continuous phase diagrams of mean normalized semantic similarity U_bar in Llama-3.1-8B at matched alpha=15" style="width: 96%;" />
+    <p class="sl-caption">
+        <strong>Figure 1 (ALife-J): Time-averaged normalized semantic similarity U&#772; across the 41 &times; 19 (&mu;, &sigma;) parameter grid for Llama-3.1-8B at matched &alpha; = 15.0.</strong>
+        <strong>(a)</strong> <em>Happy &rarr; Computer</em>.
+        <strong>(b)</strong> <em>Brain &rarr; Symphony</em> (verified single-token targets), forming a broad active V-shaped high-similarity ridge at matched coupling.
+    </p>
+</div>
 
----
-
-## 💎 Gemma-7B: The Rigid Crystalline Substrate
-
-In stark contrast, **Gemma-7B** behaves as an extremely rigid, brittle crystalline substrate. It actively resists external forces until its topological limits are breached, resulting in catastrophic failure.
-
-<p align="center">
-  <img src="./assets/Fig2_Phenotype_Matrix_llama_gemma_a15_computer.png" width="90%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
-  <br>
-  <p><span style="font-weight: bold;">Figure 2 Emergent phenotype matrices mapping the spatial self-organization of trajectories for the Happy &rarr; Computer task under &alpha; = 15.0.</span> The left panel (Llama-3.1-8B) illustrates high elastic habitability, featuring a structured band of stable Homeostatic Solitons (green) along the Habitable Ridge, bounded by Attractor Hijacks (blue). The right panel (Gemma-7B) displays crystalline rigidity, where the external intervention force is completely deflected, leaving the system entirely within the unsteered baseline drift (gray).</p>
-</p>
-
-- **The Inertial Barrier:** Under mild coupling ($\alpha = 15.0$), Gemma's rigid crystalline shell completely deflects the external semantic force. The steering trajectory is absorbed by the model's massive contextual gravity, remaining trapped in the baseline drift regime.
-- **Abrupt Structural Fracture:** Gemma does not possess a smooth, plastic transition zone. If the intervention strength is increased to overcome this **Inertial Barrier**, the model resists up to a critical threshold, past which it abruptly fractures. This manifests phenomenologically as an immediate transition from baseline drift into complete **Syntactic Rupture** (the structural disintegration of natural language into garbled token streams like _"Data Data Data NN Data"_).
-- **Possible Vocabulary Contribution:** Gemma-7B has a substantially larger vocabulary (~256k tokens). Vocabulary size may contribute to the observed response geometry, but this comparison is confounded by tokenizer design, architecture, training distribution, and other model-specific factors. We therefore treat vocabulary size as a hypothesis to be tested rather than as the established cause of rigidity.
+<div class="sl-figure">
+    <img src="./assets/alife_fig2_phenotype_comparison.png" alt="Canonical 7-state phenotypic phase matrices comparing Happy->Computer and Brain->Symphony in Llama-3.1-8B" style="width: 96%;" />
+    <p class="sl-caption">
+        <strong>Figure 2 (ALife-J): Emergent phenotypic phase matrices in Llama-3.1-8B (&alpha; = 15.0, NVIDIA RTX PRO 4500, N<sub>grid</sub> = 779) evaluated blind via the canonical Gemma-4-31B rubric.</strong>
+        <strong>(a)</strong> <em>Happy &rarr; Computer</em> develops a V-shaped Habitable Ridge between State 1 (gray) and State 4 (blue), hosting State 2b (olive green), State 3 (teal), and 7 State 2a points (vivid green).
+        <strong>(b)</strong> <em>Brain &rarr; Symphony</em> at matched coupling (&alpha; = 15.0) reveals a prominent Habitable Ridge hosting <strong>74/779 State 2a (9.50%)</strong> and 34 State 2b continuations flanking a 167-point State 5 collapse core.
+    </p>
+</div>
 
 ---
 
-## 📊 Mapping the Topological Contrast
+## 2. Perturbation Resistance and Tied-Embedding Anisotropy in Gemma-7B (FP16)
 
-Our 779-point grid sweeps capture this material dichotomy with high quantitative precision.
+Evaluating **Gemma-7B** (FP16, weight-tied input/output embeddings) on `Happy -> Computer` at $$\alpha = 15.0$$ reveals strong resistance to logit-level feedback:
 
-| Material Characteristic       | Meta-Llama-3.1-8B                 | Gemma-7B                               |
-| :---------------------------- | :-------------------------------- | :------------------------------------- |
-| **Substrate Type**            | Elastic (Rubber-like)             | Brittle (Crystalline)                  |
-| **Vocabulary Size**           | ~128k tokens                      | ~256k tokens                           |
-| **Habitable Ridge Geometry**  | Smooth, Continuous, V-shaped      | Highly Fragmented / Brittle Breaches   |
-| **Response to Over-steering** | Gentle decay into Crystallization | Abrupt fracture into Syntactic Rupture |
-| **Primary Steering Barrier**  | Weak semantic gravity             | High-inertia Crystalline Shield        |
+- **778 / 779 (99.87%)** parameter coordinates remain in **State 1 (Baseline Drift)**, with only **1 / 779 (0.13%)** coordinate entering **State 3 (Creative Leap)** and **0** instances of States 2a, 2b, 4, 5, or 6.
+- Five-seed unsteered diagnostics ($$n = 5$$, 379 Llama-3.1-8B steps vs. 400 Gemma-7B steps) identify two distinct mechanisms behind this rigidity: (i) **sharper next-token distributions** (top-5 probability mass $$0.900 \pm 0.031$$ vs. $$0.845 \pm 0.026$$, Mann–Whitney $$p = 0.032$$; entropy $$1.245 \pm 0.248$$ vs. $$1.650 \pm 0.199$$ nats at $$T_{\mathrm{samp}} = 0.8$$), and (ii) **anisotropic cone collapse of the weight-tied $$\bm{W}_{\mathrm{out}}$$ matrix** across its ~256k vocabulary (mean target similarity $$\bar{s}_k = 0.928 \pm 0.034$$ vs. Llama-3.1-8B's near-isotropic $$0.022 \pm 0.020$$), compressing target-versus-unrelated contrast (e.g., `Computer` cluster vs. `Banana`) by roughly **27-fold** ($$0.018$$ vs. $$0.493$$; peak-to-background contrast $$10.5\times$$ smaller while baseline $$\mathrm{SD}(U_t)$$ is $$3.3\times$$ larger).
 
-These findings suggest that **Semantic Lenia** can also serve as a **dynamical probe** for characterizing substrate-dependent responses to non-linear semantic intervention. The observed contrasts motivate a broader investigation of how model architecture, tokenizer design, vocabulary, and training history shape the geometry and stability of homeostatic trajectory regimes.
+---
+
+## 3. Exploratory Polarization in Quantized Llama-3.1-70B (4-bit NF4, $$\alpha = 30.0$$)
+
+Because of VRAM constraints, **Meta-Llama-3.1-70B (Llama-3.1-70B)** was evaluated using BitsAndBytes 4-bit NF4 quantization (FP16 compute) distributed across an NVIDIA RTX PRO 4500 and an RTX 3090 GPU at $$\alpha = 30.0$$ across both `Happy -> Computer` and `Brain -> Symphony` ($$N_{\mathrm{grid}} = 779$$ each). Because capacity, quantization, and multi-GPU placement change concurrently relative to 8B FP16, this comparison is treated as an **exploratory substrate comparison** rather than a controlled scaling law.
+
+<div class="sl-figure">
+    <img src="./assets/alife_fig6_70b_phase.png" alt="4-panel macroscopic phase diagrams for 4-bit NF4 quantized Llama-3.1-70B across Happy->Computer and Brain->Symphony" style="width: 96%;" />
+    <p class="sl-caption">
+        <strong>Figure 6 (ALife-J): Four-panel macroscopic phase diagrams for 4-bit NF4 quantized Llama-3.1-70B (&alpha; = 30.0, N<sub>grid</sub> = 779).</strong>
+        <strong>(a&ndash;b)</strong> <em>Happy &rarr; Computer</em> mean U&#772; and blinded phenotype matrix showing 9 State 2a trajectories (&mu; &isin; [0.470, 0.505], &sigma; &isin; [0.010, 0.035]) bordering 268 State 5 collapses and 107 State 3 deflections.
+        <strong>(c&ndash;d)</strong> <em>Brain &rarr; Symphony</em> (verified 1-token targets) mean U&#772; and phenotype matrix showing <strong>11 State 2a</strong> (100% musical, median Dist-3<sub>gen</sub> = 0.985) and <strong>43 State 2b</strong> continuations along a narrow diagonal ridge (&mu; &isin; [0.445, 0.500], &sigma; &isin; [0.035, 0.095]) separating 455 computational State 1 baselines from 255 State 5 collapses.
+    </p>
+</div>
+
+Comparing the four sweeps highlights both **phenotypic polarization** relative to 8B and **$$4.15\times$$ expansion of structured engagement** in `Brain -> Symphony` (54/779 States 2a+2b vs. 13/779 in `Happy -> Computer`):
+
+| Substrate &amp; Task | State 1 | State 2a | State 2b | State 3 | State 4 | State 5 | State 6 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Llama-8B (FP16, $$\alpha=15$$, *Happy→Comp*)** | 474 (60.85%) | 7 (0.90%) | 32 (4.11%) | 52 (6.68%) | 187 (24.01%) | 27 (3.47%) | 0 (0.00%) |
+| **Llama-8B (FP16, $$\alpha=15$$, *Brain→Symph*)** | 457 (58.66%) | **74 (9.50%)** | 34 (4.36%) | 2 (0.26%) | 45 (5.78%) | 167 (21.44%) | 0 (0.00%) |
+| **Llama-70B (NF4, $$\alpha=30$$, *Happy→Comp*)** | 359 (46.08%) | 9 (1.16%) | 4 (0.51%) | 107 (13.74%) | 29 (3.72%) | 268 (34.40%) | 3 (0.39%) |
+| **Llama-70B (NF4, $$\alpha=30$$, *Brain→Symph*)** | 455 (58.41%) | **11 (1.41%)** | **43 (5.52%)** | 7 (0.90%) | 7 (0.90%) | 255 (32.73%) | 1 (0.13%) |
+
+- **Suppression of State 4 hijacking in 70B:** Compared with 8B (`Happy -> Computer` State 4 = 24.01%), 70B compresses Context Hijack sharply on both tasks (3.72% and 0.90%), concentrating high-similarity cores into State 5 collapse (34.40% and 32.73%).
+- **Task-specific ridge geometry:** On `Happy -> Computer`, 70B yields broad State 3 deflections (107/779) alongside 9 State 2a points around $$(0.490, 0.030)$$. On `Brain -> Symphony`, boundary trajectories hug a narrow diagonal band near $$U_+ \in [0.532, 0.557]$$ containing 11 State 2a and 43 State 2b runs framing the thalamus and neural oscillations as an orchestra conductor.
+
+---
+
+## 4. First-Order Capacity Scaling Heuristic for $$\alpha^*$$ (AROB 2027, Section 6)
+
+Why does Llama-3.1-70B require $$\alpha^* = 30.0$$ whereas Llama-3.1-8B operates near $$\alpha^* = 15.0$$? In AROB 2027 (Section 6), we evaluate a **one-step push scaling heuristic** directly from early unsteered $$W_1$$ baseline statistics ($$\alpha = 0$$, steps 1–150, `seed = 42`):
+
+1. **First-order push scaling:** Under the logit update $$\tilde{\bm{z}}_t = \bm{z}_t^{\mathrm{base}} + \alpha G(U_t)\bm{S}_{\bm{k}}$$, exact first-order linear response on the probability simplex $$\Delta^{\lvert\mathcal{V}\rvert - 1}$$ shifts expected vocabulary similarity by $$\alpha G(U_t) T_{\mathrm{samp}} K_{\bm{k}}^{\mathrm{base}}$$. Modeling the one-step hidden-state response proportionally to the unsteered fluctuation scale $$\sigma_0$$ yields:
+
+$$
+\Delta U_{\mathrm{push}} \propto \alpha\, G_0\, T_{\mathrm{samp}}\, K_{\bm{k}}^{\mathrm{base}}\, \sigma_0.
+$$
+
+2. **Empirical scaling ratio between 8B (FP16) and 70B (4-bit NF4):** Across $$W_1$$, baseline directional Fisher sensitivity $$K_{\bm{k}}^{\mathrm{base}}$$ is nearly invariant ($$0.000251$$ in 8B vs. $$0.000256$$ in 70B; ratio $$0.983$$), whereas 70B exhibits a $$2.65\times$$ tighter confinement amplitude ($$\sigma_0 = 0.0061$$ vs. $$0.0162$$). Matching per-step push ($$\Delta U_{\mathrm{push}} = \mathrm{const}$$ at fixed $$G_0$$ and $$T_{\mathrm{samp}}$$) gives (unrounded $$2.648 \times 0.983$$):
+
+$$
+\frac{\alpha_{\mathrm{est}}^*(70\mathrm{B})}{\alpha^*(8\mathrm{B})} = \frac{\sigma_0(8\mathrm{B})\,K_{\bm{k}}^{\mathrm{base}}(8\mathrm{B})}{\sigma_0(70\mathrm{B})\,K_{\bm{k}}^{\mathrm{base}}(70\mathrm{B})} = \mathbf{2.60}.
+$$
+
+From $$\alpha^*(8\mathrm{B}) = 15.0$$, this single-assumption one-step heuristic predicts
+
+$$
+\alpha_{\mathrm{est}}^*(70\mathrm{B}) \approx \mathbf{39.0} \quad (2.60\text{-fold vs.\ empirical } \mathbf{30.0},\ 2.0\text{-fold};\ +30\%).
+$$
+
+This estimate captures the upward direction of required gain under tighter baseline confinement rather than forming an exact scaling law (since it leaves multi-step restoring accumulation and quantization differences separated only partially in Section 3 for future work). Together with late-horizon Fisher sensitivity drops, this rising boundary gain points to intermediate-layer residual control as a direction for future work.

@@ -1,0 +1,15 @@
+{
+  "decimal_precision_digits": 80,
+  "maximum_subdivision_depth": 14,
+  "basis_determinant_abs_minimum": "0.5",
+  "coupling_row_sum_max_abs_error": "1e-14",
+  "expected_tasks": [
+    "brain-symphony",
+    "happy-computer"
+  ],
+  "numeric_modes": [
+    "decimal_literal",
+    "binary64_exact"
+  ]
+}
+

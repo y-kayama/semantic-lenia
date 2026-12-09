@@ -1,0 +1,69 @@
+{
+  "certificate_gates": {
+    "continuous_map": true,
+    "cube_forward_invariant": true,
+    "horseshoe_compact_invariant": true,
+    "horseshoe_embedded_in_3072d": true,
+    "horseshoe_full_two_shift": true,
+    "one_step_absorbing_compact_cube": true,
+    "two_nonzero_uniform_fixed_points": true,
+    "zero_fixed_with_explicit_basin": true
+  },
+  "claim_boundary": {
+    "not_proved": [
+      "the entire global attractor is transitive or Devaney chaotic",
+      "the horseshoe itself is attracting",
+      "a spatially nonuniform strange/SRB attractor",
+      "ergodicity or mixing on the global attractor",
+      "the original public natural-language LLM loop has this attractor"
+    ],
+    "proved": "a compact global attractor exists and contains a full-two-shift chaotic invariant subsystem"
+  },
+  "created_utc": "2026-09-06T00:31:35.061416+00:00",
+  "finite_horizon_support_not_used_as_theorem_gate": {
+    "leading_positive_at_32768": 16,
+    "survived": 48,
+    "trajectories": 48,
+    "v3u_classification": "finite-horizon attractor evidence supported"
+  },
+  "gpu_forward": 0,
+  "inputs": {
+    "created_utc": "2026-09-06T00:31:35.061416+00:00",
+    "input_sha256": {
+      "v3r": "7a94bc55f6c81e0b31a6e8d3488e3d825a09c35ae24e2edec1f1890ac47fefe0",
+      "v3s": "7ae8c5e3802f080796e69c21baa6a359e0b49e1cd8d0f693ef1b506863c0362e",
+      "v3t": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038",
+      "v3u": "6986a1c02c7718b7b2d22b20bdc1c3b94040bdc7d62d18f74ec3aa5551068227"
+    },
+    "protocol_sha256": "4eb103ced0e265f5514a809b0f7339f1a069f90fb1c3a1c832565f02440374d0",
+    "run_id": "SL8B-AV3V-GLOBAL-ATTRACTOR-CHAOTIC-SUBSYSTEM-20260906-001",
+    "source_sha256_at_start": "61411d5870555670a879725d745af1aa2a6dc346362d589f1e7fa2dae52d5564"
+  },
+  "model_forward": 0,
+  "network": 0,
+  "paid_cost_jpy": 0,
+  "proof_outline": [
+    "T(X) subset X and continuity imply K_n=T^n(X) is a nonempty nested compact sequence.",
+    "Cantor intersection theorem gives nonempty compact A=intersection K_n.",
+    "Continuity plus nested compact preimage subsequences gives T(A)=A.",
+    "If K_n did not approach A in one-sided Hausdorff semidistance, compactness would yield a convergent subsequence staying a fixed distance from A; nesting forces its limit into every K_m and hence A, a contradiction.",
+    "Since every bounded set enters X after one step, A attracts every bounded set.",
+    "For the v3-T invariant horseshoe Lambda, Lambda=T^n(Lambda) subset T^n(X) for every n; hence Lambda subset A.",
+    "Entropy is monotone under restriction to invariant subsets, so h_top(T|A)>=h_top(T|Lambda)=ln(2)."
+  ],
+  "run_id": "SL8B-AV3V-GLOBAL-ATTRACTOR-CHAOTIC-SUBSYSTEM-20260906-001",
+  "status": "PASS",
+  "theorem": {
+    "attracts_X_in_one_sided_Hausdorff_semidistance": true,
+    "attracts_every_bounded_subset_of_R3072_after_one_step_absorption": true,
+    "contains_periodic_points_of_every_positive_period": true,
+    "contains_sensitive_full_shift_subsystem": true,
+    "contains_v3t_horseshoe": true,
+    "contains_zero_and_two_nonzero_uniform_fixed_points": true,
+    "global_attractor_definition": "A=intersection_{n>=0} T^n(X)",
+    "nonempty_compact": true,
+    "phase_space": "X=[0,1]^3072",
+    "strictly_invariant_TA_equals_A": true,
+    "topological_entropy_lower_bound_nats_per_step": 0.6931471805599453
+  }
+}

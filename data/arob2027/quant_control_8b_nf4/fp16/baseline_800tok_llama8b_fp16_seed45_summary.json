@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "torch.float16",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 45,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.2986925655065229,
+  "r1_U_W1": 0.39758209454425825,
+  "natural_center_mu0_mean": 0.4963443449364422,
+  "natural_center_mu0_std": 0.01322917102388623,
+  "natural_center_mu0_early": 0.49934079810666543,
+  "natural_center_mu0_late": 0.5000219737150473,
+  "K_k_sensitivity_mean": 0.00036901868693433064,
+  "K_k_sensitivity_early": 0.00038510991325422297,
+  "K_k_sensitivity_late": 0.00045897482809202666,
+  "K_k_collapse_steps_lt_1e5": 114,
+  "K_k_sensitivity_min": 4.173933074169688e-09,
+  "K_max_terminal_mean": 0.1970391932010193,
+  "K_max_terminal_early": 0.21436068387289803,
+  "K_max_terminal_late": 0.1926692194204952,
+  "S_attn_terminal_norm_mean": 0.2509633004049283,
+  "S_attn_terminal_norm_early": 0.2528026156083467,
+  "S_attn_terminal_norm_late": 0.26178289755085055,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.49934079810666543,
+      "U_std": 0.014495645292900133,
+      "K_k_mean": 0.00038510991325422297,
+      "V_q_median": 24807.75858177396,
+      "S_attn_terminal_norm_mean": 0.2528026156083467,
+      "r1_U": 0.39758209454425825
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.4937194256314542,
+      "U_std": 0.01092509852829305,
+      "K_k_mean": 0.0002917639663467292,
+      "V_q_median": 21693.233498862282,
+      "S_attn_terminal_norm_mean": 0.24168489171345084,
+      "r1_U": 0.25460437081394566
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.4937005254114047,
+      "U_std": 0.013433249439344404,
+      "K_k_mean": 0.00036356252677121725,
+      "V_q_median": 221867.00832997353,
+      "S_attn_terminal_norm_mean": 0.2503622277207892,
+      "r1_U": 0.2916739651735731
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.5000219737150473,
+      "U_std": 0.013301883935955537,
+      "K_k_mean": 0.00045897482809202666,
+      "V_q_median": 10606.193735329414,
+      "S_attn_terminal_norm_mean": 0.26178289755085055,
+      "r1_U": 0.12039557983694367
+    }
+  },
+  "generated_text": " the secret to getting a clean in the sink: failure leads to success.  \nFailure, especially in the early years, is a great thing. It’s the foundation for future success. \nJust ask Kristina Kuzmic, a YouTuber with more than 2M subscribers and millions of views on each of her videos. In her new book, Unruffable: 7 Essential Life Skills to Help Your Kid Be Unruffable Too , Kuzmic shares her personal journey of struggle, failure, and success.\n“Just because your kid is unruffable now, doesn’t mean they’ll be unruffable later. To be unruffable, to be able to tackle life’s hard stuff, you have to fall down and get back up over and over again,” Kuzmic writes.\nKuzmic, who is of Croatian descent, was born in Bosnia to a single mom. She moved to Rochester, New York with her mom at the age of 11, and later to Canada to start college. Like many immigrants, Kuzmic’s mom struggled financially, working three jobs just to make ends meet. Growing up, Kuzmic and her mom didn’t always have enough food to eat.\n“Every single day of elementary school, we would have to go to the lunch room and my mom would have to put her hand on my left shoulder and say to the lunch room ladies, ‘She’s paying for her lunch today.’” \nA lot of kids would be embittered by this experience, Kuzmic writes, “but my mom always looked on the positive side of things.”\n“She would say, ‘This is good because it teaches you the value of a dollar,’” Kuzmic writes. “I didn’t understand any of this at the time, but looking back, I know she was right. I didn’t understand how the free lunch program worked, but I understood that she was doing everything she could to make sure I got the same food as my friends.” \nKuzmic’s mom also ensured her daughter learned the value of hard work, about showing up and doing the best that you could, even if that meant going after your goals with an unconventional path. After graduating from college, Kuzmic moved to New York City, looking to break into the comedy world. A year later, she was a struggling actor, working late nights as a telemarketer. \nThat’s when Kuzmic’s path turned in a new direction. She met her now-husband, Ted, a successful architect. The couple married and started a family – but Kuzmic was determined to find a creative outlet for her talents. She left her telemarketing job to devote her time to giving her kids baths, changing diapers, and making dinner. She also started writing jokes. \n“After I was done with the kids and the housework, I put on a podcast I loved and I wrote in the other room. One day, I went into the room to clean up and I looked at my screen and I had written a hundred jokes,” Kuzmic writes. “I was like, ‘Whoa. I have a hundred jokes.’”\nThat’s when her husband told her, “You should probably write a book.”\nKuzmic took that advice and ran with it, writing her first book, Here Comes the Village . She followed that up by launching a YouTube channel, and now has more than 2 million subscribers. \n“I succeeded because of my mom, because she taught me to not give up,” Kuzmic writes. \nSo, going after your dreams can be fraught with failure. But that’s OK. In fact, it’s a good thing. \n“Failure is not something you have to be afraid of,” Kuzmic writes. “Failure is not the end.”\nIn fact, it’s the beginning.\nKuzmic writes that she’s become an unruffable person because of"
+}

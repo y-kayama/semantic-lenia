@@ -1,0 +1,80 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "torch.float16",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 44,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 59,
+  "stopped_by_eos": true,
+  "early_window_slice": [
+    1,
+    59
+  ],
+  "late_window_slice": [
+    1,
+    59
+  ],
+  "windows_overlap": true,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.37046092579349355,
+  "r1_U_W1": 0.37046092579349355,
+  "natural_center_mu0_mean": 0.49777055111461144,
+  "natural_center_mu0_std": 0.01393976138208764,
+  "natural_center_mu0_early": 0.49777055111461144,
+  "natural_center_mu0_late": 0.49777055111461144,
+  "K_k_sensitivity_mean": 0.00033314969704663523,
+  "K_k_sensitivity_early": 0.00033314969704663523,
+  "K_k_sensitivity_late": 0.00033314969704663523,
+  "K_k_collapse_steps_lt_1e5": 4,
+  "K_k_sensitivity_min": 2.0481586807639947e-06,
+  "K_max_terminal_mean": 0.21284346388242506,
+  "K_max_terminal_early": 0.21284346388242506,
+  "K_max_terminal_late": 0.21284346388242506,
+  "S_attn_terminal_norm_mean": 0.2787276364290936,
+  "S_attn_terminal_norm_early": 0.2787276364290936,
+  "S_attn_terminal_norm_late": 0.2787276364290936,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 59,
+      "U_mean": 0.49777055111461144,
+      "U_std": 0.01393976138208764,
+      "K_k_mean": 0.00033314969704663523,
+      "V_q_median": 1789.5656199030966,
+      "S_attn_terminal_norm_mean": 0.2787276364290936,
+      "r1_U": 0.37046092579349355
+    },
+    "W2_151_400": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    },
+    "W3_401_600": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    },
+    "W4_601_800": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    }
+  },
+  "generated_text": " a secret to a healthy life. If you want to be healthy, you need to eat well and exercise, but it takes more than that to lead a happy life.\nThe book Happiness Is A Choice is a guide to doing just that. It's about achieving joy, and staying there."
+}

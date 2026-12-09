@@ -1,0 +1,417 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "max_new_tokens": 80,
+  "models": {
+    "llama8b": {
+      "model_id": "meta-llama/Meta-Llama-3.1-8B",
+      "vocab_sim_stats": {
+        "vocab_size": 128256,
+        "s_k_mean": 0.02224,
+        "s_k_std": 0.019973,
+        "s_k_min": -0.071716,
+        "s_k_max": 0.524414
+      },
+      "summary": {
+        "entropy_t10": {
+          "seed_mean": 2.373601,
+          "seed_sd": 0.28719,
+          "pooled_median": 2.280903,
+          "pooled_iqr": [
+            1.265513,
+            3.40258
+          ]
+        },
+        "entropy_t08": {
+          "seed_mean": 1.650017,
+          "seed_sd": 0.198927,
+          "pooled_median": 1.560588,
+          "pooled_iqr": [
+            0.737528,
+            2.491552
+          ]
+        },
+        "top1_t10": {
+          "seed_mean": 0.470449,
+          "seed_sd": 0.057027,
+          "pooled_median": 0.390013,
+          "pooled_iqr": [
+            0.242886,
+            0.680413
+          ]
+        },
+        "top1_t08": {
+          "seed_mean": 0.569578,
+          "seed_sd": 0.050117,
+          "pooled_median": 0.530897,
+          "pooled_iqr": [
+            0.337215,
+            0.8302
+          ]
+        },
+        "top5_t08": {
+          "seed_mean": 0.84471,
+          "seed_sd": 0.025681,
+          "pooled_median": 0.908846,
+          "pooled_iqr": [
+            0.747413,
+            0.983943
+          ]
+        },
+        "fisher_t08": {
+          "seed_mean": 0.000309,
+          "seed_sd": 7.4e-05,
+          "pooled_median": 0.000158,
+          "pooled_iqr": [
+            4.4e-05,
+            0.000371
+          ]
+        },
+        "push_a15_t08": {
+          "seed_mean": 0.00371,
+          "seed_sd": 0.000883,
+          "pooled_median": 0.001901,
+          "pooled_iqr": [
+            0.000525,
+            0.004449
+          ]
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "steps": 80,
+          "mean_u": 0.500278,
+          "std_u": 0.01547,
+          "entropy_t10_mean": 2.207124,
+          "entropy_t10_median": 2.149206,
+          "entropy_t08_mean": 1.528628,
+          "entropy_t08_median": 1.331671,
+          "top1_t10_mean": 0.53772,
+          "top1_t10_median": 0.475074,
+          "top1_t08_mean": 0.626035,
+          "top1_t08_median": 0.649727,
+          "top5_t08_mean": 0.847606,
+          "top5_t08_median": 0.922494,
+          "fisher_t08_mean": 0.000238,
+          "fisher_t08_median": 0.000121,
+          "push_a15_t08_mean": 0.002856,
+          "push_a15_t08_median": 0.001451
+        },
+        {
+          "seed": 43,
+          "steps": 80,
+          "mean_u": 0.492267,
+          "std_u": 0.013549,
+          "entropy_t10_mean": 1.97395,
+          "entropy_t10_median": 2.027979,
+          "entropy_t08_mean": 1.374237,
+          "entropy_t08_median": 1.315369,
+          "top1_t10_mean": 0.526534,
+          "top1_t10_median": 0.46291,
+          "top1_t08_mean": 0.618177,
+          "top1_t08_median": 0.599925,
+          "top5_t08_mean": 0.882923,
+          "top5_t08_median": 0.938164,
+          "fisher_t08_mean": 0.000256,
+          "fisher_t08_median": 9.6e-05,
+          "push_a15_t08_mean": 0.003073,
+          "push_a15_t08_median": 0.001157
+        },
+        {
+          "seed": 44,
+          "steps": 59,
+          "mean_u": 0.497757,
+          "std_u": 0.013919,
+          "entropy_t10_mean": 2.526278,
+          "entropy_t10_median": 2.59342,
+          "entropy_t08_mean": 1.705795,
+          "entropy_t08_median": 1.692246,
+          "top1_t10_mean": 0.442411,
+          "top1_t10_median": 0.350918,
+          "top1_t08_mean": 0.556964,
+          "top1_t08_median": 0.463596,
+          "top5_t08_mean": 0.848046,
+          "top5_t08_median": 0.883034,
+          "fisher_t08_mean": 0.000333,
+          "fisher_t08_median": 0.000159,
+          "push_a15_t08_mean": 0.004001,
+          "push_a15_t08_median": 0.001909
+        },
+        {
+          "seed": 45,
+          "steps": 80,
+          "mean_u": 0.502521,
+          "std_u": 0.01326,
+          "entropy_t10_mean": 2.710127,
+          "entropy_t10_median": 2.568092,
+          "entropy_t08_mean": 1.875994,
+          "entropy_t08_median": 1.807035,
+          "top1_t10_mean": 0.424838,
+          "top1_t10_median": 0.323191,
+          "top1_t08_mean": 0.529081,
+          "top1_t08_median": 0.41255,
+          "top5_t08_mean": 0.813254,
+          "top5_t08_median": 0.888328,
+          "fisher_t08_mean": 0.000423,
+          "fisher_t08_median": 0.000204,
+          "push_a15_t08_mean": 0.005077,
+          "push_a15_t08_median": 0.002443
+        },
+        {
+          "seed": 46,
+          "steps": 80,
+          "mean_u": 0.499124,
+          "std_u": 0.012279,
+          "entropy_t10_mean": 2.450525,
+          "entropy_t10_median": 2.217622,
+          "entropy_t08_mean": 1.765434,
+          "entropy_t08_median": 1.668645,
+          "top1_t10_mean": 0.420741,
+          "top1_t10_median": 0.374922,
+          "top1_t08_mean": 0.517631,
+          "top1_t08_median": 0.491118,
+          "top5_t08_mean": 0.83172,
+          "top5_t08_median": 0.902946,
+          "fisher_t08_mean": 0.000295,
+          "fisher_t08_median": 0.00016,
+          "push_a15_t08_mean": 0.003542,
+          "push_a15_t08_median": 0.001917
+        }
+      ]
+    },
+    "gemma7b": {
+      "model_id": "google/gemma-7b",
+      "vocab_sim_stats": {
+        "vocab_size": 256000,
+        "s_k_mean": 0.928441,
+        "s_k_std": 0.034053,
+        "s_k_min": 0.101929,
+        "s_k_max": 0.976074
+      },
+      "summary": {
+        "entropy_t10": {
+          "seed_mean": 1.838757,
+          "seed_sd": 0.325109,
+          "pooled_median": 1.703247,
+          "pooled_iqr": [
+            0.828624,
+            2.657254
+          ]
+        },
+        "entropy_t08": {
+          "seed_mean": 1.244689,
+          "seed_sd": 0.247999,
+          "pooled_median": 1.042824,
+          "pooled_iqr": [
+            0.407934,
+            1.958888
+          ]
+        },
+        "top1_t10": {
+          "seed_mean": 0.56875,
+          "seed_sd": 0.065548,
+          "pooled_median": 0.543193,
+          "pooled_iqr": [
+            0.338075,
+            0.814204
+          ]
+        },
+        "top1_t08": {
+          "seed_mean": 0.660901,
+          "seed_sd": 0.060419,
+          "pooled_median": 0.680711,
+          "pooled_iqr": [
+            0.442498,
+            0.919264
+          ]
+        },
+        "top5_t08": {
+          "seed_mean": 0.9001,
+          "seed_sd": 0.030956,
+          "pooled_median": 0.95857,
+          "pooled_iqr": [
+            0.845739,
+            0.994747
+          ]
+        },
+        "fisher_t08": {
+          "seed_mean": 0.000497,
+          "seed_sd": 0.000211,
+          "pooled_median": 0.00014,
+          "pooled_iqr": [
+            2.9e-05,
+            0.000422
+          ]
+        },
+        "push_a15_t08": {
+          "seed_mean": 0.005962,
+          "seed_sd": 0.002537,
+          "pooled_median": 0.001681,
+          "pooled_iqr": [
+            0.000343,
+            0.005059
+          ]
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "steps": 80,
+          "mean_u": 0.505914,
+          "std_u": 0.049984,
+          "entropy_t10_mean": 1.559223,
+          "entropy_t10_median": 1.499574,
+          "entropy_t08_mean": 1.019536,
+          "entropy_t08_median": 0.876686,
+          "top1_t10_mean": 0.627824,
+          "top1_t10_median": 0.641745,
+          "top1_t08_mean": 0.717151,
+          "top1_t08_median": 0.775782,
+          "top5_t08_mean": 0.927655,
+          "top5_t08_median": 0.966729,
+          "fisher_t08_mean": 0.000465,
+          "fisher_t08_median": 9e-05,
+          "push_a15_t08_mean": 0.005576,
+          "push_a15_t08_median": 0.001076
+        },
+        {
+          "seed": 43,
+          "steps": 80,
+          "mean_u": 0.499683,
+          "std_u": 0.042193,
+          "entropy_t10_mean": 2.126127,
+          "entropy_t10_median": 2.150034,
+          "entropy_t08_mean": 1.448369,
+          "entropy_t08_median": 1.357282,
+          "top1_t10_mean": 0.517587,
+          "top1_t10_median": 0.457881,
+          "top1_t08_mean": 0.614768,
+          "top1_t08_median": 0.595528,
+          "top5_t08_mean": 0.871973,
+          "top5_t08_median": 0.929684,
+          "fisher_t08_mean": 0.000627,
+          "fisher_t08_median": 0.000242,
+          "push_a15_t08_mean": 0.007518,
+          "push_a15_t08_median": 0.0029
+        },
+        {
+          "seed": 44,
+          "steps": 80,
+          "mean_u": 0.504782,
+          "std_u": 0.045314,
+          "entropy_t10_mean": 2.230046,
+          "entropy_t10_median": 2.049839,
+          "entropy_t08_mean": 1.53982,
+          "entropy_t08_median": 1.287613,
+          "top1_t10_mean": 0.489867,
+          "top1_t10_median": 0.476426,
+          "top1_t08_mean": 0.588489,
+          "top1_t08_median": 0.557393,
+          "top5_t08_mean": 0.864212,
+          "top5_t08_median": 0.942186,
+          "fisher_t08_mean": 0.000789,
+          "fisher_t08_median": 0.00018,
+          "push_a15_t08_mean": 0.009463,
+          "push_a15_t08_median": 0.002166
+        },
+        {
+          "seed": 45,
+          "steps": 80,
+          "mean_u": 0.498444,
+          "std_u": 0.048285,
+          "entropy_t10_mean": 1.518148,
+          "entropy_t10_median": 1.45849,
+          "entropy_t08_mean": 0.986846,
+          "entropy_t08_median": 0.825931,
+          "top1_t10_mean": 0.638423,
+          "top1_t10_median": 0.657133,
+          "top1_t08_mean": 0.724651,
+          "top1_t08_median": 0.770427,
+          "top5_t08_mean": 0.931173,
+          "top5_t08_median": 0.973599,
+          "fisher_t08_mean": 0.000298,
+          "fisher_t08_median": 0.0001,
+          "push_a15_t08_mean": 0.003576,
+          "push_a15_t08_median": 0.001198
+        },
+        {
+          "seed": 46,
+          "steps": 80,
+          "mean_u": 0.517978,
+          "std_u": 0.04239,
+          "entropy_t10_mean": 1.760239,
+          "entropy_t10_median": 1.477305,
+          "entropy_t08_mean": 1.228872,
+          "entropy_t08_median": 0.949583,
+          "top1_t10_mean": 0.570049,
+          "top1_t10_median": 0.578226,
+          "top1_t08_mean": 0.659446,
+          "top1_t08_median": 0.677463,
+          "top5_t08_mean": 0.905488,
+          "top5_t08_median": 0.968596,
+          "fisher_t08_mean": 0.000307,
+          "fisher_t08_median": 0.000135,
+          "push_a15_t08_mean": 0.003678,
+          "push_a15_t08_median": 0.001623
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "entropy_t10": {
+      "llama8b_seed_mean": 2.373601,
+      "gemma7b_seed_mean": 1.838757,
+      "ratio_second_over_first": 0.7747,
+      "mannwhitney_p_per_seed": 0.05555555555555555,
+      "mannwhitney_p_pooled_steps": 2.17407716115064e-07
+    },
+    "entropy_t08": {
+      "llama8b_seed_mean": 1.650017,
+      "gemma7b_seed_mean": 1.244689,
+      "ratio_second_over_first": 0.7543,
+      "mannwhitney_p_per_seed": 0.05555555555555555,
+      "mannwhitney_p_pooled_steps": 5.916009118921984e-07
+    },
+    "top1_t10": {
+      "llama8b_seed_mean": 0.470449,
+      "gemma7b_seed_mean": 0.56875,
+      "ratio_second_over_first": 1.209,
+      "mannwhitney_p_per_seed": 0.09523809523809523,
+      "mannwhitney_p_pooled_steps": 7.910870722662834e-07
+    },
+    "top1_t08": {
+      "llama8b_seed_mean": 0.569578,
+      "gemma7b_seed_mean": 0.660901,
+      "ratio_second_over_first": 1.1603,
+      "mannwhitney_p_per_seed": 0.09523809523809523,
+      "mannwhitney_p_pooled_steps": 3.185324969063395e-06
+    },
+    "top5_t08": {
+      "llama8b_seed_mean": 0.84471,
+      "gemma7b_seed_mean": 0.9001,
+      "ratio_second_over_first": 1.0656,
+      "mannwhitney_p_per_seed": 0.031746031746031744,
+      "mannwhitney_p_pooled_steps": 6.074227931249992e-07
+    },
+    "fisher_t08": {
+      "llama8b_seed_mean": 0.000309,
+      "gemma7b_seed_mean": 0.000497,
+      "ratio_second_over_first": 1.6072,
+      "mannwhitney_p_per_seed": 0.09523809523809523,
+      "mannwhitney_p_pooled_steps": 0.6943590930175496
+    },
+    "push_a15_t08": {
+      "llama8b_seed_mean": 0.00371,
+      "gemma7b_seed_mean": 0.005962,
+      "ratio_second_over_first": 1.6072,
+      "mannwhitney_p_per_seed": 0.09523809523809523,
+      "mannwhitney_p_pooled_steps": 0.6943590930175496
+    }
+  }
+}

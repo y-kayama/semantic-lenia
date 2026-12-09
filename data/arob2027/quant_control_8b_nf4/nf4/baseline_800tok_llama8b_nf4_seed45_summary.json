@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "4bit_nf4",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 45,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.5416263481443159,
+  "r1_U_W1": 0.5590200568261879,
+  "natural_center_mu0_mean": 0.5045691748744866,
+  "natural_center_mu0_std": 0.016758220126936778,
+  "natural_center_mu0_early": 0.4997506525561524,
+  "natural_center_mu0_late": 0.5140908433153527,
+  "K_k_sensitivity_mean": 0.00017479152235003173,
+  "K_k_sensitivity_early": 0.0003105265605664293,
+  "K_k_sensitivity_late": 6.551747678242473e-05,
+  "K_k_collapse_steps_lt_1e5": 207,
+  "K_k_sensitivity_min": 4.2924099821414755e-09,
+  "K_max_terminal_mean": 0.16148137075238878,
+  "K_max_terminal_early": 0.18860724766302156,
+  "K_max_terminal_late": 0.07699785448718104,
+  "S_attn_terminal_norm_mean": 0.31019541924145505,
+  "S_attn_terminal_norm_early": 0.27414054660974707,
+  "S_attn_terminal_norm_late": 0.3625950974921256,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.4997506525561524,
+      "U_std": 0.017472475997326264,
+      "K_k_mean": 0.0003105265605664293,
+      "V_q_median": 200346.30730206205,
+      "S_attn_terminal_norm_mean": 0.27414054660974707,
+      "r1_U": 0.5590200568261879
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.5006677949745209,
+      "U_std": 0.017205821688575915,
+      "K_k_mean": 0.00019970403800260777,
+      "V_q_median": 10431.006405887238,
+      "S_attn_terminal_norm_mean": 0.2953011358104912,
+      "r1_U": 0.5616266187464423
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.5035381230473286,
+      "U_std": 0.014648801510196915,
+      "K_k_mean": 0.0001511236446896206,
+      "V_q_median": 275.93621902262004,
+      "S_attn_terminal_norm_mean": 0.3034547497532701,
+      "r1_U": 0.30697855278103287
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.5140908433153527,
+      "U_std": 0.013475297078451683,
+      "K_k_mean": 6.551747678242473e-05,
+      "V_q_median": 73.8114112282777,
+      "S_attn_terminal_norm_mean": 0.3625950974921256,
+      "r1_U": 0.4562258370341798
+    }
+  },
+  "generated_text": " the secret to a good cup of coffee: It’s always about the details. Whether you’re searching for the perfect roast level, the right amount of milk, or the perfect temperature of the water, you’ll only achieve the perfect brew if you get all the details right.\nBy the same token, a company’s employees are the most important ingredient in the recipe for success. The right attitude and the right skills make all the difference, but they need to be paired with the right workplace to be truly effective.\nSo how well does The University of Akron manage the details? Here are the three most important lessons the school learned from its first five years of certification by the Fair Trade Colleges and Universities program.\nThe University of Akron is a first-generation college. We started small and grew over time. We’ve built a framework based on the principles of sustainable development, and we’ve been certified by the Fair Trade Colleges and Universities program for five years now.\nThe University of Akron has learned a lot from its experience with Fair Trade. We have learned from our mistakes and we’ve taken the lessons to heart. We learned that we need to listen to people, we need to be good stewards and we need to be honest in our dealings with the communities we serve.\nWhy the university has joined up\nSince 1997, the university has been a member of the Fair Trade Colleges and Universities program. Our participation in the program has allowed us to be a part of a larger community of schools that are committed to promoting fair trade and social justice.\nOur participation in the Fair Trade Colleges and Universities program has helped us to improve our internal operations and to understand how our actions and decisions affect people and communities around the world. It has also helped us to make our programs and services more transparent and accessible to our students.\nAs a program participant, we have gained a better understanding of our role in the global economy, and we have been able to better understand and address some of the challenges facing the developing world. The Fair Trade Colleges and Universities program has helped us to better understand the needs of the local communities where we operate, and we have been able to better understand and address some of the challenges facing the developing world.\nThe five key lessons\nWhen it comes to education, there is a lot to be said for the notion that there is no right way to do things. The idea of a single, right way of doing things has been around for a long time, but it is not an easy thing to put into practice. The university has learned this in the course of its experience with the Fair Trade Colleges and Universities program.\nOne lesson is that it is important to listen to your students. We have found that students have a lot to teach us about how to do things better. This is true of the students at the University of Akron, where we have learned from their experiences that we have to be more transparent and more open about how we do things.\nAnother lesson is that we have to be honest about the challenges we face. When we were working with the program, we faced problems with our supply chains, and we had to be honest about them. This is true of the students at the University of Akron, where we have had to be honest about the challenges we faced in our supply chains.\nAnother lesson is that we had to be careful about how we did things. We have learned that we need to be careful about how we do things, because we do not want to hurt our reputation or our business. This is true of the students at the University of Akron, where we have learned that we need to be careful about how we do things, because we do not want to hurt our reputation or our business.\nAnother lesson is that we have to be careful about how we do things. We have learned that we need to be careful about how we do things, because we do not want to hurt our reputation or our business. This is true of the students at the University of Akron, where we have learned"
+}

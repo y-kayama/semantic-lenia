@@ -1,0 +1,54 @@
+{
+  "analytic_theorem": {
+    "attraction_increment_coordinatewise_nonnegative": true,
+    "attraction_map_continuous": true,
+    "attraction_orbit_bounded_above_by_one": true,
+    "attraction_orbit_coordinatewise_monotone_nondecreasing": true,
+    "every_attraction_omega_limit_is_a_single_fixed_point": true,
+    "every_attraction_orbit_converges_to_a_fixed_point": true,
+    "finite_dimensional_coordinatewise_limit_exists": true,
+    "no_attraction_full_shift_invariant_subsystem": true,
+    "no_attraction_periodic_orbits_above_period_one": true,
+    "uniform_sham_force_equals_full_force": true,
+    "v3t_horseshoe_is_also_present_in_uniform_sham_subspace": true
+  },
+  "certificate_gates": {
+    "analytic_all": true,
+    "random_attraction_no_decrease": true,
+    "uniform_full_sham_difference_le_1e_14": true,
+    "v3t_endpoint_full_sham_difference_le_1e_14": true
+  },
+  "claim_boundary": {
+    "localization_not_proved_by_this_theorem": "the norm-matched sham exactly preserves the full scalar map on homogeneous states and therefore preserves the v3-T horseshoe",
+    "localized_repulsion_evidence": "localized geometry remains supported for the spatially nonuniform attractor candidate by prior full-vs-sham finite-orbit ablations, not by a global impossibility theorem",
+    "not_claimed": "topological entropy of the entire attraction-only map is zero",
+    "proved": "removing the negative/repulsive growth component makes every orbit converge to a fixed point, so sustained nonequilibrium chaos requires a negative component"
+  },
+  "created_utc": "2026-09-06T00:37:10.100618+00:00",
+  "gpu_forward": 0,
+  "inputs": {
+    "created_utc": "2026-09-06T00:37:09.942846+00:00",
+    "model_source_sha256": "8d96c09296ff843fe6565880de0ce1a16714e092d0db443fa0349e728e2e7eb6",
+    "protocol_sha256": "519c66c1294fccb7ebda19c6105c022e7647e52b5bd41d5831ea55bc69a7cfb9",
+    "random_states": 256,
+    "run_id": "SL8B-AV3W-REPULSION-NECESSITY-THEOREM-20260906-001",
+    "source_sha256_at_start": "51ccc76f54a489e23e34fd1ae2fb11681a086f8cbf36890489f01c54eb8e97a6",
+    "uniform_points": 257,
+    "v3t_result_sha256": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"
+  },
+  "model_forward": 0,
+  "network": 0,
+  "numerical_code_alignment": {
+    "attraction_coordinate_decrease_count": 0,
+    "attraction_random_state_count": 256,
+    "minimum_attraction_coordinate_increment": 0.0,
+    "random_seed": 330900,
+    "uniform_full_sham_max_abs_difference": 5.551115123125783e-17,
+    "uniform_full_sham_nonzero_difference_count": 71680,
+    "uniform_grid_point_count": 257,
+    "v3t_endpoint_full_sham_max_abs_difference": 2.7755575615628914e-17
+  },
+  "paid_cost_jpy": 0,
+  "run_id": "SL8B-AV3W-REPULSION-NECESSITY-THEOREM-20260906-001",
+  "status": "PASS"
+}

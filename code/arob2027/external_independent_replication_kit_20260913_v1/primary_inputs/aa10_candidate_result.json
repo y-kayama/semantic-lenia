@@ -1,0 +1,519 @@
+{
+  "claim_boundary": {
+    "confirmed": "sampled face candidate only",
+    "not_proved": [
+      "continuous-face covering",
+      "positive entropy",
+      "coupled chaotic subsystem",
+      "SRB measure"
+    ]
+  },
+  "classification": "ROTATED_BOX_SAMPLED_CANDIDATE_FOUND",
+  "completed_utc": "2026-09-13T07:38:33.187381+00:00",
+  "elapsed_seconds": 2.1185033321380615,
+  "environment": {
+    "numpy": "2.5.2",
+    "python": "3.12.14"
+  },
+  "face_levels": [
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0
+  ],
+  "feedback_multiplier_vertices": [
+    [
+      0.9900498337491681,
+      0.9900498337491681,
+      0.9900498337491681
+    ],
+    [
+      0.9900498337491681,
+      0.9900498337491681,
+      1.010050167084168
+    ],
+    [
+      0.9900498337491681,
+      1.010050167084168,
+      0.9900498337491681
+    ],
+    [
+      0.9900498337491681,
+      1.010050167084168,
+      1.010050167084168
+    ],
+    [
+      1.010050167084168,
+      0.9900498337491681,
+      0.9900498337491681
+    ],
+    [
+      1.010050167084168,
+      0.9900498337491681,
+      1.010050167084168
+    ],
+    [
+      1.010050167084168,
+      1.010050167084168,
+      0.9900498337491681
+    ],
+    [
+      1.010050167084168,
+      1.010050167084168,
+      1.010050167084168
+    ]
+  ],
+  "gates": {
+    "aa9_rotated_route_promising": true,
+    "candidate_found_for_every_task": true,
+    "inputs_unchanged": true
+  },
+  "inputs": {
+    "aa2_run_lock": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA2-FIXED-CONTEXT-LATENT-LOOP-CONFIRM-20260913-001/run_lock.json",
+      "sha256": "857626f003c5c36269b68f74aad5b98dc643b44388dc38c58dc9f8610c2f4739"
+    },
+    "aa9_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA9-LOCAL-COUPLED-JACOBIAN-EXPLORATION-20260913-001/result.json",
+      "sha256": "5136f9e74ee891942a624d4075aeaa29a8c82fbb6209dbf210c653ddd18159a4"
+    },
+    "config": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/v3aa10_rotated_box_boundary_screen_config.json",
+      "sha256": "0de14ab49e545f136fb811ee46555807dc21abd597df0f35552b40504a0be583"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/V3AA10_ROTATED_BOX_BOUNDARY_SCREEN_PREREG_20260913_JA.md",
+      "sha256": "46d9058e24ad2126509f1d31862f837df10dae78b0d33dd491ddaa583b2bc2d4"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/src/run_v3aa10_rotated_box_boundary_screen.py",
+      "sha256": "897b2548eb12ac810d6e8ee76b0c7e4caba6e24946192a18442260704304a0c1"
+    },
+    "v3t_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/runs/SL8B-AV3T-HOMOGENEOUS-HORSESHOE-20260906-001/result.json",
+      "sha256": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"
+    }
+  },
+  "next_route": "lock candidates and run outward interval face certification plus entropy proof audit",
+  "package_fingerprint_after": "344157f91d18ee164bddae7b7f06752d230fad479e0e210d75f8b5f90d903485",
+  "package_fingerprint_before": "344157f91d18ee164bddae7b7f06752d230fad479e0e210d75f8b5f90d903485",
+  "package_fingerprint_unchanged": true,
+  "roots": {
+    "I0": 0.14676992349429746,
+    "I1": 0.20878451776284174
+  },
+  "run_id": "SL8B-AV3AA10-ROTATED-BOX-BOUNDARY-SCREEN-20260913-001",
+  "safety": {
+    "gpu_forward": 0,
+    "model_download": 0,
+    "model_forward": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "status": "COMPLETE",
+  "target_center": [
+    0.19,
+    0.19,
+    0.19
+  ],
+  "task_results": {
+    "brain-symphony": {
+      "I0_options": 228,
+      "I1_options": 228,
+      "basis_columns": [
+        [
+          0.5773502691896258,
+          -0.08818147939047513,
+          -0.811720822302332
+        ],
+        [
+          0.5773502691896258,
+          0.7470615925898512,
+          0.32949300985572055
+        ],
+        [
+          0.5773502691896258,
+          -0.658880113199376,
+          0.4822278124466114
+        ]
+      ],
+      "best_pair": {
+        "I0": {
+          "branch": "I0",
+          "center_scalar": 0.14676992349429746,
+          "center_transformed_derivative": [
+            [
+              7.612266625882925,
+              -0.0035651458767314453,
+              -0.010866451684633372
+            ],
+            [
+              1.0550351444507224e-16,
+              6.1526965541821435,
+              -5.259651727684105e-07
+            ],
+            [
+              -3.0035930723926406e-16,
+              5.259651732081491e-07,
+              6.109139639132307
+            ]
+          ],
+          "domain_coordinate_range": [
+            0.1345375363596573,
+            0.15900231062893763
+          ],
+          "face_detail": {
+            "0": {
+              "coverage_limit": 0.0995820581970655,
+              "negative_target_reach": 0.10489237709125862,
+              "orientation": 1,
+              "positive_target_reach": 0.0995820581970655
+            },
+            "1": {
+              "coverage_limit": 0.01784281250797925,
+              "negative_target_reach": 0.017883217716186756,
+              "orientation": 1,
+              "positive_target_reach": 0.01784281250797925
+            },
+            "2": {
+              "coverage_limit": 0.017900038933085005,
+              "negative_target_reach": 0.017900038933085005,
+              "orientation": 1,
+              "positive_target_reach": 0.01807973883996251
+            }
+          },
+          "halfwidth": [
+            0.014000000000000002,
+            0.003636363636363636,
+            0.003636363636363636
+          ],
+          "orientation": [
+            1,
+            1,
+            1
+          ],
+          "sampled_coverage_limit": [
+            0.0995820581970655,
+            0.01784281250797925,
+            0.017900038933085005
+          ],
+          "self_gap": 0.010705369274099055,
+          "target_containment_minimum": [
+            0.08887668892296645,
+            0.0036363636363636394,
+            0.0036363636363636394
+          ]
+        },
+        "I1": {
+          "branch": "I1",
+          "center_scalar": 0.20878451776284174,
+          "center_transformed_derivative": [
+            [
+              -5.158896850364164,
+              0.003320701803725451,
+              0.010121393894364339
+            ],
+            [
+              -2.872112585288907e-16,
+              -3.799402137568398,
+              4.899023932941012e-07
+            ],
+            [
+              2.547409522132449e-16,
+              -4.899023940072267e-07,
+              -3.758831700517063
+            ]
+          ],
+          "domain_coordinate_range": [
+            0.18455714547806146,
+            0.23301189004762202
+          ],
+          "face_detail": {
+            "0": {
+              "coverage_limit": 0.09448515989182565,
+              "negative_target_reach": 0.09448515989182565,
+              "orientation": -1,
+              "positive_target_reach": 0.129232006299358
+            },
+            "1": {
+              "coverage_limit": 0.01379057917900891,
+              "negative_target_reach": 0.01379057917900891,
+              "orientation": -1,
+              "positive_target_reach": 0.013877240522404142
+            },
+            "2": {
+              "coverage_limit": 0.014900537931493586,
+              "negative_target_reach": 0.015733817515132434,
+              "orientation": -1,
+              "positive_target_reach": 0.014900537931493586
+            }
+          },
+          "halfwidth": [
+            0.024444444444444442,
+            0.008863636363636363,
+            0.008863636363636363
+          ],
+          "orientation": [
+            -1,
+            -1,
+            -1
+          ],
+          "sampled_coverage_limit": [
+            0.09448515989182565,
+            0.01379057917900891,
+            0.014900537931493586
+          ],
+          "self_gap": 0.004926942815372546,
+          "target_containment_minimum": [
+            0.05698018360536639,
+            0.008863636363636365,
+            0.008863636363636363
+          ]
+        },
+        "gap_vector": [
+          0.0056084709688592055,
+          0.004926942815372546,
+          0.006036901567857222
+        ],
+        "strict_pair_gap": 0.004926942815372546,
+        "target_coordinate_range": [
+          0.1238749146707753,
+          0.25612508532922473
+        ],
+        "target_halfwidth": [
+          0.09168092440739606,
+          0.011327107771322637,
+          0.011882087147564974
+        ],
+        "target_lower_required": [
+          0.08887668892296645,
+          0.008863636363636365,
+          0.008863636363636363
+        ],
+        "target_upper_available": [
+          0.09448515989182565,
+          0.01379057917900891,
+          0.014900537931493586
+        ]
+      },
+      "candidate_exceeds_threshold": true,
+      "coupling": [
+        [
+          0.849299494865895,
+          0.07479549644706403,
+          0.07590500868704111
+        ],
+        [
+          0.0761383807026302,
+          0.8515818529263364,
+          0.0722797663710335
+        ],
+        [
+          0.07695496796974448,
+          0.07198711694616479,
+          0.8510579150840908
+        ]
+      ]
+    },
+    "happy-computer": {
+      "I0_options": 228,
+      "I1_options": 228,
+      "basis_columns": [
+        [
+          0.5773502691896258,
+          -0.7546806340485708,
+          -0.31164692724093057
+        ],
+        [
+          0.5773502691896258,
+          0.6472344730262918,
+          -0.49774913720974445
+        ],
+        [
+          0.5773502691896258,
+          0.10744616102227897,
+          0.809396064450675
+        ]
+      ],
+      "best_pair": {
+        "I0": {
+          "branch": "I0",
+          "center_scalar": 0.14676992349429746,
+          "center_transformed_derivative": [
+            [
+              7.612266625882925,
+              0.008432727043138114,
+              0.021344392305907445
+            ],
+            [
+              -4.870246653641457e-16,
+              6.234088520786984,
+              -5.475289673455653e-06
+            ],
+            [
+              -2.53787282070638e-16,
+              5.47528967432533e-06,
+              6.142729268953763
+            ]
+          ],
+          "domain_coordinate_range": [
+            0.13452344296114802,
+            0.1590164040274469
+          ],
+          "face_detail": {
+            "0": {
+              "coverage_limit": 0.09951736742199649,
+              "negative_target_reach": 0.10482593322913188,
+              "orientation": 1,
+              "positive_target_reach": 0.09951736742199649
+            },
+            "1": {
+              "coverage_limit": 0.018086286338113235,
+              "negative_target_reach": 0.018086286338113235,
+              "orientation": 1,
+              "positive_target_reach": 0.018137991152702426
+            },
+            "2": {
+              "coverage_limit": 0.017987232704547548,
+              "negative_target_reach": 0.018133732750486527,
+              "orientation": 1,
+              "positive_target_reach": 0.017987232704547548
+            }
+          },
+          "halfwidth": [
+            0.014000000000000002,
+            0.003636363636363636,
+            0.003636363636363636
+          ],
+          "orientation": [
+            1,
+            1,
+            1
+          ],
+          "sampled_coverage_limit": [
+            0.09951736742199649,
+            0.018086286338113235,
+            0.017987232704547548
+          ],
+          "self_gap": 0.01064067849903004,
+          "target_containment_minimum": [
+            0.08887668892296645,
+            0.0036363636363636394,
+            0.003636363636363643
+          ]
+        },
+        "I1": {
+          "branch": "I1",
+          "center_scalar": 0.20878451776284174,
+          "center_transformed_derivative": [
+            [
+              -5.158896850364165,
+              -0.007854537477763688,
+              -0.019880914969643646
+            ],
+            [
+              4.768644685331594e-16,
+              -3.8752134674995427,
+              5.099876673665557e-06
+            ],
+            [
+              -4.82268683412158e-16,
+              -5.099876674196548e-06,
+              -3.7901182588210625
+            ]
+          ],
+          "domain_coordinate_range": [
+            0.18452279281919512,
+            0.23304624270648835
+          ],
+          "face_detail": {
+            "0": {
+              "coverage_limit": 0.09429959403103166,
+              "negative_target_reach": 0.09429959403103166,
+              "orientation": -1,
+              "positive_target_reach": 0.12907282456549254
+            },
+            "1": {
+              "coverage_limit": 0.014223716105954378,
+              "negative_target_reach": 0.014345664477927908,
+              "orientation": -1,
+              "positive_target_reach": 0.014223716105954378
+            },
+            "2": {
+              "coverage_limit": 0.01496626382874317,
+              "negative_target_reach": 0.01496626382874317,
+              "orientation": -1,
+              "positive_target_reach": 0.015635549365264196
+            }
+          },
+          "halfwidth": [
+            0.024444444444444442,
+            0.008863636363636363,
+            0.008863636363636363
+          ],
+          "orientation": [
+            -1,
+            -1,
+            -1
+          ],
+          "sampled_coverage_limit": [
+            0.09429959403103166,
+            0.014223716105954378,
+            0.01496626382874317
+          ],
+          "self_gap": 0.005360079742318015,
+          "target_containment_minimum": [
+            0.05698018360536639,
+            0.008863636363636363,
+            0.008863636363636365
+          ]
+        },
+        "gap_vector": [
+          0.005422905108065215,
+          0.005360079742318015,
+          0.006102627465106805
+        ],
+        "strict_pair_gap": 0.005360079742318015,
+        "target_coordinate_range": [
+          0.12371944052878753,
+          0.2562805594712125
+        ],
+        "target_halfwidth": [
+          0.09158814147699906,
+          0.01154367623479537,
+          0.011914950096189768
+        ],
+        "target_lower_required": [
+          0.08887668892296645,
+          0.008863636363636363,
+          0.008863636363636365
+        ],
+        "target_upper_available": [
+          0.09429959403103166,
+          0.014223716105954378,
+          0.01496626382874317
+        ]
+      },
+      "candidate_exceeds_threshold": true,
+      "coupling": [
+        [
+          0.8585699329135761,
+          0.06688099997004289,
+          0.07454906711638112
+        ],
+        [
+          0.06619655679725397,
+          0.8571741275466782,
+          0.0766293156560678
+        ],
+        [
+          0.07182405125485641,
+          0.07459161141787635,
+          0.8535843373272674
+        ]
+      ]
+    }
+  }
+}

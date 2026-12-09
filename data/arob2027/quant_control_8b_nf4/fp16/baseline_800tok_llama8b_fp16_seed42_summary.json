@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "torch.float16",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 42,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.4958322955835972,
+  "r1_U_W1": 0.4196189497726941,
+  "natural_center_mu0_mean": 0.49231232326979807,
+  "natural_center_mu0_std": 0.014416338092466521,
+  "natural_center_mu0_early": 0.4926764799840748,
+  "natural_center_mu0_late": 0.49345103732019197,
+  "K_k_sensitivity_mean": 0.00021576095622897792,
+  "K_k_sensitivity_early": 0.00025147807788563974,
+  "K_k_sensitivity_late": 0.00016145274611460938,
+  "K_k_collapse_steps_lt_1e5": 121,
+  "K_k_sensitivity_min": 1.1088662418292335e-09,
+  "K_max_terminal_mean": 0.19380765263646538,
+  "K_max_terminal_early": 0.1727971526938624,
+  "K_max_terminal_late": 0.19257783824045874,
+  "S_attn_terminal_norm_mean": 0.2792867238985568,
+  "S_attn_terminal_norm_early": 0.26000476341859124,
+  "S_attn_terminal_norm_late": 0.30192631454967916,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.4926764799840748,
+      "U_std": 0.016204939968758814,
+      "K_k_mean": 0.00025147807788563974,
+      "V_q_median": 6534.219644505636,
+      "S_attn_terminal_norm_mean": 0.26000476341859124,
+      "r1_U": 0.4196189497726941
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.49184673494379966,
+      "U_std": 0.014588535578485867,
+      "K_k_mean": 0.000223495393068897,
+      "V_q_median": 14773.207542036736,
+      "S_attn_terminal_norm_mean": 0.2650492135141219,
+      "r1_U": 0.5895951159881794
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.4914824770911946,
+      "U_std": 0.01471040566297315,
+      "K_k_mean": 0.00023361327905095118,
+      "V_q_median": 4381.145727530722,
+      "S_attn_terminal_norm_mean": 0.28890549158795226,
+      "r1_U": 0.5718820341479414
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.49345103732019197,
+      "U_std": 0.01223068563907909,
+      "K_k_mean": 0.00016145274611460938,
+      "V_q_median": 3505.3537419889662,
+      "S_attn_terminal_norm_mean": 0.30192631454967916,
+      "r1_U": 0.3007380370491523
+    }
+  },
+  "generated_text": " the secret to good sex\nThe secret to a happy life is a lot like the secret to good sex\nA few months ago, I wrote an article for the Huffington Post on the seven things married couples say they wish they had known before tying the knot. I was surprised at the response, and the unexpected buzz the piece generated. I became deluged by hundreds of emails from people all over the world, and many of them were from men and women who were going through similar relationship challenges. They shared similar stories, and the majority were very personal, emotional, and heartfelt.\nAs I was reading these emails, a common theme emerged. It turns out that men and women who are in a long-term loving relationship also face considerable challenges, and they, too, often feel stuck in a rut – wondering what has happened to that initial spark of love and excitement that was so strong when they were first embarking upon their journey of love.\nWhat I discovered is that many of these couples had lost their sense of intimacy and closeness. They felt increasingly distanced and disconnected from their partner.\nIt’s no wonder that these marriages are in trouble. After all, according to a recent survey conducted by the National Opinion Research Center at the University of Chicago, many people report that they are in fact, more satisfied and happy in their marriages and relationships than they were when they were first married.\nAfter a number of years, a marriage usually gets into a rut, and it becomes easy for couples to lose sight of the things that made them fall in love in the first place.\nFor many people, that’s when the relationship starts to go downhill, and they wind up drifting apart from their partner.\nThat may also explain why nearly one-third of all marriages today end in divorce. Because the truth is, without a strong and fulfilling intimate relationship, a marriage is just that – a marriage, and not a true partnership.\nThe good news is that this doesn’t have to be the case. There are things that couples can do to rekindle the spark and to repair the damage. And, these things are not only possible, but they’re relatively easy to do. The key is to start off on the right foot. Because, just like any other relationship, the type of marriage you have – and the level of intimacy and closeness you enjoy – is entirely up to you.\nBut how can you do that? In my book, The Seven Principles of Making Marriage Work, I address this very issue.\nIn the course of my research, I discovered the secret to good sex is the same as the secret to having a happy and satisfying marriage. And the secret is to have an active and fulfilling sex life. That’s right – there’s a direct connection between the quality of sexual intimacy you have, and the quality of your marriage. And that’s true whether you’re married or not.\nThe truth is, sex is a very important part of any loving partnership. After all, when we are in love, we want to be close to the person we love. We want to be with them, and we want to have sex with them. And, when we have sex, we get to know each other on a very deep and intimate level. So, it’s no wonder that sex is such an important component of a good marriage.\nBut I’ve also discovered that sex, in and of itself, is not enough. In fact, the quality of your sex life is dependent on the quality of your marriage.\nFor instance, let’s say that one of you is a bit more sexually adventurous than the other. And, let’s say that one of you is a bit more sexually adventurous, but also a bit more sexually inhibited. That could result in a rather bumpy sex life. Because if one of you is constantly trying to spice things up, and the other is reluctant to do anything to please the other, then one of you is going to be very frustrated because their attempts to be sexually"
+}

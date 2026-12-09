@@ -1,0 +1,122 @@
+{
+  "binary64_outward_certificates": {
+    "I0": {
+      "derivative_whole_branch_outward": [
+        4.81498070531605,
+        11.10223012127493
+      ],
+      "f_left_outward": [
+        0.13999969615863533,
+        0.13999969615863578
+      ],
+      "f_right_outward": [
+        0.24000076601289952,
+        0.2400007660128999
+      ]
+    },
+    "I1": {
+      "derivative_whole_branch_outward": [
+        -10.746582979262572,
+        -1.4769492852890964
+      ],
+      "f_left_outward": [
+        0.2400004504316196,
+        0.24000045043162002
+      ],
+      "f_right_outward": [
+        0.13999997560384828,
+        0.13999997560384866
+      ]
+    }
+  },
+  "branches": {
+    "I0": [
+      "0.1401761",
+      "0.1535520"
+    ],
+    "I1": [
+      "0.1996801",
+      "0.2203154"
+    ]
+  },
+  "certificate_conditions": {
+    "I0_covers_target": true,
+    "I0_strictly_expanding_increasing": true,
+    "I1_covers_target": true,
+    "I1_strictly_expanding_decreasing": true,
+    "clip_inactive_on_branch_images": true,
+    "ordered_disjoint_branches_inside_target": true
+  },
+  "certified_minimum_abs_derivative_lower_bound": 1.4769492852890964,
+  "created_utc": "2026-09-05T23:17:37.941902+00:00",
+  "elapsed_seconds": 0.006071805953979492,
+  "environment": {
+    "mp_decimal_digits": 100,
+    "mpmath": "1.3.0",
+    "numpy": "2.5.2",
+    "python": "3.12.14"
+  },
+  "gpu_forward": 0,
+  "high_precision_endpoint_values": {
+    "I0": {
+      "derivative_left": "7.438141057389911204742268340168433694425077039099401503700861578062455939042632779262",
+      "derivative_right": "6.98617095366204038061639802417979778113686535727280709460021749452306893213709066888",
+      "f_left": "0.1399996961586355746219850252268370702638944268201892325764924459522655894193864887732",
+      "f_right": "0.2400007660128997411934954581172624869204592723482507104465535242209725990902233009543",
+      "interval": [
+        "0.1401761",
+        "0.1535520"
+      ]
+    },
+    "I1": {
+      "derivative_left": "-5.623075964056428000856224174439694225798017667961554124073025607140516236884586595074",
+      "derivative_right": "-3.393078151749497712592488305294440896024393484102984318382187016736034112042303708331",
+      "f_left": "0.2400004504316198408711013696126240531947681166567361292505362658409312086102075249143",
+      "f_right": "0.1399999756038484730484517794156002143122058451803043353209637065406023681047499869009",
+      "interval": [
+        "0.1996801",
+        "0.2203154"
+      ]
+    }
+  },
+  "inputs": {
+    "interval_source_sha256": "057e38ff5c49b343b140bbc45a8ad6c138e4b40fbc2ca9b7988af8426bc09251",
+    "model_source_sha256": "8d96c09296ff843fe6565880de0ce1a16714e092d0db443fa0349e728e2e7eb6",
+    "protocol_sha256": "4e3ae6951a9154e902d219087435602a2aa8fd597c204b5a8fe87bc2a6dcb850",
+    "source_sha256": "5fded0adc1a1874487c5427760368d473adf528e942f6e3087f1ef32c1e11bca",
+    "v3s_result_sha256": "7ae8c5e3802f080796e69c21baa6a359e0b49e1cd8d0f693ef1b506863c0362e"
+  },
+  "model_forward": 0,
+  "network": 0,
+  "paid_cost_jpy": 0,
+  "parameters_as_decimal_literals": {
+    "dt": "0.15238478440152015",
+    "mu": "0.17300517615672792",
+    "sigma": "0.027859182573977948"
+  },
+  "run_id": "SL8B-AV3T-HOMOGENEOUS-HORSESHOE-20260906-001",
+  "scope": {
+    "confirmed_if_pass": "chaos exists on an invariant Cantor set of the selected-parameter idealized autonomous Semantic Lenia full map",
+    "not_an_attractor_certificate": true,
+    "not_proved": [
+      "the Cantor set attracts a positive-volume neighborhood",
+      "the observed spatially nonuniform chaotic regime is asymptotic",
+      "SRB measure",
+      "natural-language LLM closed-loop chaos"
+    ]
+  },
+  "status": "PASS",
+  "target_interval": [
+    "0.14",
+    "0.24"
+  ],
+  "theorem_consequences": {
+    "chaotic_invariant_set_embeds_in_3072d_map": true,
+    "conjugate_to_one_sided_full_two_shift": true,
+    "homogeneous_subspace_exactly_invariant": true,
+    "nonempty_compact_invariant_cantor_set": true,
+    "periodic_points_of_every_positive_period": true,
+    "sensitive_dependence_on_invariant_set": true,
+    "topological_entropy_lower_bound_nats_per_step": 0.6931471805599453
+  }
+}

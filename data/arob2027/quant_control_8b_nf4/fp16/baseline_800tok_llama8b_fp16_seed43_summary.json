@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "torch.float16",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 43,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.503764770209433,
+  "r1_U_W1": 0.22278334046911458,
+  "natural_center_mu0_mean": 0.5059949863134534,
+  "natural_center_mu0_std": 0.013718140286014096,
+  "natural_center_mu0_early": 0.4954761366864356,
+  "natural_center_mu0_late": 0.518584486937616,
+  "K_k_sensitivity_mean": 0.00012444736686635373,
+  "K_k_sensitivity_early": 0.00022932733721867774,
+  "K_k_sensitivity_late": 5.13062740868861e-06,
+  "K_k_collapse_steps_lt_1e5": 381,
+  "K_k_sensitivity_min": 6.759070732308742e-09,
+  "K_max_terminal_mean": 0.10479832587250257,
+  "K_max_terminal_early": 0.18928340336841454,
+  "K_max_terminal_late": 0.002942820270855009,
+  "S_attn_terminal_norm_mean": 0.3284385182256901,
+  "S_attn_terminal_norm_early": 0.2904527032191282,
+  "S_attn_terminal_norm_late": 0.3622430305352137,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.4954761366864356,
+      "U_std": 0.012754484064154926,
+      "K_k_mean": 0.00022932733721867774,
+      "V_q_median": 5164.892501708004,
+      "S_attn_terminal_norm_mean": 0.2904527032191282,
+      "r1_U": 0.22278334046911458
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.49776578454999254,
+      "U_std": 0.01066484823756463,
+      "K_k_mean": 0.0002297824773231225,
+      "V_q_median": 4038.1685958586404,
+      "S_attn_terminal_norm_mean": 0.2995832110430588,
+      "r1_U": 0.14097459183048971
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.5115811251138802,
+      "U_std": 0.008459926043099968,
+      "K_k_mean": 3.343524048881479e-05,
+      "V_q_median": 0.04703055423625395,
+      "S_attn_terminal_norm_mean": 0.3591925011493771,
+      "r1_U": 0.05055291360550393
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.518584486937616,
+      "U_std": 0.007724178752619455,
+      "K_k_mean": 5.13062740868861e-06,
+      "V_q_median": 6.7243378867e-05,
+      "S_attn_terminal_norm_mean": 0.3622430305352137,
+      "r1_U": -0.4995513213555263
+    }
+  },
+  "generated_text": " baking. You need the right ingredients and the right amount of each. What makes a recipe come out perfect? You take your time, you measure carefully, and you make sure you have all the ingredients.\nHaving a happy life is the same thing. You take your time, you measure carefully, and you make sure you have all the ingredients. Each of us is different, some of us need more of a certain ingredient than others do. We each have our own recipe of what makes us happy.\nGetting together with close family and friends, watching a favorite TV show, or going to the movies are all ingredients that make up the perfect recipe for a happy life. When I was growing up, our family would go out to eat at my favorite restaurant on my birthday. It was my favorite day of the year because I got to have my favorite meal at my favorite restaurant.\nAs you grow older, you figure out what makes you happy. You know how important having a cuddle from your pet is to you, or that a night on the town with one or two friends is perfect for you. You learn to recognize what makes you the happiest.\nThe secret to a happy life is to always measure your happiness. You need to know when you are happy and when you are not. If you need to measure out your happiness every now and then, then you are not balanced. You have to be happy most of the time.\nYou have to make sure to measure out your happiness every single day. I don’t know about you but I feel that it is a good thing to give everyone a little bit of happiness every day. Even if it is a smile, a hug, or a nice word to someone. I know I do.\nI have to measure out my happiness every day. I have to make sure that I get a little bit of something from everyone that I meet. I have to make sure that I give everyone a little bit of something to help them feel better. I have to make sure that I get a little bit of something from my friends and family every day.\nI have to make sure that I get a little bit of something from my family and friends every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make sure that I get a little bit of something from my friends and family every day. I have to make"
+}

@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-09-05T14:56:32.071027+00:00",
+  "empirical_orbit_certificate": {
+    "active_coordinate_count_max": 374,
+    "active_coordinate_count_median": 211.0,
+    "active_coordinate_count_min": 120,
+    "all_observed_jacobians_singular_by_zero_rows": true,
+    "finite_observed_orbits_only": true,
+    "full_step_seed_observations": 65536,
+    "nullity_lower_bound_median": 2861.0,
+    "nullity_lower_bound_min": 2698,
+    "rank_upper_fraction_median": 0.06868489583333333,
+    "stretching_and_rank_collapse_coexist": true,
+    "v3q_confirmed_positive_leading_exponents": 32
+  },
+  "exact_structural_results": {
+    "brouwer_fixed_point_exists": true,
+    "convolution_l2_norm_upper_bound": 1.0,
+    "coupling_l2_norm": 1.0,
+    "coupling_row_sum_error": 2.220446049250313e-16,
+    "coupling_symmetric": true,
+    "cube_forward_invariant": true,
+    "full_map_l2_lipschitz_upper_bound": 7.635230130517367,
+    "growth_derivative_global_max": 43.54260273804066,
+    "invariant_borel_probability_measure_exists": true,
+    "map_continuous": true,
+    "nonempty_compact_omega_limit_each_orbit": true,
+    "one_step_global_absorbing_cube": true,
+    "proof_scope": "existence/compactness/bounds only; not chaos or SRB proof",
+    "state_dimension": 3072
+  },
+  "gpu_forward": 0,
+  "inputs": {
+    "o_raw_sha256": "ac819b92b0c589ff3744fd0533d2e4903f1d9e24598caa4eb94ec4bdc29f8df4",
+    "protocol_sha256": "44d49cd77769a6e1f997bd658b65689d4692c9693a9746b8f40ef9ab429a37c7",
+    "q_result_sha256": "4185e6d49925c70a5b04a9319fe82729bb79034630536042fd2e417931a2946e"
+  },
+  "model_forward": 0,
+  "network": 0,
+  "not_proved": [
+    "unique chaotic attractor",
+    "infinite-time positive Lyapunov exponents",
+    "SRB measure",
+    "mixing or horseshoe",
+    "original public LLM loop attractor"
+  ],
+  "paid_cost_jpy": 0,
+  "run_id": "SL8B-AV3R-STRUCTURAL-DISSIPATIVITY-20260905-001"
+}

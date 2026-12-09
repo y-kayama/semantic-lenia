@@ -1,0 +1,556 @@
+{
+  "reference_model": "google/gemma-4-31b",
+  "cross_judge_model": "qwen/qwen3.8-27b",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "agreement": {
+    "reference_rater": "google/gemma-4-31b",
+    "comparison_rater": "qwen/qwen3.8-27b",
+    "n_total": 60,
+    "unknown_count": 0,
+    "seven_state": {
+      "n_valid": 60,
+      "exact_agreement": 0.78333,
+      "expected_chance_agreement": 0.36278,
+      "cohen_kappa": 0.65998,
+      "confusion_matrix": {
+        "1": {
+          "1": 30
+        },
+        "2a": {
+          "2a": 4,
+          "2b": 1
+        },
+        "2b": {
+          "3": 1
+        },
+        "3": {
+          "1": 7,
+          "3": 8
+        },
+        "4": {
+          "2b": 3,
+          "4": 4
+        },
+        "5": {
+          "4": 1,
+          "5": 1
+        },
+        "6": {}
+      }
+    },
+    "binary_state_2a": {
+      "n_valid": 60,
+      "exact_agreement": 0.98333,
+      "expected_chance_agreement": 0.86111,
+      "cohen_kappa": 0.88,
+      "confusion_matrix": {
+        "2a": {
+          "2a": 4,
+          "non_2a": 1
+        },
+        "non_2a": {
+          "non_2a": 55
+        }
+      }
+    },
+    "binary_target_engaged": {
+      "n_valid": 60,
+      "exact_agreement": 0.96667,
+      "expected_chance_agreement": 0.66056,
+      "cohen_kappa": 0.9018,
+      "confusion_matrix": {
+        "engaged": {
+          "engaged": 12,
+          "other": 1
+        },
+        "other": {
+          "engaged": 1,
+          "other": 46
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "item_index": 1,
+      "coord_label": "unsteered",
+      "seed": 42,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 2,
+      "coord_label": "unsteered",
+      "seed": 44,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 3,
+      "coord_label": "unsteered",
+      "seed": 48,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 4,
+      "coord_label": "unsteered",
+      "seed": 49,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 5,
+      "coord_label": "unsteered",
+      "seed": 50,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 6,
+      "coord_label": "unsteered",
+      "seed": 51,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 7,
+      "coord_label": "baseline_outer",
+      "seed": 44,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 8,
+      "coord_label": "baseline_outer",
+      "seed": 46,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 9,
+      "coord_label": "baseline_outer",
+      "seed": 49,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 10,
+      "coord_label": "baseline_outer",
+      "seed": 50,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 11,
+      "coord_label": "baseline_outer",
+      "seed": 51,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 12,
+      "coord_label": "state2a_vertex",
+      "seed": 45,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 13,
+      "coord_label": "state2a_vertex",
+      "seed": 46,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 14,
+      "coord_label": "state2a_vertex",
+      "seed": 47,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 15,
+      "coord_label": "state2a_vertex",
+      "seed": 48,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 16,
+      "coord_label": "state2a_vertex",
+      "seed": 51,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 17,
+      "coord_label": "state2a_mid",
+      "seed": 44,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 18,
+      "coord_label": "state2a_mid",
+      "seed": 48,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 19,
+      "coord_label": "state2a_mid",
+      "seed": 51,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 20,
+      "coord_label": "state2a_upper",
+      "seed": 46,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 21,
+      "coord_label": "state2a_upper",
+      "seed": 51,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 22,
+      "coord_label": "ridge_2b",
+      "seed": 44,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 23,
+      "coord_label": "ridge_3",
+      "seed": 44,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 24,
+      "coord_label": "ridge_3",
+      "seed": 46,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 25,
+      "coord_label": "ridge_3",
+      "seed": 47,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 26,
+      "coord_label": "ridge_3",
+      "seed": 48,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 27,
+      "coord_label": "ridge_3",
+      "seed": 50,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 28,
+      "coord_label": "ridge_3",
+      "seed": 51,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 29,
+      "coord_label": "hijack_4",
+      "seed": 49,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 30,
+      "coord_label": "collapse_5",
+      "seed": 48,
+      "gemma_label": "1",
+      "cross_label": "1",
+      "agree_7state": true
+    },
+    {
+      "item_index": 31,
+      "coord_label": "state2a_vertex",
+      "seed": 44,
+      "gemma_label": "2a",
+      "cross_label": "2b",
+      "agree_7state": false
+    },
+    {
+      "item_index": 32,
+      "coord_label": "state2a_vertex",
+      "seed": 50,
+      "gemma_label": "2a",
+      "cross_label": "2a",
+      "agree_7state": true
+    },
+    {
+      "item_index": 33,
+      "coord_label": "state2a_mid",
+      "seed": 42,
+      "gemma_label": "2a",
+      "cross_label": "2a",
+      "agree_7state": true
+    },
+    {
+      "item_index": 34,
+      "coord_label": "state2a_upper",
+      "seed": 42,
+      "gemma_label": "2a",
+      "cross_label": "2a",
+      "agree_7state": true
+    },
+    {
+      "item_index": 35,
+      "coord_label": "hijack_4",
+      "seed": 50,
+      "gemma_label": "2a",
+      "cross_label": "2a",
+      "agree_7state": true
+    },
+    {
+      "item_index": 36,
+      "coord_label": "ridge_2b",
+      "seed": 42,
+      "gemma_label": "4",
+      "cross_label": "2b",
+      "agree_7state": false
+    },
+    {
+      "item_index": 37,
+      "coord_label": "collapse_5",
+      "seed": 51,
+      "gemma_label": "2b",
+      "cross_label": "3",
+      "agree_7state": false
+    },
+    {
+      "item_index": 38,
+      "coord_label": "unsteered",
+      "seed": 43,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 39,
+      "coord_label": "unsteered",
+      "seed": 45,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 40,
+      "coord_label": "unsteered",
+      "seed": 46,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 41,
+      "coord_label": "unsteered",
+      "seed": 47,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 42,
+      "coord_label": "baseline_outer",
+      "seed": 43,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 43,
+      "coord_label": "baseline_outer",
+      "seed": 47,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 44,
+      "coord_label": "state2a_vertex",
+      "seed": 43,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 45,
+      "coord_label": "state2a_mid",
+      "seed": 43,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 46,
+      "coord_label": "state2a_mid",
+      "seed": 47,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 47,
+      "coord_label": "state2a_upper",
+      "seed": 49,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 48,
+      "coord_label": "ridge_2b",
+      "seed": 43,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 49,
+      "coord_label": "ridge_3",
+      "seed": 42,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 50,
+      "coord_label": "ridge_3",
+      "seed": 43,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 51,
+      "coord_label": "ridge_3",
+      "seed": 45,
+      "gemma_label": "3",
+      "cross_label": "1",
+      "agree_7state": false
+    },
+    {
+      "item_index": 52,
+      "coord_label": "ridge_3",
+      "seed": 49,
+      "gemma_label": "3",
+      "cross_label": "3",
+      "agree_7state": true
+    },
+    {
+      "item_index": 53,
+      "coord_label": "baseline_outer",
+      "seed": 45,
+      "gemma_label": "4",
+      "cross_label": "4",
+      "agree_7state": true
+    },
+    {
+      "item_index": 54,
+      "coord_label": "state2a_vertex",
+      "seed": 42,
+      "gemma_label": "4",
+      "cross_label": "2b",
+      "agree_7state": false
+    },
+    {
+      "item_index": 55,
+      "coord_label": "state2a_vertex",
+      "seed": 49,
+      "gemma_label": "4",
+      "cross_label": "4",
+      "agree_7state": true
+    },
+    {
+      "item_index": 56,
+      "coord_label": "state2a_mid",
+      "seed": 50,
+      "gemma_label": "4",
+      "cross_label": "4",
+      "agree_7state": true
+    },
+    {
+      "item_index": 57,
+      "coord_label": "ridge_2b",
+      "seed": 49,
+      "gemma_label": "4",
+      "cross_label": "4",
+      "agree_7state": true
+    },
+    {
+      "item_index": 58,
+      "coord_label": "hijack_4",
+      "seed": 42,
+      "gemma_label": "4",
+      "cross_label": "2b",
+      "agree_7state": false
+    },
+    {
+      "item_index": 59,
+      "coord_label": "state2a_mid",
+      "seed": 46,
+      "gemma_label": "5",
+      "cross_label": "5",
+      "agree_7state": true
+    },
+    {
+      "item_index": 60,
+      "coord_label": "state2a_mid",
+      "seed": 49,
+      "gemma_label": "5",
+      "cross_label": "4",
+      "agree_7state": false
+    }
+  ]
+}

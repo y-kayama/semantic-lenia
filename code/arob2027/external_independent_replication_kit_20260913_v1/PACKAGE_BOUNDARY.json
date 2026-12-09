@@ -1,0 +1,14 @@
+{
+  "package": "Semantic Lenia AA14/AA15 external independent replication kit",
+  "version": "20260913_v1",
+  "scope": "Semantic Lenia fixed-context exact-real coupled attractor certificate only",
+  "contains_model_weights": false,
+  "contains_original_private_model_files": false,
+  "requires_gpu": false,
+  "requires_network": false,
+  "requires_third_party_python_packages": false,
+  "expected_paid_cost_jpy": 0,
+  "primary_inputs_are_separated_from_expected_results": true,
+  "expected_results_directory": "sealed_reference",
+  "warning": "Historical run-lock JSON may contain original absolute local paths and model-file hashes, but no model weights or credentials are included."
+}

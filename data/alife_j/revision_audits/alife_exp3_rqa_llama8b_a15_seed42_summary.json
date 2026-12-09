@@ -1,0 +1,647 @@
+{
+  "n_surrogates": 1000,
+  "max_new_tokens": 80,
+  "seed": 42,
+  "trajectories": {
+    "unsteered": {
+      "mu": null,
+      "sigma": null,
+      "steps": 80,
+      "mean_u": 0.500278,
+      "std_u": 0.01547,
+      "dist3_gen": 0.9571,
+      "rep4_gen": 0.029,
+      "acf_lag1": 0.2436,
+      "acf_lag1_surrogate_ci95": [
+        -0.2463,
+        0.2208
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.07801,
+            "rr_actual": 0.10029,
+            "det": 0.54369,
+            "l_mean": 3.23077,
+            "l_max": 9.0,
+            "lam": 0.51942,
+            "tt": 3.08654
+          },
+          "surrogate_det_mean": 0.18349,
+          "surrogate_det_ci95": [
+            0.12298,
+            0.25243
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.23302,
+          "surrogate_lam_ci95": [
+            0.15049,
+            0.32362
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.08841,
+            "rr_actual": 0.10023,
+            "det": 0.49834,
+            "l_mean": 3.19149,
+            "l_max": 9.0,
+            "lam": 0.50498,
+            "tt": 2.92308
+          },
+          "surrogate_det_mean": 0.1849,
+          "surrogate_det_ci95": [
+            0.12625,
+            0.24917
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.233,
+          "surrogate_lam_ci95": [
+            0.1495,
+            0.32396
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.500_0.045": {
+      "mu": 0.5,
+      "sigma": 0.045,
+      "steps": 80,
+      "mean_u": 0.522314,
+      "std_u": 0.019627,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": -0.0176,
+      "acf_lag1_surrogate_ci95": [
+        -0.2131,
+        0.2077
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.06525,
+            "rr_actual": 0.10029,
+            "det": 0.52104,
+            "l_mean": 2.51562,
+            "l_max": 6.0,
+            "lam": 0.54369,
+            "tt": 2.73171
+          },
+          "surrogate_det_mean": 0.18106,
+          "surrogate_det_ci95": [
+            0.12298,
+            0.24919
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.25785,
+          "surrogate_lam_ci95": [
+            0.1699,
+            0.34466
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.07525,
+            "rr_actual": 0.10023,
+            "det": 0.49502,
+            "l_mean": 2.56897,
+            "l_max": 6.0,
+            "lam": 0.50997,
+            "tt": 2.74107
+          },
+          "surrogate_det_mean": 0.18171,
+          "surrogate_det_ci95": [
+            0.1196,
+            0.25249
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.2574,
+          "surrogate_lam_ci95": [
+            0.17608,
+            0.34219
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.520_0.040": {
+      "mu": 0.52,
+      "sigma": 0.04,
+      "steps": 80,
+      "mean_u": 0.514526,
+      "std_u": 0.018675,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": 0.2275,
+      "acf_lag1_surrogate_ci95": [
+        -0.2024,
+        0.2223
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.03723,
+            "rr_actual": 0.10029,
+            "det": 0.52104,
+            "l_mean": 2.55556,
+            "l_max": 6.0,
+            "lam": 0.44822,
+            "tt": 2.54128
+          },
+          "surrogate_det_mean": 0.18291,
+          "surrogate_det_ci95": [
+            0.12621,
+            0.24272
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22626,
+          "surrogate_lam_ci95": [
+            0.14887,
+            0.30906
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.04445,
+            "rr_actual": 0.10023,
+            "det": 0.49834,
+            "l_mean": 2.5,
+            "l_max": 6.0,
+            "lam": 0.46013,
+            "tt": 2.47321
+          },
+          "surrogate_det_mean": 0.18192,
+          "surrogate_det_ci95": [
+            0.12284,
+            0.24585
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22497,
+          "surrogate_lam_ci95": [
+            0.15112,
+            0.30565
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.525_0.050": {
+      "mu": 0.525,
+      "sigma": 0.05,
+      "steps": 80,
+      "mean_u": 0.517514,
+      "std_u": 0.019567,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": 0.2126,
+      "acf_lag1_surrogate_ci95": [
+        -0.2004,
+        0.2
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.07427,
+            "rr_actual": 0.10029,
+            "det": 0.53074,
+            "l_mean": 2.44776,
+            "l_max": 7.0,
+            "lam": 0.49029,
+            "tt": 2.80556
+          },
+          "surrogate_det_mean": 0.18279,
+          "surrogate_det_ci95": [
+            0.12621,
+            0.24595
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22711,
+          "surrogate_lam_ci95": [
+            0.1553,
+            0.30744
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.08407,
+            "rr_actual": 0.10023,
+            "det": 0.52824,
+            "l_mean": 2.44615,
+            "l_max": 7.0,
+            "lam": 0.47674,
+            "tt": 2.84158
+          },
+          "surrogate_det_mean": 0.18282,
+          "surrogate_det_ci95": [
+            0.12292,
+            0.24585
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22588,
+          "surrogate_lam_ci95": [
+            0.15615,
+            0.30565
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.525_0.055": {
+      "mu": 0.525,
+      "sigma": 0.055,
+      "steps": 80,
+      "mean_u": 0.514526,
+      "std_u": 0.018675,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": 0.2275,
+      "acf_lag1_surrogate_ci95": [
+        -0.2094,
+        0.205
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.03723,
+            "rr_actual": 0.10029,
+            "det": 0.52104,
+            "l_mean": 2.55556,
+            "l_max": 6.0,
+            "lam": 0.44822,
+            "tt": 2.54128
+          },
+          "surrogate_det_mean": 0.18368,
+          "surrogate_det_ci95": [
+            0.12298,
+            0.24927
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22756,
+          "surrogate_lam_ci95": [
+            0.1553,
+            0.30421
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.04445,
+            "rr_actual": 0.10023,
+            "det": 0.49834,
+            "l_mean": 2.5,
+            "l_max": 6.0,
+            "lam": 0.46013,
+            "tt": 2.47321
+          },
+          "surrogate_det_mean": 0.18241,
+          "surrogate_det_ci95": [
+            0.12625,
+            0.2392
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22545,
+          "surrogate_lam_ci95": [
+            0.14618,
+            0.30066
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.530_0.060": {
+      "mu": 0.53,
+      "sigma": 0.06,
+      "steps": 80,
+      "mean_u": 0.515393,
+      "std_u": 0.017701,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": 0.1827,
+      "acf_lag1_surrogate_ci95": [
+        -0.2055,
+        0.2136
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.07055,
+            "rr_actual": 0.10029,
+            "det": 0.45631,
+            "l_mean": 2.20312,
+            "l_max": 5.0,
+            "lam": 0.44984,
+            "tt": 2.5045
+          },
+          "surrogate_det_mean": 0.18335,
+          "surrogate_det_ci95": [
+            0.12621,
+            0.24919
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22697,
+          "surrogate_lam_ci95": [
+            0.15696,
+            0.2945
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.07754,
+            "rr_actual": 0.10023,
+            "det": 0.44518,
+            "l_mean": 2.19672,
+            "l_max": 5.0,
+            "lam": 0.4402,
+            "tt": 2.5
+          },
+          "surrogate_det_mean": 0.18291,
+          "surrogate_det_ci95": [
+            0.12616,
+            0.24585
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.2259,
+          "surrogate_lam_ci95": [
+            0.16279,
+            0.2924
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.530_0.065": {
+      "mu": 0.53,
+      "sigma": 0.065,
+      "steps": 80,
+      "mean_u": 0.515393,
+      "std_u": 0.017701,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": 0.1827,
+      "acf_lag1_surrogate_ci95": [
+        -0.2009,
+        0.2093
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.07055,
+            "rr_actual": 0.10029,
+            "det": 0.45631,
+            "l_mean": 2.20312,
+            "l_max": 5.0,
+            "lam": 0.44984,
+            "tt": 2.5045
+          },
+          "surrogate_det_mean": 0.18301,
+          "surrogate_det_ci95": [
+            0.12298,
+            0.24595
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22798,
+          "surrogate_lam_ci95": [
+            0.16505,
+            0.29612
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.07754,
+            "rr_actual": 0.10023,
+            "det": 0.44518,
+            "l_mean": 2.19672,
+            "l_max": 5.0,
+            "lam": 0.4402,
+            "tt": 2.5
+          },
+          "surrogate_det_mean": 0.18291,
+          "surrogate_det_ci95": [
+            0.12292,
+            0.24261
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.22669,
+          "surrogate_lam_ci95": [
+            0.16113,
+            0.29406
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state2a_0.530_0.070": {
+      "mu": 0.53,
+      "sigma": 0.07,
+      "steps": 80,
+      "mean_u": 0.524341,
+      "std_u": 0.020101,
+      "dist3_gen": 0.8333,
+      "rep4_gen": 0.1127,
+      "acf_lag1": 0.4619,
+      "acf_lag1_surrogate_ci95": [
+        -0.2299,
+        0.211
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 0.86188,
+            "rr_actual": 0.10029,
+            "det": 0.82524,
+            "l_mean": 5.79545,
+            "l_max": 20.0,
+            "lam": 0.78479,
+            "tt": 5.91463
+          },
+          "surrogate_det_mean": 0.17554,
+          "surrogate_det_ci95": [
+            0.09061,
+            0.29458
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.35808,
+          "surrogate_lam_ci95": [
+            0.2055,
+            0.52104
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 0.87697,
+            "rr_actual": 0.10023,
+            "det": 0.81395,
+            "l_mean": 5.44444,
+            "l_max": 20.0,
+            "lam": 0.7907,
+            "tt": 5.40909
+          },
+          "surrogate_det_mean": 0.17665,
+          "surrogate_det_ci95": [
+            0.0995,
+            0.28571
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.35879,
+          "surrogate_lam_ci95": [
+            0.20096,
+            0.51171
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state4_0.460_0.100": {
+      "mu": 0.46,
+      "sigma": 0.1,
+      "steps": 80,
+      "mean_u": 0.521692,
+      "std_u": 0.019476,
+      "dist3_gen": 1.0,
+      "rep4_gen": 0.0,
+      "acf_lag1": 0.0181,
+      "acf_lag1_surrogate_ci95": [
+        -0.203,
+        0.2059
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 1.06645,
+            "rr_actual": 0.10029,
+            "det": 0.43366,
+            "l_mean": 2.31034,
+            "l_max": 4.0,
+            "lam": 0.47735,
+            "tt": 2.34127
+          },
+          "surrogate_det_mean": 0.17987,
+          "surrogate_det_ci95": [
+            0.11974,
+            0.23948
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.24248,
+          "surrogate_lam_ci95": [
+            0.1699,
+            0.32205
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 1.07351,
+            "rr_actual": 0.10023,
+            "det": 0.45515,
+            "l_mean": 2.28333,
+            "l_max": 4.0,
+            "lam": 0.48339,
+            "tt": 2.328
+          },
+          "surrogate_det_mean": 0.18136,
+          "surrogate_det_ci95": [
+            0.1196,
+            0.25249
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.24565,
+          "surrogate_lam_ci95": [
+            0.17276,
+            0.32392
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    },
+    "state5_0.540_0.080": {
+      "mu": 0.54,
+      "sigma": 0.08,
+      "steps": 80,
+      "mean_u": 0.549011,
+      "std_u": 0.027442,
+      "dist3_gen": 0.5132,
+      "rep4_gen": 0.48,
+      "acf_lag1": 0.7533,
+      "acf_lag1_surrogate_ci95": [
+        -0.2201,
+        0.2021
+      ],
+      "rqa": {
+        "theiler_2": {
+          "observed": {
+            "eps": 0.1578,
+            "rr_actual": 0.10029,
+            "det": 0.99353,
+            "l_mean": 14.61905,
+            "l_max": 30.0,
+            "lam": 0.99676,
+            "tt": 10.62069
+          },
+          "surrogate_det_mean": 0.17128,
+          "surrogate_det_ci95": [
+            0.06141,
+            0.31392
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.43543,
+          "surrogate_lam_ci95": [
+            0.25886,
+            0.60845
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        },
+        "theiler_3": {
+          "observed": {
+            "eps": 0.18239,
+            "rr_actual": 0.10023,
+            "det": 0.99336,
+            "l_mean": 13.59091,
+            "l_max": 29.0,
+            "lam": 0.99502,
+            "tt": 10.32759
+          },
+          "surrogate_det_mean": 0.17137,
+          "surrogate_det_ci95": [
+            0.06628,
+            0.31894
+          ],
+          "det_p_greater": 0.001,
+          "surrogate_lam_mean": 0.43582,
+          "surrogate_lam_ci95": [
+            0.25909,
+            0.59975
+          ],
+          "lam_p_greater": 0.001,
+          "surrogate_lmax_p95": 4.0
+        }
+      }
+    }
+  }
+}

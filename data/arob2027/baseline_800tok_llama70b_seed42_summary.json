@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-70B",
+  "dtype": "4bit_nf4",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 42,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 671,
+  "stopped_by_eos": true,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    472,
+    671
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.25332103906288334,
+  "r1_U_W1": 0.1905294334650816,
+  "natural_center_mu0_mean": 0.5001345923005713,
+  "natural_center_mu0_std": 0.008291862422388893,
+  "natural_center_mu0_early": 0.5003023142833263,
+  "natural_center_mu0_late": 0.5022347020200687,
+  "K_k_sensitivity_mean": 0.00022783715095748032,
+  "K_k_sensitivity_early": 0.0002558244910931012,
+  "K_k_sensitivity_late": 0.00020739297363705448,
+  "K_max_terminal_mean": 0.19695188938621516,
+  "K_max_terminal_early": 0.2051160376687767,
+  "K_max_terminal_late": 0.17020218227786243,
+  "S_attn_terminal_norm_mean": 0.3086331117803387,
+  "S_attn_terminal_norm_early": 0.3465964236255392,
+  "S_attn_terminal_norm_late": 0.28133611826394384,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.5003023142833263,
+      "U_std": 0.0061200547460919675,
+      "K_k_mean": 0.0002558244910931012,
+      "V_q_median": 351475.8790314343,
+      "S_attn_terminal_norm_mean": 0.3465964236255392,
+      "r1_U": 0.1905294334650816
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.4985264919270994,
+      "U_std": 0.0067567349294922535,
+      "K_k_mean": 0.0002193636273345007,
+      "V_q_median": 4817.19551113034,
+      "S_attn_terminal_norm_mean": 0.3122587297769931,
+      "r1_U": 0.1617916682270133
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.5009105135139543,
+      "U_std": 0.008690581789244468,
+      "K_k_mean": 0.00020973825837255323,
+      "V_q_median": 10331.733037011541,
+      "S_attn_terminal_norm_mean": 0.2894642912089352,
+      "r1_U": 0.15366585740258903
+    },
+    "W4_601_800": {
+      "count": 71,
+      "U_mean": 0.5032568817833623,
+      "U_std": 0.013286888300658401,
+      "K_k_mean": 0.00024952811437138454,
+      "V_q_median": 16730.223746401756,
+      "S_attn_terminal_norm_mean": 0.2696593489400149,
+      "r1_U": 0.40140056768290866
+    }
+  },
+  "generated_text": " finding the end of the rainbow. It is an ideal that is impossible to realize and once you understand that you can be happy with your life. End of story.\nThe lie to the happy life strategy is only believing you will be happy once you achieve a particular goal or own a particular thing or find a particular person. Waiting for a promotion, bigger house, or knight in shining armor to make you happy is a recipe for frustration and disappointment. Why? Because even if you get the promotion, or the house, or the knight in shining armor, it won’t be as good as you think and it will never make you as happy as you want to be. The sad thing is that someone who believes that something outside of themselves will make them happy will probably never be happy because they will always want something more, something bigger, something better.\nThere will always be a newer car, a bigger house, a better job and there will always be someone with more money, more stuff, more prestige, more of whatever you want and someone will always be able to say, “Look at that person, there is no way I will ever have what they have.” That is a great way to make yourself unhappy.\nThe real secret to a happy life is the understanding that happiness comes from within. You can be happy by appreciating what you already have. You can be happy by creating a life that you enjoy. You can be happy by accepting yourself and loving yourself and doing things for yourself that make you happy. You can be happy by making decisions that bring you joy. You can be happy by not comparing yourself to other people. You can be happy by realizing that you are not in competition with other people.\nIt is all about the journey. It is all about the decisions you make and being able to make the best decision for yourself, a decision that you can live with, a decision that you will not regret.\nFor me, the decision to leave the life I had led for 26 years and to follow my dream was a decision that brought me happiness. Despite the difficulties and the struggles, I have no regrets. I have lived my life as I wanted to live my life and I don’t think there is a better way to live.\nHappiness is a choice. When I look back on my life, I know that I have had more good moments than bad moments. I have had more laughter than tears. I have had more joy than despair. I have had more love than anger.\nDon’t wait for happiness to find you. Don’t wait for the end of the rainbow. Go out and find it yourself.\nBeing happy is the best revenge.\nHappiness is a choice.Happiness is a choice\nHappiness is a choice. It is a choice that you can make at any time, at any moment, and that choice can change your life.Happiness is a choice\nHappiness is a choice. Just choose how you want to live your life and who you want to live your life with. You can live a life of joy and hope and happiness or you can live a life of unhappiness and disappointment. Happiness is a choice.Happiness is a choice.\n← What is it that you want?\nWhat are you going to do about it? →\nLove, Life, and Relationships, The Secret to a Happy Life",
+  "K_k_collapse_steps_lt_1e5": 112,
+  "K_k_sensitivity_min": 2.463256181873315e-09
+}

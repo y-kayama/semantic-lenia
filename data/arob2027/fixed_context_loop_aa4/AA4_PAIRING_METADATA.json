@@ -1,0 +1,835 @@
+{
+  "description": "Packaging-only index derived from saved config and individual JSON; not a new experiment or scientific audit.",
+  "run_relative_path": "evidence/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA4-REPULSION-BURST-CONFIRM-20260913-001",
+  "tasks": [
+    "brain-symphony",
+    "happy-computer"
+  ],
+  "seeds": [
+    324200,
+    324201,
+    324202,
+    324203,
+    324204,
+    324205,
+    324206,
+    324207,
+    324208,
+    324209,
+    324210,
+    324211,
+    324212,
+    324213,
+    324214,
+    324215
+  ],
+  "unique_seed_count": 16,
+  "matched_task_seed_pairs": 32,
+  "condition_records": 64,
+  "branches_per_condition_record": 2,
+  "fc0_records": 2,
+  "individual_json_count": 66,
+  "npz_count": 66,
+  "internal_steps": 128,
+  "late_window_one_based": [
+    65,
+    128
+  ],
+  "field_burn_in": 512,
+  "field_perturbation_rms": 1E-07,
+  "embedding_perturbation_rms": 0.0001,
+  "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+  "model_dtype": "bfloat16",
+  "alpha": 15.0,
+  "eta": 0.01,
+  "temperature": 0.8,
+  "bootstrap_seeds": {
+    "lambda97_5": 326001,
+    "q90_mean95": 326002,
+    "q95_mean95": 326003,
+    "occupancy95": 326004
+  },
+  "statistical_note": "The same 16 seeds are reused across two tasks; the 32 matched comparisons are not 32 distinct seeds. Condition records and primary/twin branches are not additional independent comparisons.",
+  "pairs": [
+    {
+      "task": "brain-symphony",
+      "seed": 324200,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324200",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324200.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324200.npz",
+          "npz_sha256": "396dfec14ed1e37301480af51c13ba64035e932ca47b7c8c7dc37a13e28b08ba"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324200",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324200.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324200.npz",
+          "npz_sha256": "db4d76e0b0d0b7b004005570573ea89815b90ea76c6382f4ea18b5b3247a1ddc"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324201,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324201",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324201.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324201.npz",
+          "npz_sha256": "a1f8537ac2d76dcf1d76c3652d6142e3e3c14cbde714bc841120e53c705fa27f"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324201",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324201.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324201.npz",
+          "npz_sha256": "0e5dc38573cf74c6005d9aa8154d7443ef00521a38eebf3604e316e52598fdcb"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324202,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324202",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324202.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324202.npz",
+          "npz_sha256": "7f8b457b0e72c498db0e860ef444641c3e775ed06915432155c0d24e4cae3a1f"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324202",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324202.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324202.npz",
+          "npz_sha256": "0041a5782d01456b365fe2f01ba4f9f7ef402b47eeb41c363e8e34b26dd7c558"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324203,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324203",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324203.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324203.npz",
+          "npz_sha256": "c85c7edbe266ba6b096d6131346f47e5d161b47b232758ca15501de8f37cbad9"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324203",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324203.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324203.npz",
+          "npz_sha256": "52d93e69fdb59db624e8904af9524879c944413ab79e56a74b2dcf9dc654febf"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324204,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324204",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324204.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324204.npz",
+          "npz_sha256": "89b9be5985d123c533da2fc9f52fa5f2b5e973a87fcd636be732b3b31aadcd7f"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324204",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324204.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324204.npz",
+          "npz_sha256": "c5b99aee05a10c29f42028466929111f3f3cdd1519b0c54ecfee678756b24610"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324205,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324205",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324205.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324205.npz",
+          "npz_sha256": "77b679762516ad8586f49109d57b054579f114d5c84e67173849b1468cd89a42"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324205",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324205.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324205.npz",
+          "npz_sha256": "e44b7487415b8d6444c4880b8d9acf62a2357be80dd82e9b649a293c54f21a06"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324206,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324206",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324206.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324206.npz",
+          "npz_sha256": "227a8e37c2cb4bfb058143d31cd6c01337ec7c7c372f6b19252a6a6403e4c94f"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324206",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324206.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324206.npz",
+          "npz_sha256": "bbc4a3ee1f90a61357f4a15f5e4dddd250bfe8206ea7f79572abeb91199388dd"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324207,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324207",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324207.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324207.npz",
+          "npz_sha256": "c0b48e8cee2e993946ba861d0bd3d035a4640f5245d03c67d9dbf80b41e466d6"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324207",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324207.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324207.npz",
+          "npz_sha256": "773cebc300cd394dcf4168e9fb843a6cd1268438fb230479486f129cbb781579"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324208,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324208",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324208.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324208.npz",
+          "npz_sha256": "3ce147f505e231a10c590d0e03fe82407595d523885bc52c83f2d6878bd93506"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324208",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324208.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324208.npz",
+          "npz_sha256": "2ebf1564f1f8b8808cb5c5fed4901f270c47cebcb3ab6be3c5cba5bc34322d92"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324209,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324209",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324209.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324209.npz",
+          "npz_sha256": "5e9b9917ca47cd6e50a98d78f9542a70d570f5a8b001fb951b2aaa42bc7b9630"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324209",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324209.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324209.npz",
+          "npz_sha256": "be756e0c0d3c5778670e44291f3a419dc9116f836cf9142f99704d262be1f8e9"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324210,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324210",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324210.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324210.npz",
+          "npz_sha256": "2895a28722c0a189053e331040abf805a09c111b865c196692759527e369e086"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324210",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324210.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324210.npz",
+          "npz_sha256": "a865382e2ae00cf16666c9d67647ce44d8f45bbbe9faad4e01cdb6e5a7b27957"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324211,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324211",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324211.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324211.npz",
+          "npz_sha256": "41a69ba4415d3f16bf08bf1a91c60fa73385c3fa3f88c6b5be389e67381eb8d0"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324211",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324211.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324211.npz",
+          "npz_sha256": "2bee1bb0fa5006bb8317125f0441bd23eff442f15d3325ed9878864c3aff95d8"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324212,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324212",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324212.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324212.npz",
+          "npz_sha256": "b001ad84d6c3d88348b96cda2b6950406ce1aeacc3068f187391b5a686127490"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324212",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324212.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324212.npz",
+          "npz_sha256": "9fe7a96aace41ee992f1b1d990923b24372ff138ec4ff7f6980f8367c4cf80fe"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324213,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324213",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324213.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324213.npz",
+          "npz_sha256": "9929878fc1cefbeedeaa8cf2c3d63383cb59e8d3d357330d7ecbbfb8187b3666"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324213",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324213.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324213.npz",
+          "npz_sha256": "f18fdb73352ba0c04b5be4a73ddcf04fb2772aa3917714d74b01f89efb5758ba"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324214,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324214",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324214.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324214.npz",
+          "npz_sha256": "6f6fd0680f748f9940e73812461a35e72aac9720eb8f56e8f1bd8277d189ba36"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324214",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324214.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324214.npz",
+          "npz_sha256": "f3901dc2e2d44ef0239fd1af30cbd302e19b36262c054eefda84c75ae29ae39b"
+        }
+      ]
+    },
+    {
+      "task": "brain-symphony",
+      "seed": 324215,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "brain-symphony_full_s324215",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_full_s324215.json",
+          "npz_relative_to_run": "parts/brain-symphony_full_s324215.npz",
+          "npz_sha256": "ef3ee565157bc76746725132cb2c1fcf714c054dfaacd234a37b16fb5175b13b"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "brain-symphony_attraction_only_s324215",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/brain-symphony_attraction_only_s324215.json",
+          "npz_relative_to_run": "parts/brain-symphony_attraction_only_s324215.npz",
+          "npz_sha256": "682c1ca7f775f8647de6fe92e688dc5e84f8f033b1bdaded4f37dee165f25805"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324200,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324200",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324200.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324200.npz",
+          "npz_sha256": "e395db979d8dd3a967d6f8d7d7d47d391feac7e0cd0b1a49a4bc271f5557135f"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324200",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324200.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324200.npz",
+          "npz_sha256": "951680d72de084da1c02c3972cfdff03d7de86c078ed83c8afad6d2abc296c3d"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324201,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324201",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324201.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324201.npz",
+          "npz_sha256": "5acc1d3758121c52cb4573af6121753603c58486ce6c69102c31ee3c9ea460ec"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324201",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324201.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324201.npz",
+          "npz_sha256": "3a7eb9cc5263dd556657a5dcf6954db307ce4f5a1833690c383cf004398e37af"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324202,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324202",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324202.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324202.npz",
+          "npz_sha256": "3b6fe908a8d010017ecd527b3a1f2df8d9bb2d669cce19c93ff1f9dd88a0f4f3"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324202",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324202.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324202.npz",
+          "npz_sha256": "27e77e51774e898fe9b68db038eda03de4910ea22636728a0342d6e48caf1cc2"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324203,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324203",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324203.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324203.npz",
+          "npz_sha256": "2a01253af8fc590146d71d7b95364f469ed44948d5599ab4f1112986c93d467b"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324203",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324203.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324203.npz",
+          "npz_sha256": "809709f56397a307258e49f44455163fbc619885eea1c5e49026b7c07aa5aa88"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324204,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324204",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324204.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324204.npz",
+          "npz_sha256": "db3f6cb4b757351d0870f4faa88fc9cd551c97f38170bde11581470c15bac2ee"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324204",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324204.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324204.npz",
+          "npz_sha256": "477653a6f6e368d239434f3f7a2359d3d127b338a9d4d1652051d96fa1ca85da"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324205,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324205",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324205.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324205.npz",
+          "npz_sha256": "b3425dcd5cf7b53ea2c40cbc95d2a99a38e97712e4325b19aee9dcbce86a7ac2"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324205",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324205.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324205.npz",
+          "npz_sha256": "eab0d925e98f04839b22607f847678dfa51a262a7deb234a7268d6980a984bff"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324206,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324206",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324206.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324206.npz",
+          "npz_sha256": "c4217c7b4a9189f08710f695900ae64458464c6bc9dec313325a7a63f402267d"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324206",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324206.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324206.npz",
+          "npz_sha256": "052e99a092eb333bc11d9a52eff27cf7020298a7139de4b84d0c4e945674d068"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324207,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324207",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324207.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324207.npz",
+          "npz_sha256": "455a528a7745db21551fd2376dd3550d468e9f3f6a758a8c200d6a3f1dde3dc3"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324207",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324207.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324207.npz",
+          "npz_sha256": "171f267b9508f7e86a5e506ea9cb274572639dfd8afb5a628c59ae9c06ec9474"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324208,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324208",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324208.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324208.npz",
+          "npz_sha256": "3467567c94962e6629c45662306d28b1b40a81758ad1bb937912781e934bc419"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324208",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324208.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324208.npz",
+          "npz_sha256": "e2c07c76da1e216642da6ebe888d5ef152b8f425254991a9cd0df415f29c486a"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324209,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324209",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324209.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324209.npz",
+          "npz_sha256": "bf1af24f53d54650a1323a8f7167047cfc3a9a820a334ad1b8c0f37abd0c6f69"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324209",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324209.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324209.npz",
+          "npz_sha256": "c15558702bc571ef0c9a0c652496c040e35c54c8422279af82b79bf97915c44d"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324210,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324210",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324210.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324210.npz",
+          "npz_sha256": "8d2aba8c0d1ecf20d5687a4196706c5d4e2adfce1c0a6c54b5f097b28e83f23e"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324210",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324210.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324210.npz",
+          "npz_sha256": "ba6b11d7916a22394586c54d20244bc2039f459226711f4574824f216334342c"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324211,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324211",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324211.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324211.npz",
+          "npz_sha256": "fd8801071247d5984ee3ad86f1d6964567b54162382ae56101ee0900823cec82"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324211",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324211.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324211.npz",
+          "npz_sha256": "eeaa7daaa83975d9c202cb3abcdcbd7c5e61a2aa3d22272a19ddd949243e4d37"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324212,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324212",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324212.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324212.npz",
+          "npz_sha256": "d5bda0a7e8b7a2d822211d74639f3c920dcc682bca4e6ee1c982ea1f3ac97387"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324212",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324212.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324212.npz",
+          "npz_sha256": "533593a88dcd2afe63606f7afbe7f2078fadc8311e6e402b3c638c72a8a83f56"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324213,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324213",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324213.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324213.npz",
+          "npz_sha256": "f0fc0ec195768a70f4e99933286ccb871b130b41b9d136a5624b0796f1c6fcee"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324213",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324213.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324213.npz",
+          "npz_sha256": "cd3214f884866f9255f658a96657c64dc268f28488feb2fffc311efebbb600b6"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324214,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324214",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324214.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324214.npz",
+          "npz_sha256": "a5d670c320a74eee635353f791d7cff9213253ee6a49d38fc0175d03a4784d69"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324214",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324214.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324214.npz",
+          "npz_sha256": "2d3bbeeffe24b641e321b0dc102a71416e7801f604d40709d045a97bf8b2002f"
+        }
+      ]
+    },
+    {
+      "task": "happy-computer",
+      "seed": 324215,
+      "records": [
+        {
+          "condition": "full",
+          "part_id": "happy-computer_full_s324215",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_full_s324215.json",
+          "npz_relative_to_run": "parts/happy-computer_full_s324215.npz",
+          "npz_sha256": "a1c59ea49966b66b1880bf3b392aa458f36c60b16f7f04f8566c8f5ed7754002"
+        },
+        {
+          "condition": "attraction_only",
+          "part_id": "happy-computer_attraction_only_s324215",
+          "branches": 2,
+          "steps": 128,
+          "json_relative_to_run": "parts/happy-computer_attraction_only_s324215.json",
+          "npz_relative_to_run": "parts/happy-computer_attraction_only_s324215.npz",
+          "npz_sha256": "bee2fdedde851b8e3503457ec7fedab875b56de8bd8710f2fafd8b7e8757e872"
+        }
+      ]
+    }
+  ],
+  "fc0": [
+    {
+      "task": "brain-symphony",
+      "npz_relative_to_run": "parts/brain-symphony_FC0.npz",
+      "npz_sha256": "80937d0dcd51ae74c90b0ea80703541a5e9e0fea8c0147f48c6f0bc8e9655ea0"
+    },
+    {
+      "task": "happy-computer",
+      "npz_relative_to_run": "parts/happy-computer_FC0.npz",
+      "npz_sha256": "3b986fcae9eadaca851c6789872c5e7d203e6a59043580ac8b044374d58b8361"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "derivative_status": "sanitized_public_derivative",
+  "source_package_identifier": "SemanticLenia_AA4_AA12-AA15_20261123_185310.zip :: AA4 paired endpoints & v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA4-REPULSION-BURST-CONFIRM-20260913-001",
+  "source_archive_sha256": "aaedf8835828b59e48c31547467f84c97bcb4c7d15319cc590474831cae58a51",
+  "source_top_level_manifest_sha256": "7219a290e4ad90fe53fef3be2053ff2392eb143085653de6c8b6c3b6a401b0dd",
+  "source_manifest_sha256": "7219a290e4ad90fe53fef3be2053ff2392eb143085653de6c8b6c3b6a401b0dd",
+  "transformation_type": [
+    "sanitized local absolute paths",
+    "generated public-derivative manifest from real public files only"
+  ],
+  "path_placeholders": {
+    "<HATA_LOCAL_ROOT>/": "Sanitized user-level model cache prefix replaced in AA4 run_lock JSON",
+    "<LOCAL_WORKSPACE>/": "Sanitized Windows local workspace prefix replaced in AA4 run_lock JSON"
+  },
+  "public_derivative_generation_date": "2026-12-06",
+  "public_derivative_manifest_path": "PUBLIC_RELEASE_SHA256_MANIFEST.csv",
+  "public_derivative_manifest_entry_count": 5,
+  "public_derivative_manifest_sha256": "123b3da87eb47fd1140d75cfecf5887daa9a7bb357e9e8c7943f036f4494c1ac",
+  "sanitized_files": [
+    {
+      "relative_path": "SL8B-AV3AA4-REPULSION-BURST-CONFIRM-20260913-001_run_lock.json",
+      "transformation": "sanitized local absolute paths",
+      "paths_sanitized_count": 7,
+      "numeric_payload_identical": true,
+      "original_size_bytes": 11494,
+      "original_sha256": "af67abe23237ccb8dc77f6146c408d386a684b29843931cbf3fadc1ca0bd82dd",
+      "public_derivative_size_bytes": 11504,
+      "public_derivative_sha256": "ca8908d670be04b6d59c76d1f63a5d78b573bf3466934f979424d298185265c7"
+    }
+  ]
+}

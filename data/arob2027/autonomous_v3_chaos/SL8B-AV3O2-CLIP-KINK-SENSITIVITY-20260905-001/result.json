@@ -1,0 +1,443 @@
+{
+  "convention_robust_nonpositive": true,
+  "convention_sensitive": false,
+  "does_not_reclassify_o1": true,
+  "elapsed_seconds": 20.07710449997103,
+  "part_sha256": "82e0f1624e497b4ad06219c93009538d61d428ce64244f73123404800cd677b3",
+  "peak_allocated_bytes": 38458880,
+  "post_hoc_exploratory": true,
+  "records": [
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9056176,
+      "seed": 326000,
+      "tangent_lyapunov_per_step": 7.376321231524468e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9056176,
+      "seed": 326000,
+      "tangent_lyapunov_per_step": 0.0002019701224648709,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9056176,
+      "seed": 326000,
+      "tangent_lyapunov_per_step": 0.00019998767921161788,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9027489,
+      "seed": 326001,
+      "tangent_lyapunov_per_step": -0.00012760313485387793,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9027489,
+      "seed": 326001,
+      "tangent_lyapunov_per_step": 2.3769949415607654e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9027489,
+      "seed": 326001,
+      "tangent_lyapunov_per_step": 9.325224248719538e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 8978286,
+      "seed": 326002,
+      "tangent_lyapunov_per_step": 4.655538897031693e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 8978286,
+      "seed": 326002,
+      "tangent_lyapunov_per_step": 0.00011300805965691423,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 8978286,
+      "seed": 326002,
+      "tangent_lyapunov_per_step": 0.0001750222377129379,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9043649,
+      "seed": 326003,
+      "tangent_lyapunov_per_step": -3.777154162439134e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9043649,
+      "seed": 326003,
+      "tangent_lyapunov_per_step": 0.00011307750377793208,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9043649,
+      "seed": 326003,
+      "tangent_lyapunov_per_step": 0.00020310967923174204,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9056211,
+      "seed": 326004,
+      "tangent_lyapunov_per_step": 7.917732712129627e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9056211,
+      "seed": 326004,
+      "tangent_lyapunov_per_step": 0.00011554053491515629,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9056211,
+      "seed": 326004,
+      "tangent_lyapunov_per_step": 0.0001840185811431356,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9039789,
+      "seed": 326005,
+      "tangent_lyapunov_per_step": -2.2142917795835732e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9039789,
+      "seed": 326005,
+      "tangent_lyapunov_per_step": 0.00017091255644649905,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9039789,
+      "seed": 326005,
+      "tangent_lyapunov_per_step": 0.00011601389312821895,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 8949664,
+      "seed": 326006,
+      "tangent_lyapunov_per_step": -0.00023559971229710332,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 8949664,
+      "seed": 326006,
+      "tangent_lyapunov_per_step": 1.476923555416751e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 8949664,
+      "seed": 326006,
+      "tangent_lyapunov_per_step": -1.4399224858153982e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 8970150,
+      "seed": 326007,
+      "tangent_lyapunov_per_step": -0.0002020255802198565,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 8970150,
+      "seed": 326007,
+      "tangent_lyapunov_per_step": 6.638050121735133e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 8970150,
+      "seed": 326007,
+      "tangent_lyapunov_per_step": 0.0001406147995789055,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9101138,
+      "seed": 326008,
+      "tangent_lyapunov_per_step": -0.00020958847997413257,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9101138,
+      "seed": 326008,
+      "tangent_lyapunov_per_step": 2.439497367490177e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9101138,
+      "seed": 326008,
+      "tangent_lyapunov_per_step": 7.616605791366153e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9097037,
+      "seed": 326009,
+      "tangent_lyapunov_per_step": -0.00022639545463369755,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9097037,
+      "seed": 326009,
+      "tangent_lyapunov_per_step": 5.6807039110112874e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9097037,
+      "seed": 326009,
+      "tangent_lyapunov_per_step": 0.000174732830823109,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9047911,
+      "seed": 326010,
+      "tangent_lyapunov_per_step": -0.0002465500800363561,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9047911,
+      "seed": 326010,
+      "tangent_lyapunov_per_step": 8.97896431722297e-06,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9047911,
+      "seed": 326010,
+      "tangent_lyapunov_per_step": 5.972386039977429e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9113381,
+      "seed": 326011,
+      "tangent_lyapunov_per_step": -0.00022052437655759513,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9113381,
+      "seed": 326011,
+      "tangent_lyapunov_per_step": 0.00010621900618163159,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9113381,
+      "seed": 326011,
+      "tangent_lyapunov_per_step": 0.00021199058271740266,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9072556,
+      "seed": 326012,
+      "tangent_lyapunov_per_step": -0.0002471884868789,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9072556,
+      "seed": 326012,
+      "tangent_lyapunov_per_step": -6.127062470251307e-06,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9072556,
+      "seed": 326012,
+      "tangent_lyapunov_per_step": -2.3423458701911154e-06,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 8978246,
+      "seed": 326013,
+      "tangent_lyapunov_per_step": -0.00017996224426744623,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 8978246,
+      "seed": 326013,
+      "tangent_lyapunov_per_step": 0.00011326282491114467,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 8978246,
+      "seed": 326013,
+      "tangent_lyapunov_per_step": 0.00020177445155399555,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 9031607,
+      "seed": 326014,
+      "tangent_lyapunov_per_step": -0.000242118625085686,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 9031607,
+      "seed": 326014,
+      "tangent_lyapunov_per_step": 5.125663469067754e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 9031607,
+      "seed": 326014,
+      "tangent_lyapunov_per_step": 7.558773986748159e-05,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "zero",
+      "finite": true,
+      "kink_count": 8920922,
+      "seed": 326015,
+      "tangent_lyapunov_per_step": 0.00019582356697046697,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "inclusive_one",
+      "finite": true,
+      "kink_count": 8920922,
+      "seed": 326015,
+      "tangent_lyapunov_per_step": 0.0002444823486279728,
+      "zero_tangent_norm_count": 0
+    },
+    {
+      "convention": "directional",
+      "finite": true,
+      "kink_count": 8920922,
+      "seed": 326015,
+      "tangent_lyapunov_per_step": 0.00023262695151384752,
+      "zero_tangent_norm_count": 0
+    }
+  ],
+  "run_id": "SL8B-AV3O2-CLIP-KINK-SENSITIVITY-20260905-001",
+  "state_equality_max_abs_difference": 0.0,
+  "summaries": {
+    "directional": {
+      "maximum_lle": 0.00023262695151384752,
+      "median_lle": 0.00015767381520100725,
+      "median_lle_bootstrap_95ci": [
+        7.616605791366153e-05,
+        0.00019998767921161788
+      ],
+      "minimum_lle": -1.4399224858153982e-05,
+      "n": 16,
+      "positive_lle_n": 0
+    },
+    "inclusive_one": {
+      "maximum_lle": 0.0002444823486279728,
+      "median_lle": 8.629975369949146e-05,
+      "median_lle_bootstrap_95ci": [
+        2.439497367490177e-05,
+        0.00011427429728603526
+      ],
+      "minimum_lle": -6.127062470251307e-06,
+      "n": 16,
+      "positive_lle_n": 0
+    },
+    "zero": {
+      "maximum_lle": 0.00019582356697046697,
+      "median_lle": -0.00019099391224365137,
+      "median_lle_bootstrap_95ci": [
+        -0.00022639545463369755,
+        -2.147954675912542e-05
+      ],
+      "minimum_lle": -0.0002471884868789,
+      "n": 16,
+      "positive_lle_n": 0
+    }
+  },
+  "technical_complete": true,
+  "technical_gates": {
+    "all_finite": true,
+    "model_forward_zero": true,
+    "network_zero": true,
+    "paid_cost_zero": true,
+    "peak_memory_at_most_8_gib": true,
+    "state_trajectories_identical_across_conventions": true,
+    "trajectory_count_exact_48": true
+  },
+  "trajectory_count": 48
+}

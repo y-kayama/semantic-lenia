@@ -1,0 +1,13 @@
+{
+  "classification": "repulsion-associated field expansion and majority-trajectory upper-tail LLM sensitivity supported",
+  "completed_utc": "2026-09-13T05:31:34.034243+00:00",
+  "csv_sha256": "e16346d7e038860288f352b98d3cbbea60f29ee63ca262c9d5bfc4ae0b306281",
+  "field_coprimary_pass": true,
+  "gpu_preflight_sha256": "2ff20e498633f476d44a9f92e7cad6eacfcac20109275ae4eacc8c1e4c159a0b",
+  "q90_coprimary_pass": true,
+  "result_sha256": "651960426d0e7cf1f974263e7f273636c4ed8cc76a0009e5b71f024094da0b6c",
+  "run_id": "SL8B-AV3AA4-REPULSION-BURST-CONFIRM-20260913-001",
+  "run_lock_sha256": "af67abe23237ccb8dc77f6146c408d386a684b29843931cbf3fadc1ca0bd82dd",
+  "status": "COMPLETE",
+  "technical_pass": true
+}

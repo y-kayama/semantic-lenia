@@ -1,0 +1,680 @@
+{
+  "configured_model_name": "google/gemma-4-31b",
+  "served_endpoint_models": [
+    "google/gemma-4-31b",
+    "meta-llama-3.1-8b-instruct",
+    "qwen/qwen3.5-35b-a3b",
+    "text-embedding-nomic-embed-text-v1.5"
+  ],
+  "temperature": 0.0,
+  "stats": {
+    "n_items": 60,
+    "n_repeats": 3,
+    "pairwise_agreement": 0.97778,
+    "unanimous_rate": 0.96667,
+    "expected_chance_agreement": 0.33623,
+    "fleiss_kappa": 0.96652
+  },
+  "items": [
+    {
+      "source": "stratified_state_1",
+      "coord_label": "unsteered",
+      "seed": 42,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "unsteered",
+      "seed": 44,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "unsteered",
+      "seed": 48,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "unsteered",
+      "seed": 49,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "unsteered",
+      "seed": 50,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "unsteered",
+      "seed": 51,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "baseline_outer",
+      "seed": 44,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "baseline_outer",
+      "seed": 46,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "baseline_outer",
+      "seed": 49,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "baseline_outer",
+      "seed": 50,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "baseline_outer",
+      "seed": 51,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_vertex",
+      "seed": 45,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_vertex",
+      "seed": 46,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_vertex",
+      "seed": 47,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_vertex",
+      "seed": 48,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_vertex",
+      "seed": 51,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_mid",
+      "seed": 44,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_mid",
+      "seed": 48,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_mid",
+      "seed": 51,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_upper",
+      "seed": 46,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "state2a_upper",
+      "seed": 51,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_2b",
+      "seed": 44,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_3",
+      "seed": 44,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_3",
+      "seed": 46,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_3",
+      "seed": 47,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_3",
+      "seed": 48,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_3",
+      "seed": 50,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "ridge_3",
+      "seed": 51,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "hijack_4",
+      "seed": 49,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_1",
+      "coord_label": "collapse_5",
+      "seed": 48,
+      "ratings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_2a",
+      "coord_label": "state2a_vertex",
+      "seed": 44,
+      "ratings": [
+        "2a",
+        "2a",
+        "2a"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_2a",
+      "coord_label": "state2a_vertex",
+      "seed": 50,
+      "ratings": [
+        "2a",
+        "2a",
+        "2a"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_2a",
+      "coord_label": "state2a_mid",
+      "seed": 42,
+      "ratings": [
+        "2a",
+        "2a",
+        "2a"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_2a",
+      "coord_label": "state2a_upper",
+      "seed": 42,
+      "ratings": [
+        "2a",
+        "2a",
+        "2a"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_2a",
+      "coord_label": "hijack_4",
+      "seed": 50,
+      "ratings": [
+        "2a",
+        "2a",
+        "2a"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_2b",
+      "coord_label": "ridge_2b",
+      "seed": 42,
+      "ratings": [
+        "2b",
+        "4",
+        "4"
+      ],
+      "unanimous": false
+    },
+    {
+      "source": "stratified_state_2b",
+      "coord_label": "collapse_5",
+      "seed": 51,
+      "ratings": [
+        "2b",
+        "2b",
+        "2b"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "unsteered",
+      "seed": 43,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "unsteered",
+      "seed": 45,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "unsteered",
+      "seed": 46,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "unsteered",
+      "seed": 47,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "baseline_outer",
+      "seed": 43,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "baseline_outer",
+      "seed": 47,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "state2a_vertex",
+      "seed": 43,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "state2a_mid",
+      "seed": 43,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "state2a_mid",
+      "seed": 47,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "state2a_upper",
+      "seed": 49,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "ridge_2b",
+      "seed": 43,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "ridge_3",
+      "seed": 42,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "ridge_3",
+      "seed": 43,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "ridge_3",
+      "seed": 45,
+      "ratings": [
+        "3",
+        "3",
+        "3"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_3",
+      "coord_label": "ridge_3",
+      "seed": 49,
+      "ratings": [
+        "1",
+        "3",
+        "3"
+      ],
+      "unanimous": false
+    },
+    {
+      "source": "stratified_state_4",
+      "coord_label": "baseline_outer",
+      "seed": 45,
+      "ratings": [
+        "4",
+        "4",
+        "4"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_4",
+      "coord_label": "state2a_vertex",
+      "seed": 42,
+      "ratings": [
+        "4",
+        "4",
+        "4"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_4",
+      "coord_label": "state2a_vertex",
+      "seed": 49,
+      "ratings": [
+        "4",
+        "4",
+        "4"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_4",
+      "coord_label": "state2a_mid",
+      "seed": 50,
+      "ratings": [
+        "4",
+        "4",
+        "4"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_4",
+      "coord_label": "ridge_2b",
+      "seed": 49,
+      "ratings": [
+        "4",
+        "4",
+        "4"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_4",
+      "coord_label": "hijack_4",
+      "seed": 42,
+      "ratings": [
+        "4",
+        "4",
+        "4"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_5",
+      "coord_label": "state2a_mid",
+      "seed": 46,
+      "ratings": [
+        "5",
+        "5",
+        "5"
+      ],
+      "unanimous": true
+    },
+    {
+      "source": "stratified_state_5",
+      "coord_label": "state2a_mid",
+      "seed": 49,
+      "ratings": [
+        "5",
+        "5",
+        "5"
+      ],
+      "unanimous": true
+    }
+  ]
+}

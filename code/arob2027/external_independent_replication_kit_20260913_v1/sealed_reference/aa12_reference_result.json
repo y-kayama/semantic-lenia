@@ -1,0 +1,346 @@
+{
+  "claim_boundary": {
+    "not_yet_proved": [
+      "entropy theorem connection",
+      "positive entropy on the global attractor",
+      "full-shift invariant subsystem",
+      "SRB measure"
+    ],
+    "proved_if_pass": "uniform rotated field-face covering over all face points and the full feedback multiplier interval for both task maps"
+  },
+  "classification": "SUBDIVIDED_ROTATED_BOX_INTERVAL_CERTIFIED",
+  "completed_utc": "2026-09-13T07:44:42.120909+00:00",
+  "elapsed_seconds": 2.2259323596954346,
+  "environment": {
+    "numpy": "2.5.2",
+    "python": "3.12.14"
+  },
+  "inputs": {
+    "aa10_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA10-ROTATED-BOX-BOUNDARY-SCREEN-20260913-001/result.json",
+      "sha256": "f4fa5fd4d077197ba458696684039928f9527219b7f3cd5cfc659bf193970fbc"
+    },
+    "aa11_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA11-ROTATED-BOX-INTERVAL-CERTIFICATE-20260913-002/result.json",
+      "sha256": "703772cd9d4a3c547a3cf6cfbc77adb3ee3b2b3de728a0c287c74b190b3dd098"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/V3AA12_SUBDIVIDED_ROTATED_BOX_INTERVAL_CERTIFICATE_PREREG_20260913_JA.md",
+      "sha256": "39a7a89d79c930de32bb31823eea5f7425abe65a5d62ed9c0e818e43efd7c575"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/src/run_v3aa12_subdivided_rotated_box_interval_certificate.py",
+      "sha256": "56e2a1287ad8cf7038b9fb807fa5c16ef807f720b6134df10bb1eaa998267e08"
+    },
+    "v3t_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/runs/SL8B-AV3T-HOMOGENEOUS-HORSESHOE-20260906-001/result.json",
+      "sha256": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"
+    }
+  },
+  "method": {
+    "adaptive_binary_subdivision": true,
+    "feedback_multiplier_interval": [
+      0.990049833749168,
+      1.0100501670841682
+    ],
+    "maximum_depth": 14
+  },
+  "package_fingerprint_after": "344157f91d18ee164bddae7b7f06752d230fad479e0e210d75f8b5f90d903485",
+  "package_fingerprint_before": "344157f91d18ee164bddae7b7f06752d230fad479e0e210d75f8b5f90d903485",
+  "package_fingerprint_unchanged": true,
+  "prerequisites": {
+    "aa10_candidate_found": true,
+    "aa11_failed_only_face_interval_gates": true,
+    "inputs_unchanged": true
+  },
+  "run_id": "SL8B-AV3AA12-SUBDIVIDED-ROTATED-BOX-CERTIFICATE-20260913-001",
+  "safety": {
+    "gpu_forward": 0,
+    "model_download": 0,
+    "model_forward": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "status": "PASS",
+  "task_results": {
+    "brain-symphony": {
+      "branches": {
+        "I0": {
+          "faces": {
+            "0": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 16,
+                "failed_leaf": null,
+                "max_depth_reached": 4,
+                "minimum_certified_leaf_margin": 0.003150514060283799,
+                "pass": true,
+                "visited_cells": 31
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 32,
+                "failed_leaf": null,
+                "max_depth_reached": 5,
+                "minimum_certified_leaf_margin": 0.001027911293923836,
+                "pass": true,
+                "visited_cells": 63
+              }
+            },
+            "1": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.0017259447548200364,
+                "pass": true,
+                "visited_cells": 351
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.0016895853088749538,
+                "pass": true,
+                "visited_cells": 351
+              }
+            },
+            "2": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.0006040838051355486,
+                "pass": true,
+                "visited_cells": 351
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.000772580903422913,
+                "pass": true,
+                "visited_cells": 351
+              }
+            }
+          },
+          "minimum_certified_leaf_margin": 0.0006040838051355486,
+          "pass": true
+        },
+        "I1": {
+          "faces": {
+            "0": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 8,
+                "failed_leaf": null,
+                "max_depth_reached": 3,
+                "minimum_certified_leaf_margin": 0.0017512389204680928,
+                "pass": true,
+                "visited_cells": 15
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 199,
+                "failed_leaf": null,
+                "max_depth_reached": 9,
+                "minimum_certified_leaf_margin": 4.488664173449286e-06,
+                "pass": true,
+                "visited_cells": 397
+              }
+            },
+            "1": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 130,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 4.372871514089077e-05,
+                "pass": true,
+                "visited_cells": 259
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 141,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 1.2939674965805475e-05,
+                "pass": true,
+                "visited_cells": 281
+              }
+            },
+            "2": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 214,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 5.923480613899065e-06,
+                "pass": true,
+                "visited_cells": 427
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 171,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 5.74991949516164e-06,
+                "pass": true,
+                "visited_cells": 341
+              }
+            }
+          },
+          "minimum_certified_leaf_margin": 4.488664173449286e-06,
+          "pass": true
+        }
+      },
+      "minimum_certified_leaf_margin": 4.488664173449286e-06,
+      "pass": true,
+      "total_visited_cells": 3218
+    },
+    "happy-computer": {
+      "branches": {
+        "I0": {
+          "faces": {
+            "0": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 16,
+                "failed_leaf": null,
+                "max_depth_reached": 4,
+                "minimum_certified_leaf_margin": 0.0031585241165978384,
+                "pass": true,
+                "visited_cells": 31
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 32,
+                "failed_leaf": null,
+                "max_depth_reached": 5,
+                "minimum_certified_leaf_margin": 0.0010553811876413827,
+                "pass": true,
+                "visited_cells": 63
+              }
+            },
+            "1": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.0016623195739209427,
+                "pass": true,
+                "visited_cells": 351
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.0017099316181777395,
+                "pass": true,
+                "visited_cells": 351
+              }
+            },
+            "2": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.000823329833373106,
+                "pass": true,
+                "visited_cells": 351
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "max_depth_reached": 8,
+                "minimum_certified_leaf_margin": 0.0006761834147648253,
+                "pass": true,
+                "visited_cells": 351
+              }
+            }
+          },
+          "minimum_certified_leaf_margin": 0.0006761834147648253,
+          "pass": true
+        },
+        "I1": {
+          "faces": {
+            "0": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 8,
+                "failed_leaf": null,
+                "max_depth_reached": 3,
+                "minimum_certified_leaf_margin": 0.0016790146472909634,
+                "pass": true,
+                "visited_cells": 15
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 196,
+                "failed_leaf": null,
+                "max_depth_reached": 9,
+                "minimum_certified_leaf_margin": 1.9486485924966046e-05,
+                "pass": true,
+                "visited_cells": 391
+              }
+            },
+            "1": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 138,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 1.2794422485957677e-05,
+                "pass": true,
+                "visited_cells": 275
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 125,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 6.460033513811837e-05,
+                "pass": true,
+                "visited_cells": 249
+              }
+            },
+            "2": {
+              "lower": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 156,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 3.425829024124305e-05,
+                "pass": true,
+                "visited_cells": 311
+              },
+              "upper": {
+                "all_clip_inactive": true,
+                "certified_leaf_cells": 206,
+                "failed_leaf": null,
+                "max_depth_reached": 10,
+                "minimum_certified_leaf_margin": 5.138520505416563e-06,
+                "pass": true,
+                "visited_cells": 411
+              }
+            }
+          },
+          "minimum_certified_leaf_margin": 5.138520505416563e-06,
+          "pass": true
+        }
+      },
+      "minimum_certified_leaf_margin": 5.138520505416563e-06,
+      "pass": true,
+      "total_visited_cells": 3150
+    }
+  }
+}

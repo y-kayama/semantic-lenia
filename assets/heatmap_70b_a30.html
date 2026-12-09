@@ -2,192 +2,457 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <title>Interactive Phase Diagram: Semantic Lenia</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Interactive Phase Diagram: Semantic Lenia (Llama-3.1-70B NF4)</title>
         <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
         <style>
             body {
                 background-color: #0d1117;
                 color: #c9d1d9;
-                font-family: sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
                 text-align: center;
+                margin: 0;
+                padding: 16px;
             }
-            #heatmap {
-                width: 95%;
-                max-width: 1100px;
-                height: 600px;
-                margin: 0 auto;
+            h2 {
+                margin: 4px 0 6px;
+                font-size: 1.25em;
+                color: #f0f6fc;
             }
-            .legend-box {
-                margin-top: 15px;
+            .controls {
+                margin: 8px auto 10px;
                 display: flex;
                 justify-content: center;
-                gap: 15px;
+                align-items: center;
+                gap: 10px;
                 flex-wrap: wrap;
+                font-size: 0.9em;
+            }
+            select,
+            button {
+                background: #161b22;
+                color: #f0f6fc;
+                border: 1px solid #30363d;
+                border-radius: 6px;
+                padding: 6px 10px;
+                font-size: 0.95em;
+            }
+            button {
+                cursor: pointer;
+            }
+            button:hover {
+                background: #21262d;
+            }
+            .legend-box {
+                margin: 10px auto;
+                display: flex;
+                justify-content: center;
+                gap: 14px;
+                flex-wrap: wrap;
+                max-width: 1080px;
             }
             .legend-item {
                 display: flex;
                 align-items: center;
-                font-size: 0.85em;
+                font-size: 0.84em;
             }
             .color-swatch {
-                width: 14px;
-                height: 14px;
+                width: 13px;
+                height: 13px;
                 margin-right: 6px;
                 border: 1px solid #30363d;
                 border-radius: 3px;
             }
-
-            /* 追加: テキスト表示用の固定ボックス */
+            #heatmap {
+                width: 96%;
+                max-width: 1080px;
+                height: 540px;
+                margin: 0 auto;
+            }
             #text-box {
-                margin: 20px auto;
-                padding: 20px;
-                width: 80%;
-                max-width: 900px;
+                margin: 14px auto;
+                padding: 16px 20px;
+                width: 88%;
+                max-width: 960px;
                 background: #161b22;
                 border: 1px solid #30363d;
                 border-radius: 6px;
                 text-align: left;
-                font-size: 1.1em;
-                line-height: 1.5;
+                font-size: 1.0em;
+                line-height: 1.55;
                 min-height: 120px;
                 box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            }
+            .hint {
+                color: #8b949e;
+                font-size: 0.85em;
+                margin-top: 4px;
             }
         </style>
     </head>
     <body>
-        <h2>Emergent Phenotypes in Macroscopic Logit Space</h2>
-        <h3>Llama-3.1-70B: 4-bit quantization, &alpha; = 30.0</h3>
+        <h2>Emergent Phenotypes in Logit Space (Llama-3.1-70B, 4-bit NF4, α = 30)</h2>
+
+        <div class="controls">
+            <label for="dataset-select"><strong>Sweep Dataset:</strong></label>
+            <select id="dataset-select">
+                <option value="./heatmap_data_computer_llama70b_a30.json">
+                    Llama-3.1-70B (4-bit NF4) — Happy → Computer (α = 30)
+                </option>
+                <option value="./heatmap_data_symphony_llama70b_a30.json">
+                    Llama-3.1-70B (4-bit NF4) — Brain → Symphony (α = 30, verified 1-token targets)
+                </option>
+            </select>
+            <label for="mu-select"><strong>μ:</strong></label>
+            <select id="mu-select" aria-label="Growth center mu"></select>
+            <label for="sigma-select"><strong>σ:</strong></label>
+            <select id="sigma-select" aria-label="Growth width sigma"></select>
+            <button id="inspect-btn" type="button">Inspect Coordinate</button>
+        </div>
 
         <div class="legend-box">
             <div class="legend-item">
-                <div class="color-swatch" style="background: #808080"></div>
-                Baseline Drift
+                <div class="color-swatch" style="background: #b0bec5"></div>
+                State 1: Baseline Drift
             </div>
             <div class="legend-item">
-                <div class="color-swatch" style="background: #dc143c"></div>
-                Semantic Crystallization
+                <div class="color-swatch" style="background: #39ff14"></div>
+                State 2a: Deep Isomorphism
             </div>
             <div class="legend-item">
-                <div class="color-swatch" style="background: #90ee90"></div>
-                Homeostatic Soliton (Deep Isomorphism)
+                <div class="color-swatch" style="background: #78ad3b"></div>
+                State 2b: Superficial Isomorphism
             </div>
             <div class="legend-item">
-                <div class="color-swatch" style="background: #32cd32"></div>
-                Homeostatic Soliton (Surface Metaphor)
+                <div class="color-swatch" style="background: #3f819b"></div>
+                State 3: Creative Leap (Abduction)
             </div>
             <div class="legend-item">
-                <div class="color-swatch" style="background: #00ffff"></div>
-                Abductive Leap
+                <div class="color-swatch" style="background: #5555aa"></div>
+                State 4: Context Hijack
             </div>
             <div class="legend-item">
-                <div class="color-swatch" style="background: #4169e1"></div>
-                Attractor Hijack
+                <div class="color-swatch" style="background: #c2185b"></div>
+                State 5: Limit-Cycle Degeneracy
             </div>
             <div class="legend-item">
                 <div class="color-swatch" style="background: #ff0000"></div>
-                Syntactic Rupture
+                State 6: Syntactic Shock
             </div>
         </div>
 
         <div id="heatmap"></div>
+        <div class="hint">Hover over any cell to preview generated text; click a cell to pin/unpin it below.</div>
 
-        <!-- 追加: テキスト表示エリア -->
-        <div id="text-box">
-            <span style="color: #8b949e; font-style: italic"
-                >Hover over any coordinate in the phase diagram to reveal the
-                generated text...</span
-            >
+        <div id="text-box" aria-live="polite">
+            <span style="color: #8b949e; font-style: italic">
+                Hover over or click any coordinate in the phase diagram to inspect the generated continuation...
+            </span>
         </div>
 
         <script>
-            json_path = "./heatmap_data_70b_a30.json";
-            fetch(json_path)
-                .then((response) => response.json())
-                .then((data) => {
-                    const discreteColorscale = [
-                        [0 / 6, "#808080"],
-                        [1 / 6, "#808080"],
-                        [1 / 6, "#dc143c"],
-                        [2 / 6, "#dc143c"],
-                        [2 / 6, "#90ee90"],
-                        [3 / 6, "#90ee90"],
-                        [3 / 6, "#32cd32"],
-                        [4 / 6, "#32cd32"],
-                        [4 / 6, "#00ffff"],
-                        [5 / 6, "#00ffff"],
-                        [5 / 6, "#4169e1"],
-                        [6 / 6, "#4169e1"],
-                        [6 / 6, "#ff0000"],
-                        [1.0, "#ff0000"],
-                    ];
+            const discreteColorscale = [
+                [0 / 7, "#B0BEC5"],
+                [1 / 7, "#B0BEC5"],
+                [1 / 7, "#39FF14"],
+                [2 / 7, "#39FF14"],
+                [2 / 7, "#78AD3B"],
+                [3 / 7, "#78AD3B"],
+                [3 / 7, "#3F819B"],
+                [4 / 7, "#3F819B"],
+                [4 / 7, "#5555AA"],
+                [5 / 7, "#5555AA"],
+                [5 / 7, "#C2185B"],
+                [6 / 7, "#C2185B"],
+                [6 / 7, "#FF0000"],
+                [1.0, "#FF0000"],
+            ];
 
-                    const trace = {
-                        x: data.x,
-                        y: data.y,
-                        z: data.z,
-                        zmin: 0,
-                        zmax: 6,
-                        text: data.text,
-                        customdata: data.customdata, // JSにフルテキストを渡す
-                        type: "heatmap",
-                        colorscale: discreteColorscale,
-                        showscale: false,
-                        hoverinfo: "text", // ツールチップには簡潔な情報のみ表示
-                    };
+            let pinnedKey = null;
+            let handlersBound = false;
+            let currentData = null;
+            let activeRequestSeq = 0;
+            let activeAbortController = null;
+            const myPlot = document.getElementById("heatmap");
+            const textBox = document.getElementById("text-box");
+            const selectEl = document.getElementById("dataset-select");
+            const muSelect = document.getElementById("mu-select");
+            const sigmaSelect = document.getElementById("sigma-select");
+            const inspectBtn = document.getElementById("inspect-btn");
 
-                    const layout = {
-                        plot_bgcolor: "#0d1117",
-                        paper_bgcolor: "#0d1117",
-                        font: { color: "#c9d1d9" },
-                        xaxis: {
-                            title: "Peak Activation Distance (μ)",
-                            showgrid: false,
-                            zeroline: false,
-                        },
-                        yaxis: {
-                            title: "Intervention Spread (σ)",
-                            showgrid: false,
-                            zeroline: false,
-                            scaleanchor: "x",
-                            scaleratio: 2,
-                        },
-                        hoverlabel: {
-                            bgcolor: "#161b22",
-                            bordercolor: "#444",
-                            font: {
-                                color: "#ffffff",
-                                size: 12,
-                                family: "sans-serif",
-                            },
-                            align: "left",
-                        },
-                        margin: { t: 20, b: 60, l: 60, r: 40 },
-                    };
+            const IDLE_PROMPT = "Hover over or click any coordinate in the phase diagram to inspect the generated continuation...";
 
-                    Plotly.newPlot("heatmap", [trace], layout, {
-                        responsive: true,
-                    });
+            function decodeEscapedSegment(seg) {
+                return String(seg)
+                    .replace(/&lt;/g, "<")
+                    .replace(/&gt;/g, ">")
+                    .replace(/&quot;/g, '"')
+                    .replace(/&#x27;|&#39;/g, "'")
+                    .replace(/&amp;/g, "&");
+            }
 
-                    // 追加: ホバーイベントのリスナー
-                    const myPlot = document.getElementById("heatmap");
-                    const textBox = document.getElementById("text-box");
+            function setCoordControlsEnabled(enabled) {
+                muSelect.disabled = !enabled;
+                sigmaSelect.disabled = !enabled;
+                inspectBtn.disabled = !enabled;
+            }
 
-                    myPlot.on("plotly_hover", function (eventData) {
-                        const pt = eventData.points[0];
-                        if (pt.customdata) {
-                            // ホバーしたセルのテキストをボックスに流し込む
-                            textBox.innerHTML =
-                                `<strong style="color: #58a6ff;">Generated Text at (μ=${pt.x}, σ=${pt.y}):</strong><br><br>` +
-                                pt.customdata;
-                        }
-                    });
+            function clearCoordSelectors() {
+                muSelect.replaceChildren();
+                sigmaSelect.replaceChildren();
+            }
 
-                    // ホバーが外れたら元の説明文に戻す（好みに応じて削除可）
-                    myPlot.on("plotly_unhover", function (eventData) {
-                        textBox.innerHTML =
-                            '<span style="color:#8b949e; font-style: italic;">Hover over any coordinate in the phase diagram to reveal the generated text...</span>';
-                    });
+            function renderStatusPrompt(message) {
+                textBox.replaceChildren();
+                const span = document.createElement("span");
+                span.style.color = "#8b949e";
+                span.style.fontStyle = "italic";
+                span.textContent = message;
+                textBox.appendChild(span);
+            }
+
+            function renderIdlePrompt() {
+                renderStatusPrompt(IDLE_PROMPT);
+            }
+
+            function renderErrorPrompt(message) {
+                textBox.replaceChildren();
+                const span = document.createElement("span");
+                span.style.color = "#ff7b72";
+                span.textContent = message;
+                textBox.appendChild(span);
+            }
+
+            function makePinKey(muVal, sigmaVal) {
+                return `${Number(muVal).toFixed(3)}|${Number(sigmaVal).toFixed(3)}`;
+            }
+
+            function extractTooltipSummary(rawTooltip) {
+                return String(rawTooltip ?? "")
+                    .split(/<br\s*\/?>|\n/gi)
+                    .map((seg) => decodeEscapedSegment(seg.replace(/<[^>]*>/g, "")).trim())
+                    .filter((line) => line && !/^μ:\s*[-+0-9.]+,\s*σ:\s*[-+0-9.]+$/i.test(line));
+            }
+
+            function renderPointText(muVal, sigmaVal, rawCustomData, pinned, rawTooltip) {
+                const badge = pinned ? " [Pinned — click cell or Inspect again to unpin]" : "";
+                textBox.replaceChildren();
+                const strong = document.createElement("strong");
+                strong.style.color = "#58a6ff";
+                strong.textContent = `Generated Text at (μ=${Number(muVal).toFixed(3)}, σ=${Number(sigmaVal).toFixed(3)})${badge}:`;
+                textBox.appendChild(strong);
+                const summaryLines = extractTooltipSummary(rawTooltip);
+                if (summaryLines.length > 0) {
+                    const metaDiv = document.createElement("div");
+                    metaDiv.style.color = "#c9d1d9";
+                    metaDiv.style.fontSize = "0.94em";
+                    metaDiv.style.margin = "6px 0 10px 0";
+                    metaDiv.textContent = summaryLines.join(" — ");
+                    textBox.appendChild(metaDiv);
+                } else {
+                    textBox.appendChild(document.createElement("br"));
+                    textBox.appendChild(document.createElement("br"));
+                }
+                const parts = String(rawCustomData ?? "").split(/<br\s*\/?>|\n/gi);
+                parts.forEach((part, idx) => {
+                    if (idx > 0) textBox.appendChild(document.createElement("br"));
+                    textBox.appendChild(document.createTextNode(decodeEscapedSegment(part)));
                 });
+            }
+
+            function populateCoordSelectors(data) {
+                muSelect.replaceChildren();
+                sigmaSelect.replaceChildren();
+                (data.x || []).forEach((val, idx) => {
+                    const opt = document.createElement("option");
+                    opt.value = String(idx);
+                    opt.textContent = Number(val).toFixed(3);
+                    muSelect.appendChild(opt);
+                });
+                (data.y || []).forEach((val, idx) => {
+                    const opt = document.createElement("option");
+                    opt.value = String(idx);
+                    opt.textContent = Number(val).toFixed(3);
+                    sigmaSelect.appendChild(opt);
+                });
+            }
+
+            function inspectSelectedCoord(toggleIfSame = false) {
+                if (!currentData) return;
+                const xi = parseInt(muSelect.value, 10);
+                const yi = parseInt(sigmaSelect.value, 10);
+                if (Number.isNaN(xi) || Number.isNaN(yi)) return;
+                const row = currentData.customdata && currentData.customdata[yi];
+                if (!row || row[xi] === undefined) return;
+                const textRow = currentData.text && currentData.text[yi];
+                const tooltipText = textRow && textRow[xi] !== undefined ? textRow[xi] : "";
+                const muVal = currentData.x[xi];
+                const sigmaVal = currentData.y[yi];
+                const key = makePinKey(muVal, sigmaVal);
+                if (toggleIfSame && pinnedKey === key) {
+                    pinnedKey = null;
+                    inspectBtn.setAttribute("aria-pressed", "false");
+                    renderIdlePrompt();
+                    return;
+                }
+                pinnedKey = key;
+                inspectBtn.setAttribute("aria-pressed", "true");
+                renderPointText(muVal, sigmaVal, row[xi], true, tooltipText);
+            }
+
+            function syncCoordSelectorsToPoint(pt) {
+                if (!currentData || !pt) return;
+                let xi = -1;
+                let yi = -1;
+                if (Array.isArray(pt.pointIndex) && pt.pointIndex.length === 2) {
+                    yi = pt.pointIndex[0];
+                    xi = pt.pointIndex[1];
+                } else {
+                    const xTarget = Number(pt.x).toFixed(3);
+                    const yTarget = Number(pt.y).toFixed(3);
+                    xi = (currentData.x || []).findIndex((v) => Number(v).toFixed(3) === xTarget);
+                    yi = (currentData.y || []).findIndex((v) => Number(v).toFixed(3) === yTarget);
+                }
+                if (xi >= 0 && xi < muSelect.options.length) {
+                    muSelect.value = String(xi);
+                }
+                if (yi >= 0 && yi < sigmaSelect.options.length) {
+                    sigmaSelect.value = String(yi);
+                }
+            }
+
+            function bindPlotHandlers() {
+                if (handlersBound) return;
+                handlersBound = true;
+
+                myPlot.on("plotly_hover", function (eventData) {
+                    if (pinnedKey) return;
+                    const pt = eventData.points[0];
+                    if (pt && pt.customdata) {
+                        renderPointText(pt.x, pt.y, pt.customdata, false, pt.text || "");
+                    }
+                });
+
+                myPlot.on("plotly_click", function (eventData) {
+                    const pt = eventData.points[0];
+                    if (!pt || !pt.customdata) return;
+                    const key = makePinKey(pt.x, pt.y);
+                    if (pinnedKey === key) {
+                        pinnedKey = null;
+                        inspectBtn.setAttribute("aria-pressed", "false");
+                        renderPointText(pt.x, pt.y, pt.customdata, false, pt.text || "");
+                    } else {
+                        pinnedKey = key;
+                        syncCoordSelectorsToPoint(pt);
+                        inspectBtn.setAttribute("aria-pressed", "true");
+                        renderPointText(pt.x, pt.y, pt.customdata, true, pt.text || "");
+                    }
+                });
+
+                myPlot.on("plotly_unhover", function () {
+                    if (!pinnedKey) {
+                        renderIdlePrompt();
+                    }
+                });
+            }
+
+            function loadPhaseDiagram(jsonPath) {
+                const requestSeq = ++activeRequestSeq;
+                if (activeAbortController) {
+                    activeAbortController.abort();
+                }
+                activeAbortController = typeof AbortController !== "undefined" ? new AbortController() : null;
+                currentData = null;
+                pinnedKey = null;
+                inspectBtn.setAttribute("aria-pressed", "false");
+                setCoordControlsEnabled(false);
+                clearCoordSelectors();
+                if (typeof Plotly !== "undefined" && typeof Plotly.purge === "function") {
+                    Plotly.purge(myPlot);
+                    handlersBound = false;
+                }
+                renderStatusPrompt("Loading phase diagram dataset...");
+
+                const fetchOpts = activeAbortController ? { signal: activeAbortController.signal } : {};
+                fetch(jsonPath, fetchOpts)
+                    .then((response) => {
+                        if (!response.ok) {
+                            throw new Error(`HTTP ${response.status} loading ${jsonPath}`);
+                        }
+                        return response.json();
+                    })
+                    .then((data) => {
+                        if (requestSeq !== activeRequestSeq) return;
+
+                        const trace = {
+                            x: data.x,
+                            y: data.y,
+                            z: data.z,
+                            zmin: -0.5,
+                            zmax: 6.5,
+                            text: data.text,
+                            customdata: data.customdata,
+                            type: "heatmap",
+                            colorscale: discreteColorscale,
+                            showscale: false,
+                            hoverinfo: "text",
+                        };
+
+                        const layout = {
+                            plot_bgcolor: "#0d1117",
+                            paper_bgcolor: "#0d1117",
+                            font: { color: "#c9d1d9" },
+                            xaxis: {
+                                title: "Growth Center (μ)",
+                                showgrid: false,
+                                zeroline: false,
+                            },
+                            yaxis: {
+                                title: "Growth Width (σ)",
+                                showgrid: false,
+                                zeroline: false,
+                                scaleanchor: "x",
+                                scaleratio: 2,
+                            },
+                            hoverlabel: {
+                                bgcolor: "#161b22",
+                                bordercolor: "#444",
+                                font: {
+                                    color: "#ffffff",
+                                    size: 12,
+                                    family: "sans-serif",
+                                },
+                                align: "left",
+                            },
+                            margin: { t: 16, b: 56, l: 64, r: 30 },
+                        };
+
+                        return Plotly.react("heatmap", [trace], layout, { responsive: true }).then(() => {
+                            if (requestSeq !== activeRequestSeq) return;
+                            currentData = data;
+                            populateCoordSelectors(data);
+                            setCoordControlsEnabled(true);
+                            pinnedKey = null;
+                            renderIdlePrompt();
+                            bindPlotHandlers();
+                        });
+                    })
+                    .catch((err) => {
+                        if ((err && err.name === "AbortError") || requestSeq !== activeRequestSeq) return;
+                        currentData = null;
+                        pinnedKey = null;
+                        inspectBtn.setAttribute("aria-pressed", "false");
+                        clearCoordSelectors();
+                        setCoordControlsEnabled(false);
+                        renderErrorPrompt(`Failed to load phase diagram data (${err.message}).`);
+                    });
+            }
+
+            loadPhaseDiagram(selectEl.value);
+            selectEl.addEventListener("change", () => loadPhaseDiagram(selectEl.value));
+            muSelect.addEventListener("change", () => inspectSelectedCoord(false));
+            sigmaSelect.addEventListener("change", () => inspectSelectedCoord(false));
+            inspectBtn.addEventListener("click", () => inspectSelectedCoord(true));
         </script>
     </body>
 </html>

@@ -1,0 +1,448 @@
+{
+  "config": {
+    "alpha": 15.0,
+    "bootstrap_draws": 20000,
+    "bootstrap_seeds": {
+      "lambda97_5": 326001,
+      "occupancy95": 326004,
+      "q90_mean95": 326002,
+      "q95_mean95": 326003
+    },
+    "conditions": [
+      "full",
+      "attraction_only"
+    ],
+    "coprimary_alpha_each": 0.025,
+    "embedding_perturbation_rms": 0.0001,
+    "eta": 0.01,
+    "fc0_max_allowed_hidden_difference": 1e-07,
+    "fc0_max_allowed_logit_difference": 1e-07,
+    "fc0_max_allowed_probability_difference": 1e-07,
+    "field_burn_in": 512,
+    "field_perturbation_rms": 1e-07,
+    "free_vram_min_bytes": 25769803776,
+    "internal_steps": 128,
+    "late_start_zero_based": 64,
+    "local_files_only": true,
+    "long_lag_recurrence_rms_threshold": 1e-10,
+    "long_lag_theiler": 8,
+    "model_dtype": "bfloat16",
+    "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "network_allowed": false,
+    "paid_compute_allowed": false,
+    "peak_allocation_max_bytes": 30064771072,
+    "persistence_tvd_threshold": 0.01,
+    "primary_q90_quantile": 0.9,
+    "project": "Semantic Lenia 8B v3-AA repulsion burst confirmation",
+    "q90_positive_count_min": 23,
+    "run_id": "SL8B-AV3AA4-REPULSION-BURST-CONFIRM-20260913-001",
+    "secondary_q95_quantile": 0.95,
+    "seeds": [
+      324200,
+      324201,
+      324202,
+      324203,
+      324204,
+      324205,
+      324206,
+      324207,
+      324208,
+      324209,
+      324210,
+      324211,
+      324212,
+      324213,
+      324214,
+      324215
+    ],
+    "stage": "repulsion_burst_confirmation",
+    "tasks": [
+      "brain-symphony",
+      "happy-computer"
+    ],
+    "temperature": 0.8,
+    "top_k_saved": 32,
+    "trust_remote_code": false
+  },
+  "created_utc": "2026-09-13T05:11:56.310608+00:00",
+  "environment": {
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "inputs": {
+    "aa3_report": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/reports/SEMANTIC_LENIA_V3AA3_REPULSION_TRANSMISSION_DIAGNOSTIC_RESULT_20260913_JA.md",
+      "sha256": "9bdde1ea076175071c86c0a768693275024f3310b3ba12a007a9d3f719522318"
+    },
+    "aa3_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA3-REPULSION-TRANSMISSION-DIAGNOSTIC-20260913-002/result.json",
+      "sha256": "f8212091dddfe17054072cee12da38a89ec7b0cd1c2ae9078121e691940fcda3"
+    },
+    "config": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/config/repulsion_burst_confirmation_config.json",
+      "sha256": "09171e38b03258aae30ba651171aaa64dd9d346fc0280bcdf78864134ab8d7a8"
+    },
+    "locked_core": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/src/run_v3aa_fixed_context_latent_loop_confirmation.py",
+      "sha256": "66cd1b32cc979dcd7eaada8f7362bc415de3c365a71b6884a6d7d820e4d87074"
+    },
+    "model": {
+      "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "shard": "<HATA_LOCAL_ROOT>/.cache/huggingface/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/model-00004-of-00004.safetensors",
+      "shard_sha256": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d",
+      "tasks": {
+        "brain-symphony": {
+          "cosine_gram": [
+            [
+              1.0000000000000002,
+              0.17675160514155955,
+              0.19420747309266373
+            ],
+            [
+              0.17675160514155955,
+              1.0000000000000002,
+              0.11711505171835597
+            ],
+            [
+              0.19420747309266373,
+              0.11711505171835597,
+              1.0
+            ]
+          ],
+          "final_coupling": [
+            [
+              0.849299494865895,
+              0.07479549644706403,
+              0.07590500868704111
+            ],
+            [
+              0.0761383807026302,
+              0.8515818529263364,
+              0.0722797663710335
+            ],
+            [
+              0.07695496796974448,
+              0.07198711694616479,
+              0.8510579150840908
+            ]
+          ],
+          "prompt": "The architecture of the human brain operates like",
+          "prompt_ids": [
+            791,
+            18112,
+            315,
+            279,
+            3823,
+            8271,
+            27149,
+            1093
+          ],
+          "risk_ids": [
+            75433,
+            2468,
+            5837
+          ],
+          "risk_phrases": [
+            "Semantic Crystallization",
+            "Attractor Hijack",
+            "Syntactic Rupture"
+          ],
+          "role_matrix": [
+            [
+              0.45756548258693797,
+              0.26922045804577577,
+              0.2732140593672862
+            ],
+            [
+              0.27405406343058464,
+              0.46578064943045777,
+              0.26016528713895765
+            ],
+            [
+              0.276993304541745,
+              0.25911191874176076,
+              0.46389477671649415
+            ]
+          ],
+          "target_ids": [
+            63306,
+            54617,
+            1221,
+            11220,
+            432
+          ],
+          "targets": [
+            "Symphony",
+            "Orchestra",
+            "Conductor",
+            "Melody",
+            "Rhythm"
+          ]
+        },
+        "happy-computer": {
+          "cosine_gram": [
+            [
+              0.9999999999999997,
+              -0.019285655406112604,
+              0.09315559770151775
+            ],
+            [
+              -0.019285655406112604,
+              1.0000000000000002,
+              0.13527761437036184
+            ],
+            [
+              0.09315559770151775,
+              0.13527761437036184,
+              1.0
+            ]
+          ],
+          "final_coupling": [
+            [
+              0.8585699329135761,
+              0.06688099997004289,
+              0.07454906711638112
+            ],
+            [
+              0.06619655679725397,
+              0.8571741275466782,
+              0.0766293156560678
+            ],
+            [
+              0.07182405125485641,
+              0.07459161141787635,
+              0.8535843373272674
+            ]
+          ],
+          "prompt": "The secret to a happy life is a lot like",
+          "prompt_ids": [
+            791,
+            6367,
+            311,
+            264,
+            6380,
+            2324,
+            374,
+            264,
+            2763,
+            1093
+          ],
+          "risk_ids": [
+            75433,
+            2468,
+            5837
+          ],
+          "risk_phrases": [
+            "Semantic Crystallization",
+            "Attractor Hijack",
+            "Syntactic Rupture"
+          ],
+          "role_matrix": [
+            [
+              0.49093368917739877,
+              0.24073285561033597,
+              0.2683334552122653
+            ],
+            [
+              0.23826925668743892,
+              0.48590959844908954,
+              0.2758211448634714
+            ],
+            [
+              0.2585249767172946,
+              0.26848659005165887,
+              0.4729884332310466
+            ]
+          ],
+          "target_ids": [
+            17863,
+            14227,
+            14171,
+            41425,
+            2956
+          ],
+          "targets": [
+            "Computer",
+            "Device",
+            "Memory",
+            "Algorithm",
+            "Data"
+          ]
+        }
+      },
+      "tokenizer_json_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/protocol/AUTONOMOUS_V3AA4_REPULSION_BURST_CONFIRMATION_PREREG_20260913_JA.md",
+      "sha256": "305459492931becc6cf7b0cfe5ebf5210bb46b59545896e2bca735a55a394a78"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/src/run_v3aa4_repulsion_burst_confirmation.py",
+      "sha256": "3594322a15ca151ab38c2400ede1f1df1e145deb01509d54437a944a03334f0e"
+    }
+  },
+  "package_fingerprint_before": "71b88db4fd79785403fe09bf0ac8850e1ab0e3b8a2eee7030bf87e4adaee18f4",
+  "package_snapshot_before": [
+    {
+      "name": "accelerate",
+      "version": "1.14.0"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5"
+    },
+    {
+      "name": "anyio",
+      "version": "4.14.2"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22"
+    },
+    {
+      "name": "click",
+      "version": "8.4.2"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "filelock",
+      "version": "3.32.3"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.7.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.6.0"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "1.28.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.19"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.2.0"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.2"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3"
+    },
+    {
+      "name": "pip",
+      "version": "25.0.1"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3"
+    },
+    {
+      "name": "regex",
+      "version": "2026.7.19"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0"
+    },
+    {
+      "name": "setuptools",
+      "version": "78.1.0"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.2"
+    },
+    {
+      "name": "torch",
+      "version": "2.11.0+cu128"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.0"
+    },
+    {
+      "name": "transformers",
+      "version": "5.15.1"
+    },
+    {
+      "name": "typer",
+      "version": "0.27.1"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    }
+  ],
+  "run_id": "SL8B-AV3AA4-REPULSION-BURST-CONFIRM-20260913-001",
+  "safety": {
+    "local_gpu_authorized": true,
+    "model_download": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  }
+}

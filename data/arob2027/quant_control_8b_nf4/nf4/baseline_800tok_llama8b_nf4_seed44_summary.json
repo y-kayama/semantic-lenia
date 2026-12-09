@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "4bit_nf4",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 44,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.26542528550479244,
+  "r1_U_W1": 0.4851661000135713,
+  "natural_center_mu0_mean": 0.5161215498668025,
+  "natural_center_mu0_std": 0.009170106332784977,
+  "natural_center_mu0_early": 0.5059794212179258,
+  "natural_center_mu0_late": 0.5186869446979836,
+  "K_k_sensitivity_mean": 2.5646550582424082e-05,
+  "K_k_sensitivity_early": 0.00012476824195628054,
+  "K_k_sensitivity_late": 1.4028018612694827e-06,
+  "K_k_collapse_steps_lt_1e5": 681,
+  "K_k_sensitivity_min": 4.000390913574394e-08,
+  "K_max_terminal_mean": 0.01590979289000188,
+  "K_max_terminal_early": 0.0736937206525666,
+  "K_max_terminal_late": 0.0003242883766597515,
+  "S_attn_terminal_norm_mean": 0.37762429681306015,
+  "S_attn_terminal_norm_early": 0.3647499469079156,
+  "S_attn_terminal_norm_late": 0.36008250678132997,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.5059794212179258,
+      "U_std": 0.01203222275701041,
+      "K_k_mean": 0.00012476824195628054,
+      "V_q_median": 3.593084521727052,
+      "S_attn_terminal_norm_mean": 0.3647499469079156,
+      "r1_U": 0.4851661000135713
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.517570273976773,
+      "U_std": 0.006589461415399332,
+      "K_k_mean": 4.6731923728058615e-06,
+      "V_q_median": 1.9498432363420073e-05,
+      "S_attn_terminal_norm_mean": 0.39738085820752456,
+      "r1_U": -0.45731641846891813
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.5193518463848159,
+      "U_std": 0.006106902007806296,
+      "K_k_mean": 1.7657285352091108e-06,
+      "V_q_median": 1.2499423917707845e-06,
+      "S_attn_terminal_norm_mean": 0.3801261475305685,
+      "r1_U": -0.4758405737136154
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.5186869446979836,
+      "U_std": 0.006278969631470066,
+      "K_k_mean": 1.4028018612694827e-06,
+      "V_q_median": 4.258847962508213e-07,
+      "S_attn_terminal_norm_mean": 0.36008250678132997,
+      "r1_U": -0.4485897819345844
+    }
+  },
+  "generated_text": " a secret to a healthy life\nThe secret to a happy life is a lot like a secret to a healthy life. To name it, to recognize it, to believe it, to believe it is so. To believe that it is so, is to believe it is so. To believe that it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, is to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To believe it is so, to believe it is so, to believe it is so. To"
+}

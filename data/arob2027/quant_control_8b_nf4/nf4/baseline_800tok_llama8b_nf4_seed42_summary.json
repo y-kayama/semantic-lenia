@@ -1,0 +1,82 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "4bit_nf4",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 42,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 483,
+  "stopped_by_eos": true,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    284,
+    483
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.4156376243825794,
+  "r1_U_W1": 0.3631904468707124,
+  "natural_center_mu0_mean": 0.5009471119962841,
+  "natural_center_mu0_std": 0.013242786945811586,
+  "natural_center_mu0_early": 0.49770706082771843,
+  "natural_center_mu0_late": 0.5021503028075677,
+  "K_k_sensitivity_mean": 0.00018609667600924656,
+  "K_k_sensitivity_early": 0.0002576379095082057,
+  "K_k_sensitivity_late": 0.00018642596128239485,
+  "K_k_collapse_steps_lt_1e5": 159,
+  "K_k_sensitivity_min": 3.3066009358492705e-08,
+  "K_max_terminal_mean": 0.1549364441057386,
+  "K_max_terminal_early": 0.18520233269926392,
+  "K_max_terminal_late": 0.1421683646020847,
+  "S_attn_terminal_norm_mean": 0.306258631284834,
+  "S_attn_terminal_norm_early": 0.2764987317274561,
+  "S_attn_terminal_norm_late": 0.30852164411544386,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.49770706082771843,
+      "U_std": 0.01315920486268323,
+      "K_k_mean": 0.0002576379095082057,
+      "V_q_median": 1167.8636485273596,
+      "S_attn_terminal_norm_mean": 0.2764987317274561,
+      "r1_U": 0.3631904468707124
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.5049081618594937,
+      "U_std": 0.012091371849517134,
+      "K_k_mean": 0.00010456645051740345,
+      "V_q_median": 129.19509151537648,
+      "S_attn_terminal_norm_mean": 0.33910359176266613,
+      "r1_U": 0.29935826835309465
+    },
+    "W3_401_600": {
+      "count": 83,
+      "U_mean": 0.49487175307438586,
+      "U_std": 0.012809386791353173,
+      "K_k_mean": 0.00030237825851667916,
+      "V_q_median": 2793.0706910920594,
+      "S_attn_terminal_norm_mean": 0.2611109784432516,
+      "r1_U": 0.4549096332674963
+    },
+    "W4_601_800": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    }
+  },
+  "generated_text": " the secret to good sex\nThe secret to a happy life is a lot like the secret to good sex\nA few months ago, I wrote an article for the BBC about a study that found married people are less likely to be happy with their sex life than people who are single. The study didn’t mention married couples who are happy with their sex lives, but given the amount of time that I’ve spent as a sex researcher and educator who specialises in helping married couples have better sex, I know that many married people are in fact quite happy with their sex lives.\nIn fact, in a study I did with a colleague of mine, we found that married men are far more likely to be satisfied with their sex lives than married women, and that married people who have had children are happier with their sex lives than unmarried people who haven’t.\nThe study also found that married people who have children are happier with their sex life than unmarried people who don’t, and that married people who have children are happier with their sex life than unmarried people who don’t have children.\nThe study also found that there is no statistically significant difference in happiness between married couples who are happy with their sex life and those who aren’t, and that there is no statistically significant difference between married couples who are happy with their sex life and those who aren’t.\nThat is, there is no statistically significant difference between married couples who are happy with their sex life and those who aren’t.\nThe study also found that there is no statistically significant difference between married couples who are happy with their sex life and those who aren’t.\nSo there you have it. If you are married and happy with your sex life, you are more likely to be happier with your sex life than if you are single and unhappy with your sex life.\nIt’s important to note that this study is not the only research that has shown that married people are happier with their sex life than single people. In 2007, a study found that single people who are in relationships are happier with their sex life than people who are not in relationships, and the authors of the study concluded that “the evidence suggests that marriage is beneficial for sex.”\nThe study also found that there is no statistically significant\nsex dating in arvada colorado, sex dating in parry sound, sex dating in coventry, sex dating in eyemouth, sex dating in chico"
+}

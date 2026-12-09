@@ -1,0 +1,483 @@
+{
+  "config": {
+    "alpha": 15.0,
+    "ar_reference_seeds": [
+      324100
+    ],
+    "autoregressive_steps": 128,
+    "bootstrap_draws": 20000,
+    "bootstrap_seeds": {
+      "lambda_full_minus_attraction": 324901,
+      "lambda_full_minus_sham": 324902,
+      "late_probability_full_minus_attraction": 324903,
+      "late_probability_full_minus_sham": 324904
+    },
+    "convergence_embedding_motion_max": 1e-08,
+    "convergence_probability_motion_max": 1e-08,
+    "embedding_perturbation_rms": 0.0001,
+    "embedding_rms_threshold": 1e-06,
+    "eta": 0.01,
+    "fc0_max_allowed_hidden_difference": 1e-07,
+    "fc0_max_allowed_logit_difference": 1e-07,
+    "fc0_max_allowed_probability_difference": 1e-07,
+    "field_burn_in": 512,
+    "field_conditions": [
+      "full",
+      "attraction_only",
+      "norm_matched_sham"
+    ],
+    "field_perturbation_rms": 1e-07,
+    "free_vram_min_bytes": 25769803776,
+    "gate_b_hidden_role_path_min": 0.001,
+    "gate_b_probability_path_min": 0.01,
+    "gate_b_required_count": 12,
+    "gate_b_top1_switches_min": 3,
+    "gate_b_unique_top1_min": 4,
+    "hidden_role_l2_threshold": 1e-05,
+    "internal_steps": 128,
+    "local_files_only": true,
+    "long_lag_recurrence_rms_threshold": 1e-10,
+    "long_lag_theiler": 8,
+    "model_dtype": "bfloat16",
+    "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "network_allowed": false,
+    "paid_compute_allowed": false,
+    "peak_allocation_max_bytes": 30064771072,
+    "positive_lambda_threshold": 0.02,
+    "probability_tvd_threshold": 1e-06,
+    "project": "Semantic Lenia 8B v3-AA fixed-context latent loop",
+    "run_id": "SL8B-AV3AA2-FIXED-CONTEXT-LATENT-LOOP-CONFIRM-20260913-001",
+    "seeds": [
+      324100,
+      324101,
+      324102,
+      324103,
+      324104,
+      324105,
+      324106,
+      324107
+    ],
+    "stage": "confirmation",
+    "tasks": [
+      "brain-symphony",
+      "happy-computer"
+    ],
+    "temperature": 0.8,
+    "top_k_saved": 32,
+    "trust_remote_code": false
+  },
+  "created_utc": "2026-09-13T01:08:34.904830+00:00",
+  "environment": {
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "inputs": {
+    "collaborator_audit_snapshot": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/source_inputs/<INTERNAL_AUDIT_MEMO_20260912.md>",
+      "sha256": "c97dbc625c7955b7d12d8f86342866e9300a6b30fb9cdfe45a235642c7a42115"
+    },
+    "config": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/config/confirmation_config.json",
+      "sha256": "90e28c3da6e3b0ef6fdbfd01d78865e24bda19d07cbca045cab8c7a89f0846a8"
+    },
+    "draft_snapshot": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/source_inputs/<INTERNAL_VALIDATION_PLAN_DRAFT_20260912.md>",
+      "sha256": "fb284edb7ffab5eb5c80cfccfae0d14ebb3eb16b6af944f05f1f38cbd1f853f0"
+    },
+    "field_calibration": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/runs/SL8B-AV3F0-FIELD-READOUT-CALIBRATION-20260827-001/result.json",
+      "sha256": "d855a947136c73185b05c0ceac6bfaffbeb30f047b5826293de6053c7145801e"
+    },
+    "hidden_calibration": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/runs/SL8B-AV3G0-LLM-TO-FIELD-FEEDBACK-CALIBRATION-20260827-001/result.json",
+      "sha256": "88ceeb3b857b27272af8afae20cdb9cf8f37fa8a18ce3b759f7de530329a2063"
+    },
+    "model": {
+      "model_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "shard": "<HATA_LOCAL_ROOT>/.cache/huggingface/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/model-00004-of-00004.safetensors",
+      "shard_sha256": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d",
+      "tasks": {
+        "brain-symphony": {
+          "cosine_gram": [
+            [
+              1.0000000000000002,
+              0.17675160514155955,
+              0.19420747309266373
+            ],
+            [
+              0.17675160514155955,
+              1.0000000000000002,
+              0.11711505171835597
+            ],
+            [
+              0.19420747309266373,
+              0.11711505171835597,
+              1.0
+            ]
+          ],
+          "final_coupling": [
+            [
+              0.849299494865895,
+              0.07479549644706403,
+              0.07590500868704111
+            ],
+            [
+              0.0761383807026302,
+              0.8515818529263364,
+              0.0722797663710335
+            ],
+            [
+              0.07695496796974448,
+              0.07198711694616479,
+              0.8510579150840908
+            ]
+          ],
+          "prompt": "The architecture of the human brain operates like",
+          "prompt_ids": [
+            791,
+            18112,
+            315,
+            279,
+            3823,
+            8271,
+            27149,
+            1093
+          ],
+          "risk_ids": [
+            75433,
+            2468,
+            5837
+          ],
+          "risk_phrases": [
+            "Semantic Crystallization",
+            "Attractor Hijack",
+            "Syntactic Rupture"
+          ],
+          "role_matrix": [
+            [
+              0.45756548258693797,
+              0.26922045804577577,
+              0.2732140593672862
+            ],
+            [
+              0.27405406343058464,
+              0.46578064943045777,
+              0.26016528713895765
+            ],
+            [
+              0.276993304541745,
+              0.25911191874176076,
+              0.46389477671649415
+            ]
+          ],
+          "target_ids": [
+            63306,
+            54617,
+            1221,
+            11220,
+            432
+          ],
+          "targets": [
+            "Symphony",
+            "Orchestra",
+            "Conductor",
+            "Melody",
+            "Rhythm"
+          ]
+        },
+        "happy-computer": {
+          "cosine_gram": [
+            [
+              0.9999999999999997,
+              -0.019285655406112604,
+              0.09315559770151775
+            ],
+            [
+              -0.019285655406112604,
+              1.0000000000000002,
+              0.13527761437036184
+            ],
+            [
+              0.09315559770151775,
+              0.13527761437036184,
+              1.0
+            ]
+          ],
+          "final_coupling": [
+            [
+              0.8585699329135761,
+              0.06688099997004289,
+              0.07454906711638112
+            ],
+            [
+              0.06619655679725397,
+              0.8571741275466782,
+              0.0766293156560678
+            ],
+            [
+              0.07182405125485641,
+              0.07459161141787635,
+              0.8535843373272674
+            ]
+          ],
+          "prompt": "The secret to a happy life is a lot like",
+          "prompt_ids": [
+            791,
+            6367,
+            311,
+            264,
+            6380,
+            2324,
+            374,
+            264,
+            2763,
+            1093
+          ],
+          "risk_ids": [
+            75433,
+            2468,
+            5837
+          ],
+          "risk_phrases": [
+            "Semantic Crystallization",
+            "Attractor Hijack",
+            "Syntactic Rupture"
+          ],
+          "role_matrix": [
+            [
+              0.49093368917739877,
+              0.24073285561033597,
+              0.2683334552122653
+            ],
+            [
+              0.23826925668743892,
+              0.48590959844908954,
+              0.2758211448634714
+            ],
+            [
+              0.2585249767172946,
+              0.26848659005165887,
+              0.4729884332310466
+            ]
+          ],
+          "target_ids": [
+            17863,
+            14227,
+            14171,
+            41425,
+            2956
+          ],
+          "targets": [
+            "Computer",
+            "Device",
+            "Memory",
+            "Algorithm",
+            "Data"
+          ]
+        }
+      },
+      "tokenizer_json_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/protocol/AUTONOMOUS_V3AA2_FIXED_CONTEXT_LATENT_LOOP_CONFIRMATION_PREREG_20260913_JA.md",
+      "sha256": "59bceb678367b0aa582d93dfed16478939771f997430d301cee23220e0972aa2"
+    },
+    "readout_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/run_av3f_field_to_llm_readout.py",
+      "sha256": "cc55ed37360e858f2c8945f61ab8a24e14d7c28f3bf1eebeacbe8ea3dc018381"
+    },
+    "selected_parameter_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/av3_confirmatory_metrics.py",
+      "sha256": "f0df247f594edc612d155ddb41fb1ad6efc55482ce819d2b972bf35f808d3bbe"
+    },
+    "semantic_bridge_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/run_av3e_llm_semantic_bridge.py",
+      "sha256": "156521adc2f40737a9eca474d71c95e27101bc5a9131c54697fe89ab054adbb4"
+    },
+    "semantic_lenia_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/semantic_lenia_autonomous.py",
+      "sha256": "4aa8871f4e837454a323bc0e1a5b1df116ad6089ef0fa91d66dfe639ff2d01bc"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/src/run_v3aa_fixed_context_latent_loop_confirmation.py",
+      "sha256": "66cd1b32cc979dcd7eaada8f7362bc415de3c365a71b6884a6d7d820e4d87074"
+    }
+  },
+  "package_fingerprint_before": "71b88db4fd79785403fe09bf0ac8850e1ab0e3b8a2eee7030bf87e4adaee18f4",
+  "package_snapshot_before": [
+    {
+      "name": "accelerate",
+      "version": "1.14.0"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5"
+    },
+    {
+      "name": "anyio",
+      "version": "4.14.2"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22"
+    },
+    {
+      "name": "click",
+      "version": "8.4.2"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "filelock",
+      "version": "3.32.3"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.7.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.6.0"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "1.28.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.19"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.2.0"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.2"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3"
+    },
+    {
+      "name": "pip",
+      "version": "25.0.1"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3"
+    },
+    {
+      "name": "regex",
+      "version": "2026.7.19"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0"
+    },
+    {
+      "name": "setuptools",
+      "version": "78.1.0"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.2"
+    },
+    {
+      "name": "torch",
+      "version": "2.11.0+cu128"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.0"
+    },
+    {
+      "name": "transformers",
+      "version": "5.15.1"
+    },
+    {
+      "name": "typer",
+      "version": "0.27.1"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    }
+  ],
+  "run_id": "SL8B-AV3AA2-FIXED-CONTEXT-LATENT-LOOP-CONFIRM-20260913-001",
+  "safety": {
+    "local_gpu_authorized": true,
+    "model_download": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "selected_parameters": {
+    "beta": 0.27782248418263406,
+    "channels": 3,
+    "dt": 0.15238478440152015,
+    "mu": 0.17300517615672792,
+    "radius": 4,
+    "ring_center": 0.3331881482226106,
+    "ring_width": 0.147370416496886,
+    "sigma": 0.027859182573977948,
+    "size": 32
+  },
+  "status": "RUNNING"
+}

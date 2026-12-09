@@ -1,0 +1,80 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "4bit_nf4",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 43,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 61,
+  "stopped_by_eos": true,
+  "early_window_slice": [
+    1,
+    61
+  ],
+  "late_window_slice": [
+    1,
+    61
+  ],
+  "windows_overlap": true,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.05299654863600447,
+  "r1_U_W1": 0.05299654863600447,
+  "natural_center_mu0_mean": 0.49398899933544643,
+  "natural_center_mu0_std": 0.011173971331707586,
+  "natural_center_mu0_early": 0.49398899933544643,
+  "natural_center_mu0_late": 0.49398899933544643,
+  "K_k_sensitivity_mean": 0.00022608534922223297,
+  "K_k_sensitivity_early": 0.00022608534922223297,
+  "K_k_sensitivity_late": 0.00022608534922223297,
+  "K_k_collapse_steps_lt_1e5": 5,
+  "K_k_sensitivity_min": 2.51278875398192e-07,
+  "K_max_terminal_mean": 0.1825896359178081,
+  "K_max_terminal_early": 0.1825896359178081,
+  "K_max_terminal_late": 0.1825896359178081,
+  "S_attn_terminal_norm_mean": 0.29973459015294296,
+  "S_attn_terminal_norm_early": 0.29973459015294296,
+  "S_attn_terminal_norm_late": 0.29973459015294296,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 61,
+      "U_mean": 0.49398899933544643,
+      "U_std": 0.011173971331707586,
+      "K_k_mean": 0.00022608534922223297,
+      "V_q_median": 1417288.83183079,
+      "S_attn_terminal_norm_mean": 0.29973459015294296,
+      "r1_U": 0.05299654863600447
+    },
+    "W2_151_400": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    },
+    "W3_401_600": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    },
+    "W4_601_800": {
+      "count": 0,
+      "U_mean": null,
+      "U_std": null,
+      "K_k_mean": null,
+      "V_q_median": null,
+      "S_attn_terminal_norm_mean": null
+    }
+  },
+  "generated_text": " the secret to an orgasm: it’s all about the flow.\nThe only source of unhappiness is the imbalance of flow – you’ve got too much, too little, or too many blocks in your flow.\nIf you want to be powerful in your life, happiness is a great place to start."
+}

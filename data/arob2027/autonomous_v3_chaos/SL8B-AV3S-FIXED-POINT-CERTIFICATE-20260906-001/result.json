@@ -1,0 +1,81 @@
+{
+  "assumptions": [
+    "kernel weights are nonnegative and normalized to row sum one",
+    "semantic coupling is nonnegative and row-stochastic",
+    "uniform fields are preserved by the convolution-coupling operator",
+    "full condition uses the signed Gaussian growth without norm-matched replacement"
+  ],
+  "binary64_outward_rounding_results": {
+    "growth_at_delta_interval": [
+      -0.7591547142128025,
+      -0.7591547142128006
+    ],
+    "outward_enclosure_audit": {
+      "maximum_point_interval_width": 1.7763568394002505e-15,
+      "point_and_box_checks": 40000,
+      "samples": 10000,
+      "seed": 329600,
+      "violations": 0
+    },
+    "worst_preclip_interval": [
+      -7.155526171587213e-13,
+      -7.152334280391414e-13
+    ],
+    "worst_preclip_upper_strictly_negative": true
+  },
+  "created_utc": "2026-09-05T23:14:05.884235+00:00",
+  "elapsed_seconds": 3.513068675994873,
+  "environment": {
+    "mp_decimal_digits": 80,
+    "mpmath": "1.3.0",
+    "numpy": "2.5.2",
+    "python": "3.12.14"
+  },
+  "exact_real_map_results": {
+    "basin_root": "0.1156836274521927998520526310485634962537443683862838352307408025008298",
+    "both_nonzero_fixed_points_uniform_direction_unstable": true,
+    "box_maps_to_zero_in_one_step": true,
+    "box_volume_log10": "-2877.628728767308187728492907704482498811928605951445574983821262156951",
+    "certified_delta": "0.115683627452",
+    "delta_less_than_p_minus": true,
+    "growth_at_p_minus_abs": "3.162659382969156967304572215381005702312988414710552265023328907532443e-81",
+    "growth_at_p_plus_abs": "3.162659382969156967304572215381005702312988414710552265023328907532443e-81",
+    "high_precision_basin_margin": "0.00000000000071539771310382163323425181280509445637974585415676276829339331668491",
+    "lambda_uniform_p_minus": "7.440223863595963385132361161513981775122447950942895448852699340861018",
+    "lambda_uniform_p_plus": "-5.440223863595963385132361161513981775122447950942895448852699340861018",
+    "nonzero_uniform_fixed_points": true,
+    "p_minus": "0.1402034953750378240886489646357872058655810092846171770397242908525638",
+    "p_plus": "0.2058068569384180159113510353642127941344189907153828229602757091474362",
+    "state_dimension": 3072,
+    "zero_is_fixed": true,
+    "zero_signed_growth": "-0.999999991547683836614762505974768920619772021400023693984024391394971"
+  },
+  "gpu_forward": 0,
+  "inputs": {
+    "model_source_sha256": "8d96c09296ff843fe6565880de0ce1a16714e092d0db443fa0349e728e2e7eb6",
+    "parameter_source_sha256": "74685b719570f7b4503f57feece3d485e7ab36b1916de95e86296697eff68154",
+    "protocol_sha256": "60837c0b6cfc867832da409754947fd07b85db0b72636176de581ce1ec47ed19",
+    "source_sha256": "057e38ff5c49b343b140bbc45a8ad6c138e4b40fbc2ca9b7988af8426bc09251"
+  },
+  "interpretation": {
+    "confirmed": "the idealized selected-parameter map has a nontrivial explicit basin that reaches the zero fixed point in one step, plus two nonzero uniform fixed points unstable in the uniform direction",
+    "consequence": "there cannot be one chaotic attractor attracting every state in the full cube",
+    "not_proved": [
+      "a chaotic invariant set or chaotic attractor exists",
+      "horseshoe or symbolic dynamics",
+      "SRB measure",
+      "infinite-time positive Lyapunov exponent",
+      "the original public LLM loop has the same invariant sets"
+    ]
+  },
+  "model_forward": 0,
+  "network": 0,
+  "paid_cost_jpy": 0,
+  "parameters_as_decimal_literals": {
+    "dt": "0.15238478440152015",
+    "mu": "0.17300517615672792",
+    "sigma": "0.027859182573977948"
+  },
+  "run_id": "SL8B-AV3S-FIXED-POINT-CERTIFICATE-20260906-001",
+  "status": "PASS"
+}

@@ -1,0 +1,83 @@
+{
+  "model_id": "meta-llama/Meta-Llama-3.1-8B",
+  "dtype": "torch.float16",
+  "prompt": "The secret to a happy life is a lot like",
+  "concept_words": [
+    "Computer",
+    "Device",
+    "Memory",
+    "Algorithm",
+    "Data"
+  ],
+  "seed": 46,
+  "temperature": 0.8,
+  "max_new_tokens": 800,
+  "actual_steps": 800,
+  "stopped_by_eos": false,
+  "early_window_slice": [
+    1,
+    150
+  ],
+  "late_window_slice": [
+    601,
+    800
+  ],
+  "windows_overlap": false,
+  "prompt_token_length": 11,
+  "r1_U_all": 0.24593284487318914,
+  "r1_U_W1": 0.2452749837081527,
+  "natural_center_mu0_mean": 0.4989142323766282,
+  "natural_center_mu0_std": 0.011442361085443479,
+  "natural_center_mu0_early": 0.501300175828704,
+  "natural_center_mu0_late": 0.5001237980133737,
+  "K_k_sensitivity_mean": 0.00024287077053343026,
+  "K_k_sensitivity_early": 0.00029396735889116295,
+  "K_k_sensitivity_late": 0.00023900132999237468,
+  "K_k_collapse_steps_lt_1e5": 78,
+  "K_k_sensitivity_min": 8.499672320139149e-10,
+  "K_max_terminal_mean": 0.2315209140366749,
+  "K_max_terminal_early": 0.2248571850422498,
+  "K_max_terminal_late": 0.22839544069208842,
+  "S_attn_terminal_norm_mean": 0.2924645651008687,
+  "S_attn_terminal_norm_early": 0.2839629184991322,
+  "S_attn_terminal_norm_late": 0.29663788021842274,
+  "windows_W1_to_W4": {
+    "W1_1_150": {
+      "count": 150,
+      "U_mean": 0.501300175828704,
+      "U_std": 0.011356890484589785,
+      "K_k_mean": 0.00029396735889116295,
+      "V_q_median": 1042.7222911241297,
+      "S_attn_terminal_norm_mean": 0.2839629184991322,
+      "r1_U": 0.2452749837081527
+    },
+    "W2_151_400": {
+      "count": 250,
+      "U_mean": 0.4995336097681429,
+      "U_std": 0.012048753195125755,
+      "K_k_mean": 0.00024562274327190553,
+      "V_q_median": 7863.333599994018,
+      "S_attn_terminal_norm_mean": 0.2918175054280555,
+      "r1_U": 0.17116156900700444
+    },
+    "W3_401_600": {
+      "count": 200,
+      "U_mean": 0.4951409874114324,
+      "U_std": 0.01095953355707014,
+      "K_k_mean": 0.0002049778038830922,
+      "V_q_median": 3508.830253429052,
+      "S_attn_terminal_norm_mean": 0.2954763095256335,
+      "r1_U": 0.29816172060397117
+    },
+    "W4_601_800": {
+      "count": 200,
+      "U_mean": 0.5001237980133737,
+      "U_std": 0.010244502835123327,
+      "K_k_mean": 0.00023900132999237468,
+      "V_q_median": 291.25217496425347,
+      "S_attn_terminal_norm_mean": 0.29663788021842274,
+      "r1_U": 0.15922664453802657
+    }
+  },
+  "generated_text": " the secret to a happy vacation.\nYou want to pack as much fun, food, and memories as possible, without being weighed down by the wrong stuff.\nThe same thing is true for the way we live.\nBut packing a suitcase is a lot easier than packing our life.\nSo, what can you take with you on your next vacation?\nHere are some tips for packing your suitcase.\nPack light, but pack smart The most important thing you can pack is a light backpack, a backpack that can carry at least 10 pounds of luggage, and a good camera and binoculars.\nThis is the only way you’ll have a good time when you’re done packing.\nIf you’re packing up for a trip, you’ll need a good-sized bag and a good pair of sunglasses, because the sun can be very bright in the summer months.\nA good pair can help you see the sights of a city like Paris, for example.\nA backpack can also be useful for carrying other items to your vacation.\nIf you’re taking a trip in Mexico, you can also pack a camera.\nIf you can afford it, you don’t have to pack any of your own camera gear.\nPack a few pairs of comfortable shoes and a comfortable pair of clothes.\nA comfortable pair of sneakers and a sweatshirt can help keep you warm and dry during a trip to the beach or hiking in the desert.\nPack your own food You don’t need to bring your own food on a trip if you’re staying in a hotel or staying somewhere with a kitchen.\nBut if you don.\nIt’s a lot cheaper to buy your own groceries.\nYou’ll also need a simple bag for keeping track of all of your things and your own luggage.\nThe best way to pack food for your trip is to make sure you have plenty of it, but not too much.\nYou can buy a lot more food than you need if you pack it for a couple of days.\nIn fact, if you have to, you should pack a couple days’ worth of food for each day you’re on vacation.\nIf the food is packed in a plastic bag, you’ll want to pack it in the freezer.\nYou should also pack some extra water and some snacks for the road.\nIf all of your food is dry, you might need a few extra water bottles to store in your pack.\nPack the essentials You’ll have plenty to pack if you’re planning to travel by train or bus.\nBut you’ll also have to carry everything you’ll need to keep you in good health during your trip, like a water bottle, a first-aid kit, and a flashlight.\nIf it’s a trip by plane, you should pack a rain jacket and a rain poncho.\nA raincoat is good for the rain, but it’s also good for your health.\nYou’ll also need to wear layers of clothing for hot and humid weather.\nPack your luggage in the trunk If you need a suitcase to store all of your belongings, you may want to get a suitcase that’s big enough to hold everything you need.\nBut if your luggage isn’t big enough, you can use a backpack, a duffel bag, or a suitcase with a bag in it.\nA duffels bag can be a lot smaller than a suitcase.\nIf the bag you’re using isn’t big, it can be difficult to carry all of that stuff in it, so you’ll probably need a duffle bag.\nA good bag is lightweight and can hold a lot, but it may not be the best solution if you don’t want to carry it a lot.\nA backpack can be useful if you need a place to put your luggage.\nFor a trip in the winter, you might want to carry your luggage in a small duffel.\nIn a warm-weather trip, a larger bag may be better for you.\nPack the things you need to do on your trip If you don.\nWant to take a trip for your vacation, you’d better make"
+}

@@ -1,0 +1,130 @@
+{
+  "aa11_structural_checks": {
+    "brain-symphony": true,
+    "happy-computer": true
+  },
+  "aa12_task_checks": {
+    "brain-symphony": true,
+    "happy-computer": true
+  },
+  "claim_boundary": {
+    "not_proved": [
+      "conjugacy to the full shift",
+      "the symbolic subsystem is an attracting component",
+      "transitivity, Devaney chaos, mixing, ergodicity, or SRB for the entire attractor",
+      "a positive-volume strange attractor",
+      "infinite-time continuous-map chaos of the BF16 bit-state implementation",
+      "the original public natural-language generation loop has this theorem"
+    ],
+    "proved_if_pass": "for each preregistered fixed-context task, the exact-real coupled global attractor has topological entropy at least ln(2) and contains a compact forward-invariant subsystem with the one-sided full two-shift as a factor"
+  },
+  "classification": "COUPLED_GLOBAL_ATTRACTOR_POSITIVE_ENTROPY_CERTIFIED",
+  "completed_utc": "2026-09-13T07:47:35.581713+00:00",
+  "coupling_checks": {
+    "brain-symphony": {
+      "nonnegative": true,
+      "row_stochastic": true,
+      "row_sum_max_abs_error": 0.0
+    },
+    "happy-computer": {
+      "nonnegative": true,
+      "row_stochastic": true,
+      "row_sum_max_abs_error": 0.0
+    }
+  },
+  "elapsed_seconds": 0.061667442321777344,
+  "environment": {
+    "python": "3.12.14"
+  },
+  "inputs": {
+    "aa11_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA11-ROTATED-BOX-INTERVAL-CERTIFICATE-20260913-002/result.json",
+      "sha256": "703772cd9d4a3c547a3cf6cfbc77adb3ee3b2b3de728a0c287c74b190b3dd098"
+    },
+    "aa12_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA12-SUBDIVIDED-ROTATED-BOX-CERTIFICATE-20260913-001/result.json",
+      "sha256": "df4a3683a4c40181399c1ce13221aec34b0537561d117ba0a0b528ff9f8cff3f"
+    },
+    "aa2_run_lock": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA2-FIXED-CONTEXT-LATENT-LOOP-CONFIRM-20260913-001/run_lock.json",
+      "sha256": "857626f003c5c36269b68f74aad5b98dc643b44388dc38c58dc9f8610c2f4739"
+    },
+    "aa5_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA5-FIXED-CONTEXT-ATTRACTOR-THEOREM-AUDIT-20260913-001/result.json",
+      "sha256": "a3a5b8f1e0086f7d116cfc4dcbef1355db168b9b4152609706ab30e05d0d58c9"
+    },
+    "coupled_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/src/run_v3aa_fixed_context_latent_loop_confirmation.py",
+      "sha256": "66cd1b32cc979dcd7eaada8f7362bc415de3c365a71b6884a6d7d820e4d87074"
+    },
+    "field_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/semantic_lenia_autonomous.py",
+      "sha256": "4aa8871f4e837454a323bc0e1a5b1df116ad6089ef0fa91d66dfe639ff2d01bc"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/V3AA13_COUPLED_ATTRACTOR_POSITIVE_ENTROPY_THEOREM_PREREG_20260913_JA.md",
+      "sha256": "5f1e09e39a8cc11d38f1fb20995d811d9b953403760c68e45c7cd889d3b61739"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/src/run_v3aa13_coupled_attractor_positive_entropy_theorem.py",
+      "sha256": "c57ac4d5e82b3dd26267a902db30e6adad612ebca0b2fe71c0ea37c2dae3416c"
+    }
+  },
+  "package_fingerprint_after": "344157f91d18ee164bddae7b7f06752d230fad479e0e210d75f8b5f90d903485",
+  "package_fingerprint_before": "344157f91d18ee164bddae7b7f06752d230fad479e0e210d75f8b5f90d903485",
+  "package_fingerprint_unchanged": true,
+  "proof_outline": [
+    "Spatially constant fields in each channel form a closed forward-invariant three-dimensional field subspace; the expected-embedding update maps the compact fiber C into C.",
+    "AA12 certifies two disjoint field boxes B0 and B1 contained in a target box R. Uniform oriented face inequalities hold for every candidate embedding because the entire possible feedback multiplier interval is enclosed.",
+    "For any fixed fiber state e and either branch, Poincare--Miranda applied in rotated coordinates shows that the field component maps the branch box across every point of R.",
+    "For a finite word, recursively define the fiber states and apply Poincare--Miranda to the block-triangular 3N-dimensional residual H_n=F(p_n,e_n)-p_(n+1). Uniform face signs yield an orbit segment realizing the word.",
+    "Prepending arbitrarily long words places the central states in T^M(X). Compact subsequential limits lie in A*=intersection T^M(X) and preserve any prescribed finite future itinerary.",
+    "The positive separation of B0 and B1 yields 2^N pairwise separated N-step orbit segments in A*, hence h_top(T restricted to A*) is at least ln(2).",
+    "Compactness also realizes every infinite one-sided itinerary. The itinerary set K in A* is compact and forward invariant, and its coding map is a continuous surjection commuting with T and the one-sided full shift."
+  ],
+  "run_id": "SL8B-AV3AA13-COUPLED-ATTRACTOR-POSITIVE-ENTROPY-20260913-001",
+  "safety": {
+    "gpu_forward": 0,
+    "model_download": 0,
+    "model_forward": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "source_checks": {
+    "bounded_tanh_feedback": true,
+    "channel_coupling_is_spatially_constant_linear_map": true,
+    "channel_scalar_feedback_application": true,
+    "expected_embedding_convex_combination": true,
+    "field_clip": true,
+    "fixed_context_no_cache": true,
+    "normalized_spatial_convolution": true,
+    "softmax_probability": true
+  },
+  "status": "PASS",
+  "task_theorems": {
+    "brain-symphony": {
+      "certified_minimum_face_margin": 4.488664173449286e-06,
+      "compact_forward_invariant_symbolic_extension_subset": true,
+      "compact_global_attractor": true,
+      "one_sided_full_two_shift_is_continuous_factor": true,
+      "topological_entropy_lower_bound_nats_per_step": 0.6931471805599453
+    },
+    "happy-computer": {
+      "certified_minimum_face_margin": 5.138520505416563e-06,
+      "compact_forward_invariant_symbolic_extension_subset": true,
+      "compact_global_attractor": true,
+      "one_sided_full_two_shift_is_continuous_factor": true,
+      "topological_entropy_lower_bound_nats_per_step": 0.6931471805599453
+    }
+  },
+  "theorem_gates": {
+    "aa11_structural_gates_all_tasks": true,
+    "aa12_uniform_face_certificate_all_tasks": true,
+    "aa5_exact_real_global_attractor": true,
+    "all_task_couplings_nonnegative_row_stochastic": true,
+    "inputs_unchanged": true,
+    "source_structure_matches_reduction": true,
+    "task_sets_match": true
+  }
+}

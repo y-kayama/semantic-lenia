@@ -1,0 +1,575 @@
+{
+  "claim_boundary": {
+    "not_proved": [
+      "full-shift conjugacy",
+      "positive-volume attraction of the symbolic subsystem",
+      "transitivity, mixing, Devaney chaos, ergodicity, or SRB for the whole attractor",
+      "infinite-time continuous chaos of the BF16 bit-state map",
+      "automatic transfer to the original public natural-language generation loop",
+      "external third-party replication"
+    ],
+    "replicated_if_pass": "independent Decimal interval replication of the uniform two-branch covering certificate and its exact-real fixed-context global-attractor positive-entropy theorem gates"
+  },
+  "classification": "INDEPENDENT_DECIMAL_COUPLED_ATTRACTOR_POSITIVE_ENTROPY_REPLICATED",
+  "comparison_to_aa12_aa13": "Not performed inside this preregistered decision run; comparison is permitted only after result.json is finalized.",
+  "completed_utc": "2026-09-13T09:18:38.428088+00:00",
+  "coupling_checks": {
+    "brain-symphony": {
+      "nonnegative": true,
+      "row_stochastic": true,
+      "row_sum_max_abs_error": "1.4E-16"
+    },
+    "happy-computer": {
+      "nonnegative": true,
+      "row_stochastic": true,
+      "row_sum_max_abs_error": "1.6E-16"
+    }
+  },
+  "coupling_literal_match": {
+    "brain-symphony": true,
+    "happy-computer": true
+  },
+  "elapsed_seconds": 4.382173538208008,
+  "environment": {
+    "decimal_context_precision": 80,
+    "python": "3.12.14"
+  },
+  "independence_scan": {
+    "ast_imports_exclude_aa11_aa12_aa13_modules": true,
+    "input_set_excludes_aa11_aa12_aa13_results": true,
+    "numpy_not_imported": true
+  },
+  "inputs": {
+    "aa10_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA10-ROTATED-BOX-BOUNDARY-SCREEN-20260913-001/result.json",
+      "sha256": "f4fa5fd4d077197ba458696684039928f9527219b7f3cd5cfc659bf193970fbc"
+    },
+    "aa2_run_lock": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/runs/SL8B-AV3AA2-FIXED-CONTEXT-LATENT-LOOP-CONFIRM-20260913-001/run_lock.json",
+      "sha256": "857626f003c5c36269b68f74aad5b98dc643b44388dc38c58dc9f8610c2f4739"
+    },
+    "aa5_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/runs/SL8B-AV3AA5-FIXED-CONTEXT-ATTRACTOR-THEOREM-AUDIT-20260913-001/result.json",
+      "sha256": "a3a5b8f1e0086f7d116cfc4dcbef1355db168b9b4152609706ab30e05d0d58c9"
+    },
+    "config": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/v3aa14_decimal_cleanroom_config_r2.json",
+      "sha256": "902b9dd47dc908ef727b85054980006c9fc1a08c9f0b629387e272544ea6d727"
+    },
+    "coupled_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/src/run_v3aa_fixed_context_latent_loop_confirmation.py",
+      "sha256": "66cd1b32cc979dcd7eaada8f7362bc415de3c365a71b6884a6d7d820e4d87074"
+    },
+    "field_source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/implementation/autonomous_v3/semantic_lenia_autonomous.py",
+      "sha256": "4aa8871f4e837454a323bc0e1a5b1df116ad6089ef0fa91d66dfe639ff2d01bc"
+    },
+    "protocol": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/V3AA14_DECIMAL_CLEANROOM_INDEPENDENT_REPLICATION_PREREG_20260913_JA.md",
+      "sha256": "ccc2d4696cc0f88d847795c68184a76dd9558fe0bddc986b51ca0d22df4c4637"
+    },
+    "source": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/src/run_v3aa14_decimal_cleanroom_independent_replication.py",
+      "sha256": "c0b3a09d372690e4ae2ef246fcf1ec910091fad6db67eaddecbf54112cc003d1"
+    },
+    "technical_amendment": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/v3aa_fixed_context_latent_loop/chaos_attractor_bridge/protocol/V3AA14_TECHNICAL_AMENDMENT_20260913_JA.md",
+      "sha256": "cde943abed6a6c637871e44ce60ce292a2a6b46867b1d34294f1e414886e96d6"
+    },
+    "v3t_result": {
+      "path": "<LOCAL_WORKSPACE>/semantic_lenia_8b_research/runs/SL8B-AV3T-HOMOGENEOUS-HORSESHOE-20260906-001/result.json",
+      "sha256": "342381552964e1b6d274f09192b2fc7f69aeb0c80abcb0d629d6d17c0add3038"
+    }
+  },
+  "method": {
+    "aa12_aa13_results_read_during_decision": false,
+    "adaptive_binary_subdivision": true,
+    "decimal_precision_digits": 80,
+    "feedback_multiplier_interval": [
+      "0.99004983374916805357390597718003655777207908125383746688387874529314772716874529",
+      "1.0100501670841680575421654569028600338073622015242925151644040312543741907313240"
+    ],
+    "implementation": "clean-room Python standard-library Decimal interval arithmetic",
+    "maximum_depth": 14,
+    "outward_rounding": "next_minus/next_plus after every arithmetic or transcendental endpoint operation"
+  },
+  "package_fingerprint_after": "afd62f78a4091b959452ba9eb919dbafd97ab25a58714458ab2d989e4f29f209",
+  "package_fingerprint_before": "afd62f78a4091b959452ba9eb919dbafd97ab25a58714458ab2d989e4f29f209",
+  "package_fingerprint_unchanged": true,
+  "run_id": "SL8B-AV3AA14-DECIMAL-CLEANROOM-REPLICATION-20260913-002",
+  "safety": {
+    "gpu_forward": 0,
+    "model_download": 0,
+    "model_forward": 0,
+    "network": 0,
+    "package_change": 0,
+    "paid_cost_jpy": 0
+  },
+  "source_structure_checks": {
+    "coupled_field_update_clips_to_unit_cube_ast": true,
+    "expected_embedding_uses_probability_weighted_matrix_product_ast": true,
+    "feedback_multiplier_has_channel_broadcast_ast": true,
+    "feedback_uses_tanh_then_exp_ast": true,
+    "field_step_clips_to_unit_cube_ast": true,
+    "fixed_forward_explicit_no_cache_ast": true,
+    "fixed_forward_softmax_then_expected_embedding_ast": true,
+    "normalized_spatial_kernel_ast": true,
+    "spatially_constant_linear_channel_coupling_ast": true
+  },
+  "status": "PASS",
+  "task_results": {
+    "brain-symphony": {
+      "basis_determinant_interval": [
+        "1.0000000000000002428301039836345763352546774501648999999999999999999999999999998",
+        "1.0000000000000002428301039836345763352546774501649000000000000000000000000000002"
+      ],
+      "branch_axis0_target_coordinate_intervals": {
+        "I0": [
+          "-0.088876688922966442006464399496782540694363772242896000000000000000000000000000011",
+          "-0.060876688922966434060165452760409459305636227757103999999999999999999999999999989"
+        ],
+        "I1": [
+          "0.0080912947164775123860769640132445957292472003655119999999999999999999999999999900",
+          "0.056980183605366403624849847312107404270752799634488000000000000000000000000000012"
+        ]
+      },
+      "branch_separation_gap": "0.068967983639443946446242416773654055034883428122615999999999999999999999999999979",
+      "branches": {
+        "I0": {
+          "center_scalar": "0.14676992349429746",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 16,
+                "failed_leaf": null,
+                "maximum_depth_reached": 4,
+                "minimum_certified_leaf_margin": "0.003150514060285619601317514829204209177470353573570828130743344434719125033752387",
+                "pass": true,
+                "visited_cells": 31
+              },
+              "upper": {
+                "certified_leaf_cells": 32,
+                "failed_leaf": null,
+                "maximum_depth_reached": 5,
+                "minimum_certified_leaf_margin": "0.001027911293926022746794206312709591646469397221172208779327588322260492028838268",
+                "pass": true,
+                "visited_cells": 63
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000923270121984444408087407479562007179133761860214621841524770681966420406009593",
+                "pass": true,
+                "visited_cells": 255
+              },
+              "upper": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000894015520842646544789286659162984095957240849297445208941766823249153564715766",
+                "pass": true,
+                "visited_cells": 255
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 134,
+                "failed_leaf": null,
+                "maximum_depth_reached": 8,
+                "minimum_certified_leaf_margin": "0.000070635824939995617068736098750635832392456053066203539444447822317136858687683",
+                "pass": true,
+                "visited_cells": 267
+              },
+              "upper": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000021447006335535169639485635508791348818934447184765701452119066352366853417456",
+                "pass": true,
+                "visited_cells": 255
+              }
+            }
+          },
+          "halfwidth": [
+            "0.014000000000000002",
+            "0.003636363636363636",
+            "0.003636363636363636"
+          ],
+          "minimum_certified_leaf_margin": "0.000021447006335535169639485635508791348818934447184765701452119066352366853417456",
+          "orientation": [
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "-0.088876688922966442006464399496782540694363772242896000000000000000000000000000011",
+              "-0.060876688922966434060165452760409459305636227757103999999999999999999999999999989"
+            ],
+            [
+              "-0.0036363636363636402144855610554366912986162287777804000000000000000000000000000042",
+              "0.0036363636363636341622748502570810912986162287777804000000000000000000000000000042"
+            ],
+            [
+              "-0.0036363636363636351707933528011649976471006808799100000000000000000000000000000064",
+              "0.0036363636363636394938010033714189976471006808799100000000000000000000000000000064"
+            ]
+          ]
+        },
+        "I1": {
+          "center_scalar": "0.20878451776284174",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 8,
+                "failed_leaf": null,
+                "maximum_depth_reached": 3,
+                "minimum_certified_leaf_margin": "0.001751238920470171820118449034911832389211198532530921341604820447138474599125215",
+                "pass": true,
+                "visited_cells": 15
+              },
+              "upper": {
+                "certified_leaf_cells": 202,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000004488664175152310211739714703046671758572463652079086351217949653013972421977",
+                "pass": true,
+                "visited_cells": 403
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 113,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000043728715142141324404772336841136814790872355115587278069244736005543232553770",
+                "pass": true,
+                "visited_cells": 225
+              },
+              "upper": {
+                "certified_leaf_cells": 123,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000012939674967093801171312969637303211333307427671338271521878686958432305441032",
+                "pass": true,
+                "visited_cells": 245
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 176,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000005923480616075550166112253596669523766661262463769294055843132490704822060073",
+                "pass": true,
+                "visited_cells": 351
+              },
+              "upper": {
+                "certified_leaf_cells": 154,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000005749919496579767748209720340968876400933630935896088841241059190249570316311",
+                "pass": true,
+                "visited_cells": 307
+              }
+            }
+          },
+          "halfwidth": [
+            "0.024444444444444442",
+            "0.008863636363636363",
+            "0.008863636363636363"
+          ],
+          "minimum_certified_leaf_margin": "0.000004488664175152310211739714703046671758572463652079086351217949653013972421977",
+          "orientation": [
+            -1,
+            -1,
+            -1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "0.0080912947164775123860769640132445957292472003655119999999999999999999999999999900",
+              "0.056980183605366403624849847312107404270752799634488000000000000000000000000000012"
+            ],
+            [
+              "-0.0088636363636363641905255129748500670029386097890467000000000000000000000000000052",
+              "0.0088636363636363668203579997726936670029386097890467000000000000000000000000000052"
+            ],
+            [
+              "-0.0088636363636363669072466919321672199755406268455075000000000000000000000000000049",
+              "0.0088636363636363650287949156479932199755406268455075000000000000000000000000000049"
+            ]
+          ]
+        }
+      },
+      "minimum_certified_leaf_margin": "0.000004488664175152310211739714703046671758572463652079086351217949653013972421977",
+      "pass": true,
+      "structural_gates": {
+        "all_faces_decimal_interval_certified": true,
+        "basis_determinant_interval_excludes_abs_le_threshold": true,
+        "both_domains_contained_in_target": true,
+        "both_domains_inside_open_field_cube": true,
+        "branch_boxes_strictly_separated": true,
+        "target_inside_open_field_cube": true
+      },
+      "target_physical_intervals": [
+        [
+          "0.12642421494325616157241027453176618999999999999999999999999999999999999999999999",
+          "0.25357578505674383842758972546823381000000000000000000000000000000000000000000001"
+        ],
+        [
+          "0.12469088178513582482433677247202189999999999999999999999999999999999999999999999",
+          "0.25530911821486417517566322752797810000000000000000000000000000000000000000000001"
+        ],
+        [
+          "0.12387491467077530575318176550203639999999999999999999999999999999999999999999999",
+          "0.25612508532922469424681823449796360000000000000000000000000000000000000000000001"
+        ]
+      ],
+      "total_visited_cells": 2672
+    },
+    "happy-computer": {
+      "basis_determinant_interval": [
+        "1.0000000000000001147610458077161921258045534877916799999999999999999999999999998",
+        "1.0000000000000001147610458077161921258045534877916800000000000000000000000000002"
+      ],
+      "branch_axis0_target_coordinate_intervals": {
+        "I0": [
+          "-0.088876688922966441859502512793968715390552442524280000000000000000000000000000011",
+          "-0.060876688922966434207127339463223284609447557475719999999999999999999999999999989"
+        ],
+        "I1": [
+          "0.0080912947164775127442965628513533050109170273730899999999999999999999999999999900",
+          "0.056980183605366403266630248473998694989082972626910000000000000000000000000000012"
+        ]
+      },
+      "branch_separation_gap": "0.068967983639443946951423902314576589620364584848809999999999999999999999999999979",
+      "branches": {
+        "I0": {
+          "center_scalar": "0.14676992349429746",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 16,
+                "failed_leaf": null,
+                "maximum_depth_reached": 4,
+                "minimum_certified_leaf_margin": "0.003158524116599822327317068894999131042078650612730437180179701333561609909472021",
+                "pass": true,
+                "visited_cells": 31
+              },
+              "upper": {
+                "certified_leaf_cells": 32,
+                "failed_leaf": null,
+                "maximum_depth_reached": 5,
+                "minimum_certified_leaf_margin": "0.001055381187643621167275849635979070978321311632874011713176210721440447352111368",
+                "pass": true,
+                "visited_cells": 63
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000853848064972732664325763396866335635188905037269404545159818732571425864402807",
+                "pass": true,
+                "visited_cells": 255
+              },
+              "upper": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000893941994653103861241452806756713050345278272554501699825678172565778124077976",
+                "pass": true,
+                "visited_cells": 255
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 128,
+                "failed_leaf": null,
+                "maximum_depth_reached": 7,
+                "minimum_certified_leaf_margin": "0.000060480685947076063725344520479239086872681671604898899604688587608122081066540",
+                "pass": true,
+                "visited_cells": 255
+              },
+              "upper": {
+                "certified_leaf_cells": 133,
+                "failed_leaf": null,
+                "maximum_depth_reached": 8,
+                "minimum_certified_leaf_margin": "0.000059048789731952690056716241880975060484679808005384543392118177013443918443796",
+                "pass": true,
+                "visited_cells": 265
+              }
+            }
+          },
+          "halfwidth": [
+            "0.014000000000000002",
+            "0.003636363636363636",
+            "0.003636363636363636"
+          ],
+          "minimum_certified_leaf_margin": "0.000059048789731952690056716241880975060484679808005384543392118177013443918443796",
+          "orientation": [
+            1,
+            1,
+            1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "-0.088876688922966441859502512793968715390552442524280000000000000000000000000000011",
+              "-0.060876688922966434207127339463223284609447557475719999999999999999999999999999989"
+            ],
+            [
+              "-0.0036363636363636350740234400342675192516993913529164000000000000000000000000000042",
+              "0.0036363636363636376678280303764199192516993913529164000000000000000000000000000042"
+            ],
+            [
+              "-0.0036363636363636358966243020797531995008714491505144000000000000000000000000000064",
+              "0.0036363636363636376258273623078547995008714491505144000000000000000000000000000064"
+            ]
+          ]
+        },
+        "I1": {
+          "center_scalar": "0.20878451776284174",
+          "contained_in_target": true,
+          "domain_inside_open_cube": true,
+          "faces": {
+            "0": {
+              "lower": {
+                "certified_leaf_cells": 8,
+                "failed_leaf": null,
+                "maximum_depth_reached": 3,
+                "minimum_certified_leaf_margin": "0.001679014647293080764273970594438220959152584791426119017654699576382649238728220",
+                "pass": true,
+                "visited_cells": 15
+              },
+              "upper": {
+                "certified_leaf_cells": 201,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000019486485926607241628694223086284970166913425962626742125807306860561890540107",
+                "pass": true,
+                "visited_cells": 401
+              }
+            },
+            "1": {
+              "lower": {
+                "certified_leaf_cells": 122,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000088607230457587474413552585828543228081925665486859249158050328493920138110937",
+                "pass": true,
+                "visited_cells": 243
+              },
+              "upper": {
+                "certified_leaf_cells": 109,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000064600335139532968472355515022034636005684416905522667815559520764385639879815",
+                "pass": true,
+                "visited_cells": 217
+              }
+            },
+            "2": {
+              "lower": {
+                "certified_leaf_cells": 139,
+                "failed_leaf": null,
+                "maximum_depth_reached": 9,
+                "minimum_certified_leaf_margin": "0.000034258290243177309288278332725836233961235859333145049264666808700908008436285",
+                "pass": true,
+                "visited_cells": 277
+              },
+              "upper": {
+                "certified_leaf_cells": 171,
+                "failed_leaf": null,
+                "maximum_depth_reached": 10,
+                "minimum_certified_leaf_margin": "0.000084262601592195697494910105375964393470595462129504052346993306323807926181528",
+                "pass": true,
+                "visited_cells": 341
+              }
+            }
+          },
+          "halfwidth": [
+            "0.024444444444444442",
+            "0.008863636363636363",
+            "0.008863636363636363"
+          ],
+          "minimum_certified_leaf_margin": "0.000019486485926607241628694223086284970166913425962626742125807306860561890540107",
+          "orientation": [
+            -1,
+            -1,
+            -1
+          ],
+          "pass": true,
+          "target_coordinate_intervals": [
+            [
+              "0.0080912947164775127442965628513533050109170273730899999999999999999999999999999900",
+              "0.056980183605366403266630248473998694989082972626910000000000000000000000000000012"
+            ],
+            [
+              "-0.0088636363636363642999948717711235716463425960510027000000000000000000000000000050",
+              "0.0088636363636363631729238060006191716463425960510027000000000000000000000000000050"
+            ],
+            [
+              "-0.0088636363636363651193968941111294547637708101356662000000000000000000000000000046",
+              "0.0088636363636363643680161835974598547637708101356662000000000000000000000000000046"
+            ]
+          ]
+        }
+      },
+      "minimum_certified_leaf_margin": "0.000019486485926607241628694223086284970166913425962626742125807306860561890540107",
+      "pass": true,
+      "structural_gates": {
+        "all_faces_decimal_interval_certified": true,
+        "basis_determinant_interval_excludes_abs_le_threshold": true,
+        "both_domains_contained_in_target": true,
+        "both_domains_inside_open_field_cube": true,
+        "branch_boxes_strictly_separated": true,
+        "target_inside_open_field_cube": true
+      },
+      "target_physical_intervals": [
+        [
+          "0.12469651537784370119239466105864823999999999999999999999999999999999999999999999",
+          "0.25530348462215629880760533894135176000000000000000000000000000000000000000000001"
+        ],
+        [
+          "0.12371944052878753254161074275449839999999999999999999999999999999999999999999999",
+          "0.25628055947121246745838925724550160000000000000000000000000000000000000000000001"
+        ],
+        [
+          "0.12623732445218199270369096695048309999999999999999999999999999999999999999999999",
+          "0.25376267554781800729630903304951690000000000000000000000000000000000000000000001"
+        ]
+      ],
+      "total_visited_cells": 2618
+    }
+  },
+  "theorem_gates": {
+    "aa10_aa2_coupling_literals_match": true,
+    "aa10_candidate_classification": true,
+    "aa2_eta_matches_preregistered_feedback_bound": true,
+    "aa5_exact_real_global_attractor_gates": true,
+    "actual_source_structure_matches_reduction": true,
+    "all_decimal_interval_task_certificates_pass": true,
+    "all_inputs_unchanged": true,
+    "cleanroom_independence_scan_pass": true,
+    "couplings_nonnegative_row_stochastic": true,
+    "expected_task_sets_match": true
+  },
+  "theorem_result_if_pass": {
+    "exact_real_fixed_context_coupled_global_attractor": true,
+    "one_sided_full_two_shift_is_continuous_factor_of_compact_forward_invariant_subset": true,
+    "topological_entropy_lower_bound_nats_per_step": "0.69314718055994530941723212145817656807550013436025525412068000949339362196969472"
+  }
+}
