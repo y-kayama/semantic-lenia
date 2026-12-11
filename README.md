@@ -16,7 +16,7 @@ Official companion repository, datasets, positive-entropy certificates, independ
 
 $$\bm{c}_t \xrightarrow{\text{LLM}} \bm{z}_t^{\text{base}} \xrightarrow{+\alpha G(U_t)\bm{S}_{\bm{k}}} \tilde{\bm{z}}_t \xrightarrow{\text{Softmax}} \bm{p}_t \xrightarrow{\text{Sample}} w_{L_0+t} \xrightarrow{\text{Concat/Forward}} \bm{c}_{t+1}$$
 
-where $\bm{c}_t \in \mathbb{R}^D$ is the last-token post-LayerNorm (final RMSNorm) hidden state at the final Transformer layer, $\hat{\bm{c}}_t = \bm{c}_t / \|\bm{c}_t\|_2 \in \mathbb{S}^{D-1}$, $U_t = (\hat{\bm{c}}_t^\top \bm{k} + 1)/2 \in [0,1]$ is the normalized semantic similarity to the $L_2$-normalized target concept embedding $\bm{k}$, and $G(U_t) \in [-1, 1]$ governs inactive ($U_t < \mu - \Delta$), attractive ($G > 0$), and repulsive ($G < 0$) feedback across the vocabulary similarity vector $\bm{S}_{\bm{k}}$.
+where $\bm{c}_t \in \mathbb{R}^D$ is the last-token post-LayerNorm (final RMSNorm) hidden state at the final Transformer layer, $\hat{\bm{c}}_t = \bm{c}_t / \|\bm{c}_t\|_2 \in \mathbb{S}^{D-1}$, $U_t = (\hat{\bm{c}}_t^\top \bm{k} + 1)/2 \in [0,1]$ is the normalized semantic similarity to the $L_2$-normalized target concept embedding $\bm{k}$, and $G(U_t) \in [-1, 1]$ governs inactive ($U_t < \mu - \delta_G$, $\delta_G = \sigma\sqrt{2\ln 2}$), attractive ($G > 0$), and repulsive ($G < 0$) feedback across the vocabulary similarity vector $\bm{S}_{\bm{k}}$.
 
 ### Key Findings Covered in Ver. 3.0 (`v3.0`)
 

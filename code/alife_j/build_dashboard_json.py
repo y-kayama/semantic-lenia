@@ -218,14 +218,14 @@ def plot_trajectory_diagnostics(u_values, ppl_values, output_img="fig_trajectory
         color="cyan",
         linestyle=":",
         linewidth=1,
-        label=rf"Lower cutoff ($U_- = \mu - \Delta$)",
+        label=rf"Lower cutoff ($U_- = \mu - \delta_G$)",
     )
     ax1.axhline(
         y=MU + delta,
         color="#ff9800",
         linestyle=":",
         linewidth=1,
-        label=rf"Repulsion ceiling ($U_+ = \mu + \Delta$)",
+        label=rf"Repulsion ceiling ($U_+ = \mu + \delta_G$)",
     )
     ax1.set_title(
         "Semantic Lenia Trajectory Diagnostics",

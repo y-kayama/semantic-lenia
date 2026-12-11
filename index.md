@@ -66,7 +66,7 @@ $$
 
 ### 3. Homeostatic Growth Function and Logit Update Equation
 
-Inspired by continuous cellular automata (Lenia), the feedback gain $$G(U_t) \in [-1, 1]$$ is governed by an asymmetric unimodal **Growth Function** centered at $$\mu \in (0, 1)$$ with width $$\sigma > 0$$ and zero-crossing radius $$\Delta = \sigma\sqrt{2\ln 2} \approx 1.1774\,\sigma$$:
+Inspired by continuous cellular automata (Lenia), the feedback gain $$G(U_t) \in [-1, 1]$$ is governed by an asymmetric unimodal **Growth Function** centered at $$\mu \in (0, 1)$$ with width $$\sigma > 0$$ and zero-crossing half-width $$\delta_G = \sigma\sqrt{2\ln 2} \approx 1.1774\,\sigma$$ (denoted $$\Delta$$ in the ALife-J v2.12 preprint; renamed $$\delta_G$$ here and in AROB 2027 to avoid colliding with the probability simplex $$\Delta^{\lvert\mathcal{V}\rvert - 1}$$):
 
 $$
 G(U_t) =
@@ -75,7 +75,7 @@ G(U_t) =
 2\exp\!\left(-\dfrac{(U_t - \mu)^2}{2\sigma^2}\right) - 1, & U_t \ge U_-,
 \end{cases}
 \qquad
-U_- = \mu - \Delta, \quad U_+ = \mu + \Delta.
+U_- = \mu - \delta_G, \quad U_+ = \mu + \delta_G.
 $$
 
 This piecewise rule partitions $$[0, 1]$$ into three operational intervals:
