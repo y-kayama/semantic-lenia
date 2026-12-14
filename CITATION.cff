@@ -15,6 +15,7 @@ authors:
     email: "kayama@baika.ac.jp"
   - family-names: "Hata"
     given-names: "Kojiro"
+    orcid: "https://orcid.org/0009-0001-7097-229X"
     affiliation: "Otemae University"
 references:
   - type: article
@@ -36,7 +37,10 @@ references:
         affiliation: "BAIKA Women's University"
       - family-names: "Hata"
         given-names: "Kojiro"
+        orcid: "https://orcid.org/0009-0001-7097-229X"
         affiliation: "Otemae University"
     year: 2027
     collection-title: "Proceedings of the 32nd International Symposium on Artificial Life and Robotics (AROB 2027)"
-    url: "https://github.com/y-kayama/semantic-lenia/tree/v3.0"
+    doi: "10.48550/arXiv.2612.17946"
+    url: "https://arxiv.org/abs/2612.17946"
+    notes: "arXiv preprint arXiv:2612.17946; pinned companion archive at https://github.com/y-kayama/semantic-lenia/tree/v3.0"

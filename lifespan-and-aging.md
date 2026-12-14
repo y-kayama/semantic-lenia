@@ -6,7 +6,7 @@ katex: true
 
 # Long-Horizon Dynamics: Autoregressive Senescence, Repulsive Regulation, and Certified Positive-Entropy Subsystems
 
-*(Integrating all empirical and theoretical results from the **AROB 2027** companion manuscript.)*
+*(Integrating all empirical and theoretical results from the **AROB 2027** companion manuscript: [arXiv:2612.17946](https://arxiv.org/abs/2612.17946), DOI: [`10.48550/arXiv.2612.17946`](https://doi.org/10.48550/arXiv.2612.17946).)*
 
 Standard Semantic Lenia sweeps evaluate 80–150 token horizons. Extending generation to $$T_{\max} = 800$$ tokens reveals declining normalized terminal attention entropy and intermittent drops in directional Fisher sensitivity under growing key–value (KV) cache context (descriptively termed **autoregressive senescence**), shows how local repulsion ($$G(U_t) < 0$$) delays repetitive collapse, and demonstrates how decoupling KV-cache expansion enables rigorous computer-assisted positive-entropy proofs.
 

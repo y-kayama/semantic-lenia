@@ -363,7 +363,7 @@ Across historical sweep scripts, column names such as `ppl_mean`, `ppl_max`, `pp
 
 ## 5. Licensing and BibTeX Citation
 
-- **Author &amp; ORCID:** Yoshihiko Kayama (`BAIKA Women's University`, ORCID: [`0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421), `kayama@baika.ac.jp`)
+- **Authors &amp; ORCID:** Yoshihiko Kayama (`BAIKA Women's University`, ORCID: [`0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421), `kayama@baika.ac.jp`) and Kojiro Hata (`Otemae University`, ORCID: [`0009-0001-7097-229X`](https://orcid.org/0009-0001-7097-229X); AROB 2027 co-author)
 - **Citation Metadata:** [`CITATION.cff`](./CITATION.cff)
 - **Software &amp; Scripts:** [Apache License 2.0](./LICENSE)
 - **Trajectory Datasets &amp; Certificates:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE_DATA.md)
@@ -378,11 +378,14 @@ Across historical sweep scripts, column names such as `ppl_mean`, `ppl_max`, `pp
 }
 
 @inproceedings{kayama2027temporal,
-  author    = {Kayama, Yoshihiko and Hata, Kojiro},
-  title     = {Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems},
-  booktitle = {Proceedings of the 32nd International Symposium on Artificial Life and Robotics (AROB 2027)},
-  year      = {2027},
-  url       = {https://github.com/y-kayama/semantic-lenia/tree/v3.0},
-  note      = {Pinned reproducibility release tag v3.0}
+  author        = {Kayama, Yoshihiko and Hata, Kojiro},
+  title         = {Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems},
+  booktitle     = {Proceedings of the 32nd International Symposium on Artificial Life and Robotics (AROB 2027)},
+  year          = {2027},
+  eprint        = {2612.17946},
+  archivePrefix = {arXiv},
+  doi           = {10.48550/arXiv.2612.17946},
+  url           = {https://arxiv.org/abs/2612.17946},
+  note          = {arXiv preprint arXiv:2612.17946; pinned reproducibility release tag v3.0 at https://github.com/y-kayama/semantic-lenia/tree/v3.0}
 }
 ```

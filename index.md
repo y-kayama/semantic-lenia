@@ -129,9 +129,9 @@ To maintain strict epistemic clarity between empirical observables and conceptua
 1. **ALife-J Manuscript (Updated Preprint):**  
    Yoshihiko Kayama ([ORCID: `0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) (2026). *"Semantic Lenia: Emergent Homeostatic Dynamics in Large Language Model Semantic Space."*  
    [arXiv:2608.11657](https://arxiv.org/abs/2608.11657) (updated version; submitted to *Artificial Life*).
-2. **AROB 2027 Manuscript:**  
-   Yoshihiko Kayama ([ORCID: `0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) and Kojiro Hata (2026). *"Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems."*  
-   Submitted to *AROB 2027*; pinned companion archive at tag [`v3.0`](https://github.com/y-kayama/semantic-lenia/tree/v3.0).
+2. **AROB 2027 Manuscript (Preprint):**  
+   Yoshihiko Kayama ([ORCID: `0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) and Kojiro Hata ([ORCID: `0009-0001-7097-229X`](https://orcid.org/0009-0001-7097-229X)) (2026). *"Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems."*  
+   [arXiv:2612.17946](https://arxiv.org/abs/2612.17946) (DOI: [`10.48550/arXiv.2612.17946`](https://doi.org/10.48550/arXiv.2612.17946); submitted to *AROB 2027*); pinned companion archive at tag [`v3.0`](https://github.com/y-kayama/semantic-lenia/tree/v3.0).
 
 ---
 

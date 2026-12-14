@@ -3,7 +3,7 @@
 Official companion repository, datasets, positive-entropy certificates, independent replication kit, and interactive visualizations (**pinned release tag: [`v3.0`](https://github.com/y-kayama/semantic-lenia/tree/v3.0)**) for:
 
 1. **ALife-J (Updated Preprint):** Yoshihiko Kayama ([ORCID: `0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) (2026), *"Semantic Lenia: Emergent Homeostatic Dynamics in Large Language Model Semantic Space"*, [arXiv:2608.11657](https://arxiv.org/abs/2608.11657) (submitted to *Artificial Life*).
-2. **AROB 2027:** Yoshihiko Kayama and Kojiro Hata (2026), *"Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems"* (submitted to *AROB 2027*).
+2. **AROB 2027 (Preprint):** Yoshihiko Kayama ([ORCID: `0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) and Kojiro Hata ([ORCID: `0009-0001-7097-229X`](https://orcid.org/0009-0001-7097-229X)) (2026), *"Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems"*, [arXiv:2612.17946](https://arxiv.org/abs/2612.17946) (DOI: [`10.48550/arXiv.2612.17946`](https://doi.org/10.48550/arXiv.2612.17946); submitted to *AROB 2027*).
 
 👉 **Interactive Companion Portal:** **[https://y-kayama.github.io/semantic-lenia/](https://y-kayama.github.io/semantic-lenia/)**  
 👉 **Pinned Release Archive:** **[https://github.com/y-kayama/semantic-lenia/tree/v3.0](https://github.com/y-kayama/semantic-lenia/tree/v3.0)** (Tag `v3.0`)
@@ -71,6 +71,6 @@ For the full script-by-script Usage Guide, local HTML viewer instructions (`pyth
 
 ## Citation & Licensing
 
-- **Author & Citation Metadata:** Yoshihiko Kayama (`BAIKA Women's University`, ORCID: [`0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) — [`CITATION.cff`](./CITATION.cff)
+- **Authors & Citation Metadata:** Yoshihiko Kayama (`BAIKA Women's University`, ORCID: [`0009-0007-1574-7421`](https://orcid.org/0009-0007-1574-7421)) and Kojiro Hata (`Otemae University`, ORCID: [`0009-0001-7097-229X`](https://orcid.org/0009-0001-7097-229X); AROB 2027 co-author) — [`CITATION.cff`](./CITATION.cff)
 - **Code & Scripts:** Apache License 2.0 ([`LICENSE`](./LICENSE))
 - **Datasets & Certificates:** Creative Commons Attribution 4.0 International — CC BY 4.0 ([`LICENSE_DATA.md`](./LICENSE_DATA.md))
